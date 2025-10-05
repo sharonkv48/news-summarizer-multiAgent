@@ -4,11 +4,11 @@
   "value": {
     "article_id": "d5b10032df0748f2",
     "article_title": "\u2018Smiling Friends\u2019 Team Launches New L.A.-Based Animation Studio - Deadline",
-    "summary": "The creators of \"Smiling Friends,\" Michael Cusack and Zach Hadel, along with producer Aron Fromm, have joined forces to establish Zam Studios, a new independent animation studio based in Los Angeles. Zam Studios will prioritize producing animated content.",
+    "summary": "The creators of 'Smiling Friends,' Michael Cusack and Zach Hadel, along with producer Aron Fromm, have joined forces to establish Zam Studios, an independent animation studio based in Los Angeles. The new studio will prioritize producing animated content.",
     "summary_length": 255,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-05T15:54:07.178463",
+    "generated_at": "2025-10-05T19:12:51.935551",
     "source": "Deadline",
     "content_analysis": {
       "original_length": 213,
@@ -16,7 +16,7 @@
     },
     "content_hash": "88d71caec021222ae84c518e6828eace"
   },
-  "created_at": "2025-10-05T15:54:09.514182",
-  "expires_at": "2025-10-06T15:54:09.514173",
+  "created_at": "2025-10-05T19:13:05.859571",
+  "expires_at": "2025-10-06T19:13:05.859566",
   "ttl_hours": 24
 }

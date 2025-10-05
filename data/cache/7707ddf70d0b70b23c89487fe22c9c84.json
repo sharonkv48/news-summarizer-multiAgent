@@ -1,0 +1,28 @@
+{
+  "key": "bias_analysis_42d8ea0f46a2230f",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "42d8ea0f46a2230f",
+    "article_title": "Google reportedly testing MediaTek modem for Tensor G6 and Pixel 11 - 9to5Google",
+    "analysis_text": "1. **Political Leaning Assessment:**\n   - **Assessment:** Unknown\n   - **Confidence Level:** High\n   - **Rationale:** The content provided focuses on technology and does not touch upon any political issues, ideologies, or policies. It strictly discusses rumors about a new product from Google, which is a non-political topic.\n\n2. **Sentiment Analysis:**\n   - **Assessment:** Neutral\n   - **Examples:** The text simply states that rumors about Google's next product are \"beginning to pick up\" and mentions a technical change in the modem. There is no praise, criticism, or emotional language used that would suggest a positive or negative sentiment.\n\n3. **Factuality Score and Evidence Quality Assessment:**\n   - **Assessment:** Medium\n   - **Rationale:** The article mentions rumors about Google's upcoming product, which indicates some level of uncertainty as it relies on unconfirmed information. The specific mention of \"Tensor G6 for the Pixel 11 is said to switch to a MediaTek modem\" suggests a reliance on sources that are not explicitly verified within the text.\n\n4. **Specific Bias Indicators Found in the Text:**\n   - **Indicators:** None\n   - **Explanation:** The text does not exhibit emotional or loaded language, nor does it present information in a one-sided manner. There is no selective reporting or omission evident from the snippet provided, and it does not frame the information in a way that favors one perspective over another.\n\n5. **Overall Objectivity Assessment:**\n   - **Assessment:** Objective\n   - **Rationale:** The content is straightforward, focusing on the factual reporting of rumored technological developments without any apparent bias or subjective interpretation. The language is neutral, and the information is presented without manipulation.\n\nIn conclusion, the news content provided is politically neutral, factually medium due to reliance on rumors, and objectively presented without any significant bias.",
+    "priority": "high",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-05T19:13:23.346966",
+    "political_leaning": "center",
+    "sentiment": "positive",
+    "factuality_score": 0.7,
+    "bias_confidence": "medium",
+    "bias_indicators": [
+      "emotional language",
+      "one-sided",
+      "omission",
+      "selective reporting"
+    ],
+    "key_findings": [],
+    "analysis_quality": "high",
+    "content_hash": "61abed24d7ab6e342a5432469008453b"
+  },
+  "created_at": "2025-10-05T19:13:42.997263",
+  "expires_at": "2025-10-07T19:13:42.997256",
+  "ttl_hours": 48
+}

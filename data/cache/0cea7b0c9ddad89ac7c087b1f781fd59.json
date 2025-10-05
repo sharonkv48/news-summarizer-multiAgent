@@ -1,0 +1,26 @@
+{
+  "key": "bias_analysis_90f959181f4ade09",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "90f959181f4ade09",
+    "article_title": "5 Things To Know Before Starting Digimon Story: Time Stranger - Kotaku",
+    "analysis_text": "### Political Leaning Assessment:\n- **Political Leaning:** Unknown\n- **Confidence Level:** High\n\n**Rationale:** The content provided focuses on a video game and does not touch upon any political topics or ideologies. It strictly discusses game mechanics and features, which are apolitical in nature.\n\n### Sentiment Analysis:\n- **Sentiment:** Neutral\n\n**Rationale:** The text describes aspects of the game \"Digimon Story: Time Stranger\" in a straightforward manner, mentioning that it is not a complicated RPG and detailing some features like turn-based battles and waypoints. There is no praise, criticism, or emotional language that would suggest a positive or negative sentiment.\n\n### Factuality Assessment:\n- **Factuality Score:** Medium\n\n**Rationale:** The content makes specific claims about the game, such as its simplicity and the presence of waypoints. However, these claims are not backed by external sources or detailed evidence. The assertions seem plausible and are likely based on the game's features, but without external verification, a high factuality score cannot be justified.\n\n### Bias Indicators:\n- **Bias Indicators Found:** None\n\n**Rationale:** The text does not exhibit emotional or loaded language, nor does it present information in a one-sided manner. It does not appear to omit key information intentionally or frame the content to favor a specific perspective. The description is straightforward and focused on game features.\n\n### Overall Objectivity Assessment:\n- **Objectivity:** High\n\n**Rationale:** The content maintains a neutral tone and provides information directly related to the game without introducing subjective opinions or biases. It sticks to describing game mechanics, which is appropriate for the context of a game review or informational article.\n\n### Conclusion:\nThe analysis indicates that the article about \"Digimon Story: Time Stranger\" is politically neutral, factually moderate, and objectively presented without detectable bias. The sentiment is neutral, focusing solely on conveying information about the game's features.",
+    "priority": "medium",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-05T19:13:33.166270",
+    "political_leaning": "center",
+    "sentiment": "positive",
+    "factuality_score": 0.9,
+    "bias_confidence": "medium",
+    "bias_indicators": [
+      "emotional language",
+      "one-sided"
+    ],
+    "key_findings": [],
+    "analysis_quality": "high",
+    "content_hash": "eb32cf3d8d6ede5ac51bb353516e28bc"
+  },
+  "created_at": "2025-10-05T19:13:43.010525",
+  "expires_at": "2025-10-07T19:13:43.010514",
+  "ttl_hours": 48
+}

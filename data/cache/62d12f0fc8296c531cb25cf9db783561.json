@@ -1,0 +1,22 @@
+{
+  "key": "summary_90f959181f4ade09",
+  "category": "summaries",
+  "value": {
+    "article_id": "90f959181f4ade09",
+    "article_title": "5 Things To Know Before Starting Digimon Story: Time Stranger - Kotaku",
+    "summary": "Digimon Story: Time Stranger is a relatively simple RPG with turn-based monster battles and clear mission waypoints. The game provides guidance on where to go for missions, making it easy to navigate.",
+    "summary_length": 200,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-05T19:12:57.126066",
+    "source": "Kotaku",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 0.935
+    },
+    "content_hash": "c512a1a4530e55229786b5adddcee66e"
+  },
+  "created_at": "2025-10-05T19:13:05.889369",
+  "expires_at": "2025-10-06T19:13:05.889363",
+  "ttl_hours": 24
+}

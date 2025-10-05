@@ -1,0 +1,22 @@
+{
+  "key": "summary_497f9fe48693a6a4",
+  "category": "summaries",
+  "value": {
+    "article_id": "497f9fe48693a6a4",
+    "article_title": "Video game blockbuster 'Ghost of Yotei' wears its cinematic influences on its sleeve - WBUR",
+    "summary": "\"Ghost of Yotei,\" a new video game released on Thursday, is a sequel to \"Ghost of Tsushima\" and is set in 1600s Hokkaido, Japan. Players assume the role of a vengeful mercenary seeking revenge in the wilderness. The game is heavily influenced by cinematic elements and has garnered attention for its immersive gameplay experience.",
+    "summary_length": 330,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-05T19:12:58.474098",
+    "source": "WBUR",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.549
+    },
+    "content_hash": "eaebe17075d8f879fcf736d6a7c0e096"
+  },
+  "created_at": "2025-10-05T19:13:05.903113",
+  "expires_at": "2025-10-06T19:13:05.903103",
+  "ttl_hours": 24
+}

@@ -514,48 +514,279 @@ Keep it extremely concise while capturing the essential information."""
             return None
     
     async def _generate_analysis_section(self, clusters: List[Dict]) -> Dict[str, Any]:
-        """Generate analysis and insights section"""
+        """Generate meaningful analysis and insights based on actual content"""
         try:
-            # Analyze perspective balance across clusters
-            perspective_analysis = self._analyze_perspective_balance(clusters)
+            # Extract all articles from clusters for analysis
+            all_articles = []
+            for cluster in clusters:
+                all_articles.extend(cluster.get("articles", []))
             
-            analysis_prompt = f"""Based on analysis of {sum(len(c['articles']) for c in clusters)} news articles, provide key insights about today's media landscape:
+            if not all_articles:
+                return {
+                    "title": "Analysis & Insights",
+                    "content": "No articles available for analysis.",
+                    "key_takeaways": []
+                }
+            
+            # Analyze content patterns
+            content_analysis = await self._analyze_content_patterns(all_articles)
+            industry_trends = await self._extract_industry_trends(all_articles)
+            sentiment_patterns = self._analyze_sentiment_patterns(all_articles)
+            
+            # Create specific, data-driven analysis
+            analysis_prompt = f"""Based on analysis of {len(all_articles)} recent news articles, provide specific, actionable insights:
 
-PERSPECTIVE BALANCE:
-{json.dumps(perspective_analysis, indent=2)}
+CONTENT ANALYSIS:
+{json.dumps(content_analysis, indent=2)}
 
-Provide 3-4 key insights about:
-1. Overall media sentiment and tone
-2. Dominant perspectives in coverage
-3. Notable biases or patterns observed
-4. Recommendations for balanced reading"""
+INDUSTRY TRENDS:
+{json.dumps(industry_trends, indent=2)}
+
+SENTIMENT PATTERNS:
+{json.dumps(sentiment_patterns, indent=2)}
+
+Provide 3-4 specific insights that:
+1. Identify actual trends and patterns in the content
+2. Highlight notable business or technology developments
+3. Point out emerging themes or shifts
+4. Offer practical observations for readers
+
+Be specific, data-driven, and focus on what the articles actually say rather than metadata about them."""
 
             analysis_content = await azure_clients.create_chat_completion(
                 client_type="gpt4",
                 messages=[
-                    {"role": "system", "content": "You are a media analysis expert providing insights about news coverage patterns."},
+                    {"role": "system", "content": "You are a media analyst providing specific, data-driven insights about news content patterns and trends."},
                     {"role": "user", "content": analysis_prompt}
                 ],
                 model_deployment=self.model_deployment,
-                max_tokens=300,
-                temperature=0.3
+                max_tokens=400,
+                temperature=0.5
             )
             
             return {
                 "title": "Analysis & Insights",
                 "content": analysis_content.strip() if analysis_content else "Analysis insights unavailable.",
-                "perspective_balance": perspective_analysis,
-                "key_takeaways": self._extract_key_takeaways(analysis_content) if analysis_content else []
+                "key_takeaways": self._extract_specific_takeaways(analysis_content) if analysis_content else [],
+                "content_analysis": content_analysis,
+                "industry_trends": industry_trends
             }
             
         except Exception as e:
             logger.error(f"Analysis section generation failed: {str(e)}")
             return {
                 "title": "Analysis & Insights",
-                "content": "Media analysis insights are currently unavailable.",
-                "perspective_balance": {},
+                "content": "Detailed analysis is currently unavailable.",
                 "key_takeaways": []
             }
+    
+    async def _analyze_content_patterns(self, articles: List[Dict]) -> Dict[str, Any]:
+        """Analyze patterns in the actual article content"""
+        try:
+            all_titles = []
+            all_summaries = []
+            sources = set()
+            
+            for article_data in articles:
+                article = article_data.get("article", {})
+                all_titles.append(article.get("article_title", ""))
+                all_summaries.append(article.get("summary", ""))
+                sources.add(article.get("source", "Unknown"))
+            
+            # Analyze common themes
+            themes = self._extract_common_themes(all_titles + all_summaries)
+            
+            # Analyze article types
+            article_types = self._categorize_article_types(all_titles, all_summaries)
+            
+            return {
+                "total_articles": len(articles),
+                "sources_covered": list(sources),
+                "common_themes": themes,
+                "article_categories": article_types,
+                "avg_title_length": sum(len(title) for title in all_titles) / len(all_titles) if all_titles else 0,
+                "avg_summary_length": sum(len(summary) for summary in all_summaries) / len(all_summaries) if all_summaries else 0
+            }
+            
+        except Exception as e:
+            logger.warning(f"Content pattern analysis failed: {str(e)}")
+            return {"error": "Content analysis unavailable"}
+    
+    async def _extract_industry_trends(self, articles: List[Dict]) -> Dict[str, Any]:
+        """Extract specific industry trends from article content"""
+        try:
+            tech_keywords = {
+                "ai_ml": ["ai", "artificial intelligence", "machine learning", "neural", "llm", "gpt"],
+                "hardware": ["chip", "processor", "modem", "hardware", "device", "smartphone"],
+                "software": ["software", "app", "application", "update", "release", "beta"],
+                "business": ["funding", "valuation", "startup", "investment", "backing", "valuation"],
+                "entertainment": ["studio", "animation", "series", "entertainment", "streaming"]
+            }
+            
+            trend_counts = {category: 0 for category in tech_keywords.keys()}
+            specific_trends = []
+            
+            for article_data in articles:
+                article = article_data.get("article", {})
+                content = f"{article.get('article_title', '')} {article.get('summary', '')}".lower()
+                
+                # Count trends by category
+                for category, keywords in tech_keywords.items():
+                    if any(keyword in content for keyword in keywords):
+                        trend_counts[category] += 1
+                
+                # Extract specific company/technology mentions
+                companies = ["google", "mediatek", "qualcomm", "android", "pixel", "tensor", "gemini"]
+                mentioned_companies = [company for company in companies if company in content]
+                if mentioned_companies:
+                    specific_trends.append({
+                        "article": article.get("article_title", "")[:50],
+                        "companies": mentioned_companies,
+                        "trends": list(tech_keywords.keys())[:2]  # Top 2 trends for this article
+                    })
+            
+            # Identify dominant trends
+            dominant_trends = sorted([(k, v) for k, v in trend_counts.items() if v > 0], 
+                                   key=lambda x: x[1], reverse=True)[:3]
+            
+            return {
+                "trend_distribution": trend_counts,
+                "dominant_trends": dominant_trends,
+                "specific_mentions": specific_trends[:5],  # Top 5 specific mentions
+                "total_trend_mentions": sum(trend_counts.values())
+            }
+            
+        except Exception as e:
+            logger.warning(f"Industry trend extraction failed: {str(e)}")
+            return {"error": "Trend analysis unavailable"}
+    
+    def _analyze_sentiment_patterns(self, articles: List[Dict]) -> Dict[str, Any]:
+        """Analyze sentiment patterns in articles"""
+        try:
+            sentiment_keywords = {
+                "positive": ["launch", "new", "success", "growth", "innovation", "breakthrough", "partnership"],
+                "negative": ["challenge", "issue", "problem", "delay", "competition", "replaces", "switch from"],
+                "neutral": ["report", "testing", "evaluating", "potential", "could", "may", "considering"]
+            }
+            
+            sentiment_counts = {sentiment: 0 for sentiment in sentiment_keywords.keys()}
+            
+            for article_data in articles:
+                article = article_data.get("article", {})
+                content = f"{article.get('article_title', '')} {article.get('summary', '')}".lower()
+                
+                for sentiment, keywords in sentiment_keywords.items():
+                    if any(keyword in content for keyword in keywords):
+                        sentiment_counts[sentiment] += 1
+            
+            # Get bias analysis data if available
+            bias_data = []
+            for article_data in articles:
+                bias_analysis = article_data.get("bias_analysis", {})
+                if bias_analysis:
+                    bias_data.append({
+                        "leaning": bias_analysis.get("political_leaning", "unknown"),
+                        "sentiment": bias_analysis.get("sentiment", "unknown"),
+                        "factuality": bias_analysis.get("factuality_score", 0.5)
+                    })
+            
+            return {
+                "sentiment_distribution": sentiment_counts,
+                "bias_analysis_summary": {
+                    "total_analyzed": len(bias_data),
+                    "average_factuality": sum(d.get("factuality", 0) for d in bias_data) / len(bias_data) if bias_data else 0
+                } if bias_data else {"total_analyzed": 0}
+            }
+            
+        except Exception as e:
+            logger.warning(f"Sentiment pattern analysis failed: {str(e)}")
+            return {"error": "Sentiment analysis unavailable"}
+    
+    def _extract_common_themes(self, texts: List[str]) -> List[str]:
+        """Extract common themes from article titles and summaries"""
+        try:
+            # Simple keyword-based theme extraction
+            theme_keywords = {
+                "Technology Innovation": ["ai", "artificial intelligence", "machine learning", "innovation", "technology"],
+                "Business & Startups": ["startup", "funding", "valuation", "backing", "investment", "business"],
+                "Product Launches": ["launch", "release", "new", "announce", "upcoming"],
+                "Industry Shifts": ["shift", "change", "replaces", "switch", "transition", "competition"],
+                "Entertainment & Media": ["studio", "animation", "series", "entertainment", "media"]
+            }
+            
+            theme_counts = {theme: 0 for theme in theme_keywords.keys()}
+            
+            for text in texts:
+                text_lower = text.lower()
+                for theme, keywords in theme_keywords.items():
+                    if any(keyword in text_lower for keyword in keywords):
+                        theme_counts[theme] += 1
+            
+            # Return top 3 themes
+            return [theme for theme, count in sorted(theme_counts.items(), key=lambda x: x[1], reverse=True)[:3] if count > 0]
+            
+        except Exception as e:
+            logger.warning(f"Theme extraction failed: {str(e)}")
+            return ["Theme analysis unavailable"]
+    
+    def _categorize_article_types(self, titles: List[str], summaries: List[str]) -> Dict[str, int]:
+        """Categorize articles by type"""
+        try:
+            categories = {
+                "Product News": 0,
+                "Business Development": 0, 
+                "Technology Innovation": 0,
+                "Company Strategy": 0,
+                "Industry Analysis": 0
+            }
+            
+            all_texts = titles + summaries
+            
+            for text in all_texts:
+                text_lower = text.lower()
+                if any(word in text_lower for word in ["launch", "release", "new", "announce"]):
+                    categories["Product News"] += 1
+                elif any(word in text_lower for word in ["funding", "valuation", "investment", "backing"]):
+                    categories["Business Development"] += 1
+                elif any(word in text_lower for word in ["ai", "artificial intelligence", "machine learning", "innovation"]):
+                    categories["Technology Innovation"] += 1
+                elif any(word in text_lower for word in ["strategy", "partnership", "expansion", "shift"]):
+                    categories["Company Strategy"] += 1
+                elif any(word in text_lower for word in ["industry", "market", "trend", "analysis"]):
+                    categories["Industry Analysis"] += 1
+            
+            return {k: v for k, v in categories.items() if v > 0}
+            
+        except Exception as e:
+            logger.warning(f"Article categorization failed: {str(e)}")
+            return {"Uncategorized": len(titles)}
+    
+    def _extract_specific_takeaways(self, analysis_content: str) -> List[str]:
+        """Extract specific, actionable takeaways from analysis content"""
+        try:
+            if not analysis_content:
+                return []
+            
+            # Look for numbered or bulleted points
+            lines = analysis_content.split('\n')
+            takeaways = []
+            
+            for line in lines:
+                line = line.strip()
+                # Look for lines that seem like key points
+                if (line.startswith(('•', '-', '1.', '2.', '3.', '4.', '5.')) or 
+                    (len(line) > 20 and len(line) < 200 and 
+                     any(indicator in line.lower() for indicator in ['trend', 'shift', 'growth', 'emerging', 'notable', 'key', 'important']))):
+                    
+                    # Clean the line
+                    clean_line = line.lstrip('•-123456789. ').strip()
+                    if clean_line and len(clean_line) > 15:
+                        takeaways.append(clean_line)
+            
+            return takeaways[:4]  # Return top 4 takeaways
+            
+        except Exception:
+            return []
     
     def _analyze_cluster_perspective(self, cluster_articles: List[Dict]) -> Dict[str, int]:
         """Analyze political perspective balance in a cluster"""
@@ -637,25 +868,6 @@ Provide 3-4 key insights about:
         }
         
         return notes.get(leaning, "Multiple perspectives considered")
-    
-    def _extract_key_takeaways(self, analysis_content: str) -> List[str]:
-        """Extract key takeaways from analysis content"""
-        try:
-            # Simple extraction - split by numbered points or bullets
-            lines = analysis_content.split('\n')
-            takeaways = []
-            
-            for line in lines:
-                line = line.strip()
-                if line and (line.startswith(('•', '-', '1.', '2.', '3.', '4.')) or len(line) < 150):
-                    clean_line = line.lstrip('•-123456789. ').strip()
-                    if clean_line and len(clean_line) > 10:
-                        takeaways.append(clean_line)
-            
-            return takeaways[:4]  # Max 4 takeaways
-            
-        except Exception:
-            return []
     
     async def _generate_newsletter_title(self, clusters: List[Dict], template: Dict) -> str:
         """Generate an engaging newsletter title"""

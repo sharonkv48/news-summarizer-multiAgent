@@ -1,0 +1,25 @@
+{
+  "key": "bias_analysis_d5b10032df0748f2",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "d5b10032df0748f2",
+    "article_title": "\u2018Smiling Friends\u2019 Team Launches New L.A.-Based Animation Studio - Deadline",
+    "analysis_text": "1. **Political Leaning Assessment**: \n   - **Assessment**: Unknown\n   - **Confidence Level**: High\n   - **Rationale**: The content provided focuses solely on the establishment of a new animation studio and mentions the individuals involved. There is no mention or implication of political ideologies, policies, or any political context.\n\n2. **Sentiment Analysis**:\n   - **Assessment**: Neutral\n   - **Specific Examples**: The text is purely informational, stating that the creators and a producer have launched a new studio. There are no words or phrases that convey a particularly positive or negative tone. The use of \"EXCLUSIVE\" might suggest a slight positive tone as it indicates a special reveal, but it's primarily a journalistic practice to denote exclusive coverage.\n\n3. **Factuality Score and Evidence Quality Assessment**:\n   - **Assessment**: Medium\n   - **Evidence Quality**: The claim about the launch of Zam Studios is presented without specific details such as quotes from the creators or data about the studio. The mention of the creators and producer by name provides some level of verification, but the lack of deeper details or additional sources limits the assessment to medium.\n\n4. **Specific Bias Indicators Found in the Text**:\n   - **Indicators**: None significant\n   - **Explanation**: The text does not exhibit emotional or loaded language, nor does it present a one-sided view or omit crucial information relevant to the news of the studio\u2019s launch. It does not appear to selectively report or frame the information in a way that favors a particular perspective.\n\n5. **Overall Objectivity Assessment**:\n   - **Assessment**: High\n   - **Rationale**: The content is straightforward and focuses on delivering specific information about the launch of an animation studio. It avoids subjective commentary, emotional appeals, or persuasive elements, maintaining a high level of objectivity in its presentation.\n\nIn summary, the news content about the launch of Zam Studios by the \"Smiling Friends\" team is politically neutral, maintains a neutral sentiment, and is fairly factual though lacking in depth. It does not exhibit significant biases and is presented objectively.",
+    "priority": "high",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-05T19:13:15.549422",
+    "political_leaning": "center",
+    "sentiment": "positive",
+    "factuality_score": 0.7,
+    "bias_confidence": "medium",
+    "bias_indicators": [
+      "one-sided"
+    ],
+    "key_findings": [],
+    "analysis_quality": "high",
+    "content_hash": "15129ff79532cc4bbe8de627d365e40a"
+  },
+  "created_at": "2025-10-05T19:13:42.983096",
+  "expires_at": "2025-10-07T19:13:42.983090",
+  "ttl_hours": 48
+}
