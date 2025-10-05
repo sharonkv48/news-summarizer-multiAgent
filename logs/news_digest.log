@@ -1,0 +1,845 @@
+2025-10-05 01:24:32,590 - app.core.clients - ERROR - API error for gpt4: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 01:24:34,848 - app.core.clients - ERROR - API error for gpt4: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 01:24:37,109 - app.core.clients - ERROR - API error for gpt4: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 01:24:37,109 - app.core.clients - ERROR - Chat completion failed for gpt4: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 01:24:37,110 - app.core.clients - ERROR - Health check failed for gpt4: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 01:24:38,124 - app.core.clients - ERROR - API error for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 01:24:40,378 - app.core.clients - ERROR - API error for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 01:24:42,631 - app.core.clients - ERROR - API error for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 01:24:42,631 - app.core.clients - ERROR - Chat completion failed for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 01:24:42,632 - app.core.clients - ERROR - Health check failed for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 01:24:43,647 - app.core.clients - ERROR - API error for embedding: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 01:24:45,897 - app.core.clients - ERROR - API error for embedding: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 01:24:48,143 - app.core.clients - ERROR - API error for embedding: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 01:24:48,144 - app.core.clients - ERROR - Embedding creation failed: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 01:24:48,144 - app.core.clients - ERROR - Health check failed for embedding: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 01:42:43,182 - app.core.clients - ERROR - API error for gpt35: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:42:45,429 - app.core.clients - ERROR - API error for gpt35: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:42:48,150 - app.core.clients - ERROR - API error for gpt35: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:42:48,151 - app.core.clients - ERROR - Chat completion failed for gpt35: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:42:48,151 - app.core.clients - ERROR - Health check failed for gpt35: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:42:49,154 - app.core.clients - ERROR - API error for embedding: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:42:51,762 - app.core.clients - ERROR - API error for embedding: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:42:54,013 - app.core.clients - ERROR - API error for embedding: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:42:54,013 - app.core.clients - ERROR - Embedding creation failed: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:42:54,014 - app.core.clients - ERROR - Health check failed for embedding: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:42:54,014 - news_digest - WARNING - Bias analysis health check failed: No module named 'app.services.bias_analyst'
+2025-10-05 01:47:13,258 - app.core.clients - ERROR - API error for embedding: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:47:15,519 - app.core.clients - ERROR - API error for embedding: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:47:17,779 - app.core.clients - ERROR - API error for embedding: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:47:17,779 - app.core.clients - ERROR - Embedding creation failed: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:47:17,779 - app.core.clients - ERROR - Health check failed for embedding: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:47:17,780 - news_digest - WARNING - Bias analysis health check failed: No module named 'app.services.bias_analyst'
+2025-10-05 01:49:10,033 - app.core.clients - ERROR - API error for embedding: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:49:12,284 - app.core.clients - ERROR - API error for embedding: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:49:14,535 - app.core.clients - ERROR - API error for embedding: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:49:14,536 - app.core.clients - ERROR - Embedding creation failed: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:49:14,536 - app.core.clients - ERROR - Health check failed for embedding: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:49:14,537 - news_digest - WARNING - Bias analysis health check failed: No module named 'app.services.bias_analyst'
+2025-10-05 01:50:02,745 - app.core.clients - ERROR - API error for embedding: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:50:04,995 - app.core.clients - ERROR - API error for embedding: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:50:07,324 - app.core.clients - ERROR - API error for embedding: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:50:07,325 - app.core.clients - ERROR - Embedding creation failed: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:50:07,325 - app.core.clients - ERROR - Health check failed for embedding: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-05 01:50:07,326 - news_digest - WARNING - Bias analysis health check failed: No module named 'app.services.bias_analyst'
+2025-10-05 01:52:32,977 - news_digest - WARNING - Bias analysis health check failed: No module named 'app.services.bias_analyst'
+2025-10-05 01:57:17,695 - news_digest - INFO - Received digest request for categories: ['string']
+2025-10-05 01:57:17,696 - news_digest - WARNING - HTTP error 400: Invalid categories: ['string']. Valid categories: ['technology', 'business', 'politics', 'science', 'health', 'sports', 'entertainment']
+2025-10-05 01:57:41,834 - news_digest - INFO - Received digest request for categories: ['technology']
+2025-10-05 01:59:28,818 - news_digest - INFO - Received digest request for categories: []
+2025-10-05 01:59:28,878 - news_digest - ERROR - Error generating digest: Input validation failed: ['Categories are required']
+2025-10-05 01:59:28,879 - news_digest - WARNING - HTTP error 500: Failed to generate digest
+2025-10-05 02:10:21,115 - news_digest - INFO - Received digest request for categories: ['technology']
+2025-10-05 02:10:21,234 - news_digest - ERROR - Error generating digest: 'NoneType' object has no attribute 'append'
+2025-10-05 02:10:21,235 - news_digest - WARNING - HTTP error 500: Failed to generate digest: 'NoneType' object has no attribute 'append'
+2025-10-05 13:01:56,196 - news_digest - ERROR - RSS parsing failed for https://feeds.arstechnica.com/arstechnica/index: No module named 'cgi'
+2025-10-05 13:01:56,200 - news_digest - ERROR - RSS parsing failed for https://techcrunch.com/feed/: No module named 'cgi'
+2025-10-05 13:01:56,202 - news_digest - ERROR - RSS parsing failed for https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml: No module named 'cgi'
+2025-10-05 13:01:58,291 - app.core.clients - ERROR - API error for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:02:00,551 - app.core.clients - ERROR - API error for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:02:02,811 - app.core.clients - ERROR - API error for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:02:02,812 - app.core.clients - ERROR - Chat completion failed for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:02:02,812 - news_digest - ERROR - Single summary generation failed for article d5b10032df0748f2: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:02:02,813 - news_digest - WARNING - Summary generation failed for article 0: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:05:10,133 - app.core.clients - ERROR - API error for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:05:12,386 - app.core.clients - ERROR - API error for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:05:14,639 - app.core.clients - ERROR - API error for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:05:14,640 - app.core.clients - ERROR - Chat completion failed for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:05:14,641 - news_digest - ERROR - Single summary generation failed for article d5b10032df0748f2: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:05:14,642 - news_digest - WARNING - Summary generation failed for article 0: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:05:15,639 - app.core.clients - ERROR - API error for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:05:17,891 - app.core.clients - ERROR - API error for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:05:20,144 - app.core.clients - ERROR - API error for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:05:20,144 - app.core.clients - ERROR - Chat completion failed for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:05:20,145 - news_digest - ERROR - Single summary generation failed for article d5b10032df0748f2: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:05:20,145 - news_digest - WARNING - Summary generation failed for article 0: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:05:21,144 - app.core.clients - ERROR - API error for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:05:23,397 - app.core.clients - ERROR - API error for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:05:25,649 - app.core.clients - ERROR - API error for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:05:25,650 - app.core.clients - ERROR - Chat completion failed for gpt35: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:05:25,650 - news_digest - ERROR - Single summary generation failed for article d5b10032df0748f2: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:05:25,650 - news_digest - WARNING - Summary generation failed for article 0: Error code: 401 - {'error': {'code': '401', 'message': 'Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource.'}}
+2025-10-05 13:05:25,688 - news_digest - WARNING - No summaries available for bias analysis
+2025-10-05 13:18:48,067 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-05 13:18:48,267 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-05 13:18:48,275 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-05 13:18:48,277 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-05 13:18:48,277 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-05 13:18:48,302 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-05 13:18:48,302 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-05 13:18:48,308 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-05 13:18:48,308 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-05 13:18:48,309 - news_digest - INFO - [NEWS] News Collector: Starting news collection
+2025-10-05 13:18:48,312 - news_digest - INFO - [CACHE] Using 2 cached articles
+2025-10-05 13:18:48,316 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-05 13:18:48,317 - news_digest - INFO - [OK] Orchestrator: Collection validated - 2 articles
+2025-10-05 13:18:48,323 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-05 13:18:48,327 - news_digest - INFO - [OK] News Collector: Processed 1 articles
+2025-10-05 13:18:48,331 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-05 13:18:48,331 - news_digest - INFO - [OK] Orchestrator: Routing 1 articles to summarizer
+2025-10-05 13:18:48,331 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-05 13:18:48,332 - news_digest - INFO - [CACHE] Using 0 cached summaries, generating 1 new ones
+2025-10-05 13:18:50,401 - news_digest - ERROR - Single summary generation failed for article d5b10032df0748f2: object str can't be used in 'await' expression
+2025-10-05 13:18:50,402 - news_digest - WARNING - Summary generation failed for article 0: object str can't be used in 'await' expression
+2025-10-05 13:18:50,402 - news_digest - INFO - [CACHE] Cached 0 summaries
+2025-10-05 13:18:50,402 - news_digest - INFO - [OK] Summarizer: Generated 0 summaries (0 cached, 0 new)
+2025-10-05 13:18:50,406 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-05 13:18:50,407 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 0 summaries
+2025-10-05 13:18:50,413 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-05 13:18:50,414 - news_digest - INFO - [OK] Orchestrator: Routing 1 articles to summarizer
+2025-10-05 13:18:50,414 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-05 13:18:50,415 - news_digest - INFO - [CACHE] Using 0 cached summaries, generating 1 new ones
+2025-10-05 13:18:51,414 - news_digest - ERROR - Single summary generation failed for article d5b10032df0748f2: object str can't be used in 'await' expression
+2025-10-05 13:18:51,414 - news_digest - WARNING - Summary generation failed for article 0: object str can't be used in 'await' expression
+2025-10-05 13:18:51,415 - news_digest - INFO - [CACHE] Cached 0 summaries
+2025-10-05 13:18:51,415 - news_digest - INFO - [OK] Summarizer: Generated 0 summaries (0 cached, 0 new)
+2025-10-05 13:18:51,419 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-05 13:18:51,419 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 0 summaries
+2025-10-05 13:18:51,424 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-05 13:18:51,425 - news_digest - INFO - [OK] Orchestrator: Routing 1 articles to summarizer
+2025-10-05 13:18:51,425 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-05 13:18:51,426 - news_digest - INFO - [CACHE] Using 0 cached summaries, generating 1 new ones
+2025-10-05 13:18:52,344 - news_digest - ERROR - Single summary generation failed for article d5b10032df0748f2: object str can't be used in 'await' expression
+2025-10-05 13:18:52,345 - news_digest - WARNING - Summary generation failed for article 0: object str can't be used in 'await' expression
+2025-10-05 13:18:52,345 - news_digest - INFO - [CACHE] Cached 0 summaries
+2025-10-05 13:18:52,345 - news_digest - INFO - [OK] Summarizer: Generated 0 summaries (0 cached, 0 new)
+2025-10-05 13:18:52,349 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-05 13:18:52,349 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 0 summaries
+2025-10-05 13:18:52,356 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-05 13:18:52,357 - news_digest - WARNING - No summaries available for bias analysis
+2025-10-05 13:18:52,357 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-05 13:18:52,358 - news_digest - WARNING - [WARNING] No summaries available for bias analysis
+2025-10-05 13:18:52,361 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-05 13:18:52,362 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 0 analyses
+2025-10-05 13:18:52,366 - news_digest - INFO - [NEWSLETTER] Newsletter Composer: Creating newsletter
+2025-10-05 13:18:52,366 - news_digest - WARNING - [WARNING] No summaries available for newsletter creation
+2025-10-05 13:18:52,370 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-05 13:18:52,371 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 0.33
+2025-10-05 13:18:52,374 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-05 13:26:52,172 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-05 13:28:09,235 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-05 13:28:09,393 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-05 13:28:09,400 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-05 13:28:09,402 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-05 13:28:09,402 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-05 13:28:09,426 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-05 13:28:09,427 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-05 13:28:09,431 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-05 13:28:09,431 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-05 13:28:09,432 - news_digest - INFO - [NEWS] News Collector: Starting news collection
+2025-10-05 13:28:09,435 - news_digest - INFO - [CACHE] Using 2 cached articles
+2025-10-05 13:28:09,439 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-05 13:28:09,439 - news_digest - INFO - [OK] Orchestrator: Collection validated - 2 articles
+2025-10-05 13:28:09,445 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-05 13:28:09,448 - news_digest - INFO - [OK] News Collector: Processed 1 articles
+2025-10-05 13:28:09,452 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-05 13:28:09,452 - news_digest - INFO - [OK] Orchestrator: Routing 1 articles to summarizer
+2025-10-05 13:28:09,452 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-05 13:28:09,453 - news_digest - INFO - [CACHE] Using 0 cached summaries, generating 1 new ones
+2025-10-05 13:28:10,989 - news_digest - INFO - ✅ Generated summary for article d5b10032df0748f2
+2025-10-05 13:28:11,002 - news_digest - INFO - [CACHE] Cached 1 summaries
+2025-10-05 13:28:11,003 - news_digest - INFO - [OK] Summarizer: Generated 1 summaries (0 cached, 1 new)
+2025-10-05 13:28:11,007 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-05 13:28:11,008 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 1 summaries
+2025-10-05 13:28:11,014 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-05 13:28:11,014 - news_digest - INFO - [OK] Orchestrator: Successfully routed to Bias Analyst
+2025-10-05 13:28:11,014 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-05 13:28:11,015 - news_digest - INFO - [METRICS] No high-priority articles for bias analysis
+2025-10-05 13:28:11,019 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-05 13:28:11,019 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 0 analyses
+2025-10-05 13:28:11,023 - news_digest - INFO - [NEWSLETTER] Newsletter Composer: Creating newsletter
+2025-10-05 13:28:11,023 - news_digest - ERROR - Article clustering failed: 'NoneType' object has no attribute 'get'
+2025-10-05 13:28:13,904 - news_digest - WARNING - Story summary generation failed: 'NoneType' object has no attribute 'get'
+2025-10-05 13:28:14,338 - news_digest - ERROR - Analysis section generation failed: division by zero
+2025-10-05 13:28:15,109 - news_digest - INFO - [OK] Newsletter Composer: Created newsletter with 4 sections
+2025-10-05 13:28:15,113 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-05 13:28:15,113 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 0.67
+2025-10-05 13:28:15,115 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-05 13:46:13,113 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-05 13:46:13,285 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-05 13:46:13,289 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-05 13:46:13,309 - news_digest - INFO - [START] Starting News Digest API
+2025-10-05 13:46:13,310 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-05 13:46:13,310 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-05 13:46:13,311 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-05 13:46:53,399 - news_digest - INFO - Received digest request for categories: ['technology']
+2025-10-05 13:46:53,400 - news_digest - INFO - [START] Starting LangGraph workflow...
+2025-10-05 13:46:53,400 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-05 13:46:53,425 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-05 13:46:53,425 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-05 13:46:53,430 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-05 13:46:53,430 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-05 13:46:53,431 - news_digest - INFO - [NEWS] News Collector: Starting news collection
+2025-10-05 13:46:53,432 - news_digest - INFO - [CACHE] Using 2 cached articles
+2025-10-05 13:46:53,436 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-05 13:46:53,437 - news_digest - INFO - [OK] Orchestrator: Collection validated - 2 articles
+2025-10-05 13:46:53,443 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-05 13:46:53,446 - news_digest - INFO - [OK] News Collector: Processed 1 articles
+2025-10-05 13:46:53,450 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-05 13:46:53,451 - news_digest - INFO - [OK] Orchestrator: Routing 1 articles to summarizer
+2025-10-05 13:46:53,451 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-05 13:46:53,464 - news_digest - INFO - [CACHE] Using 1 cached summaries, generating 1 new ones
+2025-10-05 13:46:55,910 - news_digest - INFO - ✅ Generated summary for article d5b10032df0748f2
+2025-10-05 13:46:55,915 - news_digest - INFO - [CACHE] Cached 1 summaries
+2025-10-05 13:46:55,915 - news_digest - INFO - [OK] Summarizer: Generated 2 summaries (1 cached, 1 new)
+2025-10-05 13:46:55,920 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-05 13:46:55,920 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 2 summaries
+2025-10-05 13:46:55,926 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-05 13:46:55,927 - news_digest - INFO - [OK] Orchestrator: Successfully routed to Bias Analyst
+2025-10-05 13:46:55,927 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-05 13:46:55,927 - news_digest - INFO - [METRICS] No high-priority articles for bias analysis
+2025-10-05 13:46:55,931 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-05 13:46:55,931 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 0 analyses
+2025-10-05 13:46:55,935 - news_digest - INFO - [NEWSLETTER] Newsletter Composer: Creating newsletter
+2025-10-05 13:46:55,935 - news_digest - ERROR - Article clustering failed: 'NoneType' object has no attribute 'get'
+2025-10-05 13:46:59,277 - news_digest - WARNING - Story summary generation failed: 'NoneType' object has no attribute 'get'
+2025-10-05 13:46:59,277 - news_digest - WARNING - Story summary generation failed: 'NoneType' object has no attribute 'get'
+2025-10-05 13:47:00,707 - news_digest - ERROR - Analysis section generation failed: division by zero
+2025-10-05 13:47:02,151 - news_digest - INFO - [OK] Newsletter Composer: Created newsletter with 4 sections
+2025-10-05 13:47:02,155 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-05 13:47:02,155 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.00
+2025-10-05 13:47:02,157 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-05 13:47:02,158 - news_digest - ERROR - Error generating digest: 1 validation error for DigestResponse
+estimated_time
+  Input should be a valid integer, got a number with a fractional part [type=int_from_float, input_value=8.729991, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.11/v/int_from_float
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\THEFUCKINGPROJECT\news-digest\app\web\routes.py", line 79, in generate_digest
+    return DigestResponse(
+        digest_id=final_state.get("digest_id", initial_state["digest_id"]),
+    ...<3 lines>...
+        websocket_url=f"/api/v1/ws/digest-progress/{initial_state['digest_id']}"
+    )
+  File "C:\Users\user\Desktop\THEFUCKINGPROJECT\venv\Lib\site-packages\pydantic\main.py", line 253, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 1 validation error for DigestResponse
+estimated_time
+  Input should be a valid integer, got a number with a fractional part [type=int_from_float, input_value=8.729991, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.11/v/int_from_float
+2025-10-05 13:47:02,192 - news_digest - WARNING - HTTP error 500: Failed to generate digest: 1 validation error for DigestResponse
+estimated_time
+  Input should be a valid integer, got a number with a fractional part [type=int_from_float, input_value=8.729991, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.11/v/int_from_float
+2025-10-05 13:51:13,938 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-05 13:51:13,939 - news_digest - INFO - [OK] Cache manager closed
+2025-10-05 13:51:16,551 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-05 13:51:16,747 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-05 13:51:16,751 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-05 13:51:16,768 - news_digest - INFO - [START] Starting News Digest API
+2025-10-05 13:51:16,768 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-05 13:51:16,769 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-05 13:51:16,770 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-05 13:51:47,294 - news_digest - INFO - Received digest request for categories: ['technology']
+2025-10-05 13:51:47,294 - news_digest - INFO - [START] Starting LangGraph workflow...
+2025-10-05 13:51:47,295 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-05 13:51:47,323 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-05 13:51:47,336 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-05 13:51:47,340 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-05 13:51:47,340 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-05 13:51:47,341 - news_digest - INFO - [NEWS] News Collector: Starting news collection
+2025-10-05 13:51:47,343 - news_digest - INFO - [CACHE] Using 2 cached articles
+2025-10-05 13:51:47,348 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-05 13:51:47,348 - news_digest - INFO - [OK] Orchestrator: Collection validated - 2 articles
+2025-10-05 13:51:47,357 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-05 13:51:47,360 - news_digest - INFO - [OK] News Collector: Processed 1 articles
+2025-10-05 13:51:47,365 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-05 13:51:47,365 - news_digest - INFO - [OK] Orchestrator: Routing 1 articles to summarizer
+2025-10-05 13:51:47,365 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-05 13:51:47,380 - news_digest - INFO - [CACHE] Using 1 cached summaries, generating 1 new ones
+2025-10-05 13:51:49,624 - news_digest - INFO - ✅ Generated summary for article d5b10032df0748f2
+2025-10-05 13:51:49,640 - news_digest - INFO - [CACHE] Cached 1 summaries
+2025-10-05 13:51:49,641 - news_digest - INFO - [OK] Summarizer: Generated 2 summaries (1 cached, 1 new)
+2025-10-05 13:51:49,646 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-05 13:51:49,646 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 2 summaries
+2025-10-05 13:51:49,652 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-05 13:51:49,653 - news_digest - INFO - [OK] Orchestrator: Successfully routed to Bias Analyst
+2025-10-05 13:51:49,653 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-05 13:51:49,653 - news_digest - INFO - [METRICS] No high-priority articles for bias analysis
+2025-10-05 13:51:49,657 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-05 13:51:49,657 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 0 analyses
+2025-10-05 13:51:49,661 - news_digest - INFO - [NEWSLETTER] Newsletter Composer: Creating newsletter
+2025-10-05 13:51:49,661 - news_digest - ERROR - Article clustering failed: 'NoneType' object has no attribute 'get'
+2025-10-05 13:51:54,907 - news_digest - WARNING - Story summary generation failed: 'NoneType' object has no attribute 'get'
+2025-10-05 13:51:54,908 - news_digest - WARNING - Story summary generation failed: 'NoneType' object has no attribute 'get'
+2025-10-05 13:51:56,415 - news_digest - ERROR - Analysis section generation failed: division by zero
+2025-10-05 13:51:57,822 - news_digest - INFO - [OK] Newsletter Composer: Created newsletter with 4 sections
+2025-10-05 13:51:57,827 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-05 13:51:57,827 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.00
+2025-10-05 13:51:57,829 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-05 13:51:57,829 - news_digest - ERROR - Error generating digest: 1 validation error for DigestResponse
+estimated_time
+  Input should be a valid integer, got a number with a fractional part [type=int_from_float, input_value=10.491266, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.11/v/int_from_float
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\THEFUCKINGPROJECT\news-digest\app\web\routes.py", line 79, in generate_digest
+    return DigestResponse(
+        digest_id=final_state.get("digest_id", initial_state["digest_id"]),
+    ...<3 lines>...
+        websocket_url=f"/api/v1/ws/digest-progress/{initial_state['digest_id']}"
+    )
+  File "C:\Users\user\Desktop\THEFUCKINGPROJECT\venv\Lib\site-packages\pydantic\main.py", line 253, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 1 validation error for DigestResponse
+estimated_time
+  Input should be a valid integer, got a number with a fractional part [type=int_from_float, input_value=10.491266, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.11/v/int_from_float
+2025-10-05 13:51:57,835 - news_digest - WARNING - HTTP error 500: Failed to generate digest: 1 validation error for DigestResponse
+estimated_time
+  Input should be a valid integer, got a number with a fractional part [type=int_from_float, input_value=10.491266, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.11/v/int_from_float
+2025-10-05 14:05:59,132 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-05 14:05:59,133 - news_digest - INFO - [OK] Cache manager closed
+2025-10-05 14:06:03,043 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-05 14:06:03,417 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-05 14:06:03,421 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-05 14:06:03,457 - news_digest - INFO - [START] Starting News Digest API
+2025-10-05 14:06:03,458 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-05 14:06:03,459 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-05 14:06:03,459 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-05 14:06:13,286 - news_digest - INFO - Received digest request for categories: ['technology']
+2025-10-05 14:06:13,287 - news_digest - INFO - 🚀 Starting LangGraph workflow...
+2025-10-05 14:06:13,287 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-05 14:06:13,312 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-05 14:06:13,313 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-05 14:06:13,316 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-05 14:06:13,316 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-05 14:06:13,317 - news_digest - INFO - [NEWS] News Collector: Starting news collection
+2025-10-05 14:06:13,334 - news_digest - INFO - [CACHE] Using 2 cached articles
+2025-10-05 14:06:13,338 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-05 14:06:13,339 - news_digest - INFO - [OK] Orchestrator: Collection validated - 2 articles
+2025-10-05 14:06:13,345 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-05 14:06:13,347 - news_digest - INFO - [OK] News Collector: Processed 1 articles
+2025-10-05 14:06:13,351 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-05 14:06:13,352 - news_digest - INFO - [OK] Orchestrator: Routing 1 articles to summarizer
+2025-10-05 14:06:13,352 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-05 14:06:13,365 - news_digest - INFO - [CACHE] Using 1 cached summaries, generating 1 new ones
+2025-10-05 14:06:15,053 - news_digest - INFO - ✅ Generated summary for article d5b10032df0748f2
+2025-10-05 14:06:15,066 - news_digest - INFO - [CACHE] Cached 1 summaries
+2025-10-05 14:06:15,066 - news_digest - INFO - [OK] Summarizer: Generated 2 summaries (1 cached, 1 new)
+2025-10-05 14:06:15,071 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-05 14:06:15,072 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 2 summaries
+2025-10-05 14:06:15,077 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-05 14:06:15,078 - news_digest - INFO - [OK] Orchestrator: Successfully routed to Bias Analyst
+2025-10-05 14:06:15,078 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-05 14:06:15,078 - news_digest - INFO - [METRICS] No high-priority articles for bias analysis
+2025-10-05 14:06:15,082 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-05 14:06:15,082 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 0 analyses
+2025-10-05 14:06:15,086 - news_digest - INFO - [NEWSLETTER] Newsletter Composer: Creating newsletter
+2025-10-05 14:06:15,087 - news_digest - ERROR - Article clustering failed: 'NoneType' object has no attribute 'get'
+2025-10-05 14:06:29,672 - news_digest - WARNING - Story summary generation failed: 'NoneType' object has no attribute 'get'
+2025-10-05 14:06:29,672 - news_digest - WARNING - Story summary generation failed: 'NoneType' object has no attribute 'get'
+2025-10-05 14:06:31,293 - news_digest - ERROR - Analysis section generation failed: division by zero
+2025-10-05 14:06:32,278 - news_digest - INFO - [OK] Newsletter Composer: Created newsletter with 4 sections
+2025-10-05 14:06:32,282 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-05 14:06:32,282 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.00
+2025-10-05 14:06:32,285 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-05 14:15:51,936 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-05 14:15:51,937 - news_digest - INFO - [OK] Cache manager closed
+2025-10-05 14:15:54,471 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-05 14:15:54,672 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-05 14:15:54,677 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-05 14:15:54,689 - news_digest - INFO - [START] Starting News Digest API
+2025-10-05 14:15:54,689 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-05 14:15:54,690 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-05 14:15:54,690 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-05 14:15:59,586 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-05 14:15:59,756 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-05 14:15:59,761 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-05 14:15:59,774 - news_digest - INFO - [START] Starting News Digest API
+2025-10-05 14:15:59,775 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-05 14:15:59,775 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-05 14:15:59,775 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-05 14:16:29,122 - news_digest - INFO - Received digest request for categories: ['technology']
+2025-10-05 14:16:29,123 - news_digest - INFO - 🚀 Starting LangGraph workflow...
+2025-10-05 14:16:29,123 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-05 14:16:29,150 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-05 14:16:29,151 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-05 14:16:29,155 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-05 14:16:29,155 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-05 14:16:29,156 - news_digest - INFO - [NEWS] News Collector: Starting news collection
+2025-10-05 14:16:29,189 - news_digest - ERROR - RSS parsing failed for https://feeds.arstechnica.com/arstechnica/index: No module named 'cgi'
+2025-10-05 14:16:29,193 - news_digest - ERROR - RSS parsing failed for https://techcrunch.com/feed/: No module named 'cgi'
+2025-10-05 14:16:29,198 - news_digest - ERROR - RSS parsing failed for https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml: No module named 'cgi'
+2025-10-05 14:16:29,559 - news_digest - INFO - [FETCH] NewsAPI: Fetched 5 articles for technology
+2025-10-05 14:16:29,688 - news_digest - INFO - [CACHE] Cached articles for categories: ['technology']
+2025-10-05 14:16:29,688 - news_digest - INFO - [OK] News Collector: Collected 5 unique articles
+2025-10-05 14:16:29,693 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-05 14:16:29,694 - news_digest - INFO - [OK] Orchestrator: Collection validated - 5 articles
+2025-10-05 14:16:29,700 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-05 14:16:29,703 - news_digest - INFO - [OK] News Collector: Processed 3 articles
+2025-10-05 14:16:29,707 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-05 14:16:29,707 - news_digest - INFO - [OK] Orchestrator: Routing 3 articles to summarizer
+2025-10-05 14:16:29,707 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-05 14:16:29,718 - news_digest - INFO - [CACHE] Using 1 cached summaries, generating 3 new ones
+2025-10-05 14:16:31,393 - news_digest - INFO - ✅ Generated summary for article d5b10032df0748f2
+2025-10-05 14:16:32,106 - news_digest - INFO - ✅ Generated summary for article 42d8ea0f46a2230f
+2025-10-05 14:16:33,105 - news_digest - INFO - ✅ Generated summary for article 815e7a4f0962e047
+2025-10-05 14:16:33,146 - news_digest - INFO - [CACHE] Cached 3 summaries
+2025-10-05 14:16:33,146 - news_digest - INFO - [OK] Summarizer: Generated 4 summaries (1 cached, 3 new)
+2025-10-05 14:16:33,151 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-05 14:16:33,151 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 4 summaries
+2025-10-05 14:16:33,157 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-05 14:16:33,157 - news_digest - INFO - [OK] Orchestrator: Successfully routed to Bias Analyst
+2025-10-05 14:16:33,157 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-05 14:16:33,158 - news_digest - INFO - [METRICS] No high-priority articles for bias analysis
+2025-10-05 14:16:33,161 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-05 14:16:33,162 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 0 analyses
+2025-10-05 14:16:33,165 - news_digest - INFO - [NEWSLETTER] Newsletter Composer: Creating newsletter
+2025-10-05 14:16:33,166 - news_digest - ERROR - Article clustering failed: 'NoneType' object has no attribute 'get'
+2025-10-05 14:16:41,557 - news_digest - WARNING - Story summary generation failed: 'NoneType' object has no attribute 'get'
+2025-10-05 14:16:45,974 - news_digest - WARNING - Story summary generation failed: 'NoneType' object has no attribute 'get'
+2025-10-05 14:16:49,587 - news_digest - ERROR - Analysis section generation failed: division by zero
+2025-10-05 14:16:50,871 - news_digest - INFO - [OK] Newsletter Composer: Created newsletter with 4 sections
+2025-10-05 14:16:50,875 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-05 14:16:50,875 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 0.78
+2025-10-05 14:16:50,877 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-05 14:31:13,553 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-05 14:31:13,554 - news_digest - INFO - [OK] Cache manager closed
+2025-10-05 14:31:16,195 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-05 14:31:16,361 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-05 14:31:16,366 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-05 14:31:16,378 - news_digest - INFO - [START] Starting News Digest API
+2025-10-05 14:31:16,378 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-05 14:31:16,379 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-05 14:31:16,379 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-05 14:31:29,912 - news_digest - INFO - Received digest request for categories: ['technology']
+2025-10-05 14:31:29,913 - news_digest - INFO - 🚀 Starting LangGraph workflow...
+2025-10-05 14:31:29,913 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-05 14:31:29,938 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-05 14:31:29,938 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-05 14:31:29,942 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-05 14:31:29,942 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-05 14:31:29,942 - news_digest - INFO - [NEWS] News Collector: Starting news collection
+2025-10-05 14:31:29,945 - news_digest - INFO - [CACHE] Using 5 cached articles
+2025-10-05 14:31:29,949 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-05 14:31:29,949 - news_digest - INFO - [OK] Orchestrator: Collection validated - 5 articles
+2025-10-05 14:31:29,955 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-05 14:31:29,958 - news_digest - INFO - [OK] News Collector: Processed 3 articles
+2025-10-05 14:31:29,961 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-05 14:31:29,962 - news_digest - INFO - [OK] Orchestrator: Routing 3 articles to summarizer
+2025-10-05 14:31:29,962 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-05 14:31:29,993 - news_digest - INFO - [CACHE] Using 3 cached summaries, generating 3 new ones
+2025-10-05 14:31:31,778 - news_digest - INFO - ✅ Generated summary for article d5b10032df0748f2
+2025-10-05 14:31:32,518 - news_digest - INFO - ✅ Generated summary for article 42d8ea0f46a2230f
+2025-10-05 14:31:33,445 - news_digest - INFO - ✅ Generated summary for article 815e7a4f0962e047
+2025-10-05 14:31:33,445 - news_digest - INFO - [BATCH] Generated 3 summaries, 0 errors
+2025-10-05 14:31:33,487 - news_digest - INFO - [CACHE] Cached 3 summaries
+2025-10-05 14:31:33,487 - news_digest - INFO - [FILTER] Valid summaries: 3 cached + 3 new = 6 total
+2025-10-05 14:31:33,487 - news_digest - INFO - [OK] Summarizer: Generated 6 summaries (3 cached, 3 new)
+2025-10-05 14:31:33,492 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-05 14:31:33,492 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 6 summaries
+2025-10-05 14:31:33,498 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-05 14:31:33,498 - news_digest - INFO - [OK] Orchestrator: Successfully routed to Bias Analyst
+2025-10-05 14:31:33,499 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-05 14:31:33,499 - news_digest - INFO - [METRICS] No high-priority articles for bias analysis
+2025-10-05 14:31:33,503 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-05 14:31:33,503 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 0 analyses
+2025-10-05 14:31:33,508 - news_digest - INFO - [NEWSLETTER] Newsletter Composer: Creating newsletter
+2025-10-05 14:31:33,508 - news_digest - ERROR - Article clustering failed: 'NoneType' object has no attribute 'get'
+2025-10-05 14:32:03,512 - news_digest - WARNING - Story summary generation failed: 'NoneType' object has no attribute 'get'
+2025-10-05 14:32:08,344 - news_digest - WARNING - Story summary generation failed: 'NoneType' object has no attribute 'get'
+2025-10-05 14:32:14,138 - news_digest - ERROR - Analysis section generation failed: division by zero
+2025-10-05 14:32:15,634 - news_digest - INFO - [OK] Newsletter Composer: Created newsletter with 4 sections
+2025-10-05 14:32:15,638 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-05 14:32:15,638 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.00
+2025-10-05 14:32:15,640 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-05 14:39:51,921 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-05 14:39:51,922 - news_digest - INFO - [OK] Cache manager closed
+2025-10-05 14:39:54,470 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-05 14:39:54,671 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-05 14:39:54,676 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-05 14:39:54,688 - news_digest - INFO - [START] Starting News Digest API
+2025-10-05 14:39:54,688 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-05 14:39:54,688 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-05 14:39:54,689 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-05 14:40:29,857 - news_digest - INFO - Received digest request for categories: ['technology']
+2025-10-05 14:40:29,857 - news_digest - INFO - 🚀 Starting LangGraph workflow...
+2025-10-05 14:40:29,858 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-05 14:40:29,884 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-05 14:40:29,891 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-05 14:40:29,896 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-05 14:40:29,897 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-05 14:40:29,897 - news_digest - INFO - [NEWS] News Collector: Starting news collection
+2025-10-05 14:40:29,900 - news_digest - INFO - [CACHE] Using 5 cached articles
+2025-10-05 14:40:29,905 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-05 14:40:29,906 - news_digest - INFO - [OK] Orchestrator: Collection validated - 5 articles
+2025-10-05 14:40:29,912 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-05 14:40:29,917 - news_digest - INFO - [OK] News Collector: Processed 3 articles
+2025-10-05 14:40:29,921 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-05 14:40:29,921 - news_digest - INFO - [OK] Orchestrator: Routing 3 articles to summarizer
+2025-10-05 14:40:29,921 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-05 14:40:29,939 - news_digest - INFO - [CACHE] Using 3 cached summaries, generating 3 new ones
+2025-10-05 14:40:31,638 - news_digest - INFO - ✅ Generated summary for article d5b10032df0748f2
+2025-10-05 14:40:32,536 - news_digest - INFO - ✅ Generated summary for article 42d8ea0f46a2230f
+2025-10-05 14:40:33,353 - news_digest - INFO - ✅ Generated summary for article 815e7a4f0962e047
+2025-10-05 14:40:33,354 - news_digest - INFO - [BATCH] Generated 3 summaries, 0 errors
+2025-10-05 14:40:33,386 - news_digest - INFO - [CACHE] Cached 3 summaries
+2025-10-05 14:40:33,386 - news_digest - INFO - [FILTER] Valid summaries: 3 cached + 3 new = 6 total
+2025-10-05 14:40:33,387 - news_digest - INFO - [OK] Summarizer: Generated 6 summaries (3 cached, 3 new)
+2025-10-05 14:40:33,391 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-05 14:40:33,391 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 6 summaries
+2025-10-05 14:40:33,397 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-05 14:40:33,397 - news_digest - INFO - [OK] Orchestrator: Successfully routed to Bias Analyst
+2025-10-05 14:40:33,398 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-05 14:40:33,398 - news_digest - INFO - [METRICS] No high-priority articles for bias analysis
+2025-10-05 14:40:33,402 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-05 14:40:33,402 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 0 analyses
+2025-10-05 14:40:33,406 - news_digest - INFO - [NEWSLETTER] Newsletter Composer: Creating newsletter
+2025-10-05 14:40:33,406 - news_digest - INFO - [CLUSTER] Processing 6 valid summaries out of 6 total
+2025-10-05 14:40:33,406 - news_digest - ERROR - [ERROR] Article clustering failed: 'NoneType' object has no attribute 'get'
+2025-10-05 14:40:33,408 - news_digest - ERROR - [TRACE] Traceback (most recent call last):
+  File "C:\Users\user\Desktop\THEFUCKINGPROJECT\news-digest\app\agents\newsletter_composer.py", line 184, in _cluster_articles
+    "perspective_balance": self._analyze_cluster_perspective(cluster_articles),
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\THEFUCKINGPROJECT\news-digest\app\agents\newsletter_composer.py", line 566, in _analyze_cluster_perspective
+    leaning = bias_analysis.get("political_leaning", "unknown")
+              ^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+2025-10-05 14:40:33,409 - news_digest - INFO - [FALLBACK] Created single cluster with 6 articles
+2025-10-05 14:41:04,978 - news_digest - INFO - [OK] Newsletter Composer: Created newsletter with 4 sections
+2025-10-05 14:41:04,983 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-05 14:41:04,983 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.00
+2025-10-05 14:41:04,985 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-05 15:21:05,552 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-05 15:21:05,553 - news_digest - INFO - [OK] Cache manager closed
+2025-10-05 15:21:09,225 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-05 15:21:09,644 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-05 15:21:09,650 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-05 15:21:09,664 - news_digest - INFO - [START] Starting News Digest API
+2025-10-05 15:21:09,664 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-05 15:21:09,665 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-05 15:21:09,665 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-05 15:25:20,144 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-05 15:25:20,145 - news_digest - INFO - [OK] Cache manager closed
+2025-10-05 15:25:22,695 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-05 15:25:22,883 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-05 15:25:22,887 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-05 15:25:22,904 - news_digest - INFO - [START] Starting News Digest API
+2025-10-05 15:25:22,905 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-05 15:25:22,906 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-05 15:25:22,906 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-05 15:25:24,433 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-05 15:25:24,433 - news_digest - INFO - [OK] Cache manager closed
+2025-10-05 15:26:01,681 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-05 15:26:01,836 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-05 15:26:01,843 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-05 15:26:01,845 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-05 15:26:01,845 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-05 15:26:01,871 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-05 15:26:01,871 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-05 15:26:01,876 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-05 15:26:01,876 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-05 15:26:01,877 - news_digest - INFO - [NEWS] News Collector: Starting news collection
+2025-10-05 15:26:01,881 - news_digest - INFO - [CACHE] Using 5 cached articles
+2025-10-05 15:26:01,885 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-05 15:26:01,886 - news_digest - INFO - [OK] Orchestrator: Collection validated - 5 articles
+2025-10-05 15:26:01,891 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-05 15:26:01,894 - news_digest - INFO - [OK] News Collector: Processed 3 articles
+2025-10-05 15:26:01,899 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-05 15:26:01,899 - news_digest - INFO - [OK] Orchestrator: Routing 3 articles to summarizer
+2025-10-05 15:26:01,900 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-05 15:26:01,937 - news_digest - INFO - [CACHE] Using 3 cached summaries, generating 3 new ones
+2025-10-05 15:26:03,640 - news_digest - INFO - ✅ Generated summary for article d5b10032df0748f2
+2025-10-05 15:26:04,422 - news_digest - INFO - ✅ Generated summary for article 42d8ea0f46a2230f
+2025-10-05 15:26:05,385 - news_digest - INFO - ✅ Generated summary for article 815e7a4f0962e047
+2025-10-05 15:26:05,386 - news_digest - INFO - [BATCH] Generated 3 summaries, 0 errors
+2025-10-05 15:26:05,423 - news_digest - INFO - [CACHE] Cached 3 summaries
+2025-10-05 15:26:05,423 - news_digest - INFO - [FILTER] Valid summaries: 3 cached + 3 new = 6 total
+2025-10-05 15:26:05,424 - news_digest - INFO - [OK] Summarizer: Generated 6 summaries (3 cached, 3 new)
+2025-10-05 15:26:05,428 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-05 15:26:05,428 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 6 summaries
+2025-10-05 15:26:05,434 - news_digest - INFO - 🔄 Orchestrator: Routing to Bias Analyst
+2025-10-05 15:26:05,434 - news_digest - INFO - ✅ Orchestrator: Routing 6 summaries to Bias Analyst
+2025-10-05 15:26:05,435 - news_digest - INFO - ⚖️ Bias Analyst: Starting bias analysis
+2025-10-05 15:26:05,435 - news_digest - INFO - 📊 Using orchestrator priority: 2 articles
+2025-10-05 15:26:05,436 - news_digest - INFO - [CACHE] Using 0 cached analyses, generating 2 new ones
+2025-10-05 15:26:36,827 - news_digest - INFO - [CACHE] Cached 2 bias analyses
+2025-10-05 15:26:36,828 - news_digest - INFO - [OK] Bias Analyst: Generated 2 analyses (0 cached, 2 new)
+2025-10-05 15:26:36,832 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-05 15:26:36,832 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 2 analyses
+2025-10-05 15:26:36,835 - news_digest - INFO - [NEWSLETTER] Newsletter Composer: Creating newsletter
+2025-10-05 15:26:36,835 - news_digest - INFO - [CLUSTER] Processing 6 valid summaries out of 6 total
+2025-10-05 15:26:36,836 - news_digest - ERROR - [ERROR] Article clustering failed: 'NoneType' object has no attribute 'get'
+2025-10-05 15:26:36,851 - news_digest - ERROR - [TRACE] Traceback (most recent call last):
+  File "C:\Users\user\Desktop\THEFUCKINGPROJECT\news-digest\app\agents\newsletter_composer.py", line 203, in _cluster_articles
+    "perspective_balance": self._analyze_cluster_perspective(general_articles),
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\THEFUCKINGPROJECT\news-digest\app\agents\newsletter_composer.py", line 566, in _analyze_cluster_perspective
+    leaning = bias_analysis.get("political_leaning", "unknown")
+              ^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+2025-10-05 15:26:36,853 - news_digest - INFO - [FALLBACK] Created single cluster with 6 articles
+2025-10-05 15:27:12,031 - news_digest - INFO - [OK] Newsletter Composer: Created newsletter with 4 sections
+2025-10-05 15:27:12,035 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-05 15:27:12,035 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.33
+2025-10-05 15:27:12,037 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-05 15:30:12,347 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-05 15:30:12,349 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-05 15:30:43,685 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-05 15:30:43,852 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-05 15:30:43,859 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-05 15:30:43,861 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-05 15:30:43,861 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-05 15:30:43,889 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-05 15:30:43,919 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-05 15:30:43,951 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-05 15:30:43,956 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-05 15:30:43,974 - news_digest - INFO - [NEWS] News Collector: Starting news collection
+2025-10-05 15:30:43,981 - news_digest - INFO - [CACHE] Using 5 cached articles
+2025-10-05 15:30:43,986 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-05 15:30:43,986 - news_digest - INFO - [OK] Orchestrator: Collection validated - 5 articles
+2025-10-05 15:30:43,993 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-05 15:30:43,997 - news_digest - INFO - [OK] News Collector: Processed 3 articles
+2025-10-05 15:30:44,002 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-05 15:30:44,020 - news_digest - INFO - [OK] Orchestrator: Routing 3 articles to summarizer
+2025-10-05 15:30:44,020 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-05 15:30:44,046 - news_digest - INFO - [CACHE] Using 3 cached summaries, generating 3 new ones
+2025-10-05 15:30:45,532 - news_digest - INFO - ✅ Generated summary for article d5b10032df0748f2
+2025-10-05 15:30:46,353 - news_digest - INFO - ✅ Generated summary for article 42d8ea0f46a2230f
+2025-10-05 15:30:47,197 - news_digest - INFO - ✅ Generated summary for article 815e7a4f0962e047
+2025-10-05 15:30:47,198 - news_digest - INFO - [BATCH] Generated 3 summaries, 0 errors
+2025-10-05 15:30:47,234 - news_digest - INFO - [CACHE] Cached 3 summaries
+2025-10-05 15:30:47,234 - news_digest - INFO - [FILTER] Valid summaries: 3 cached + 3 new = 6 total
+2025-10-05 15:30:47,235 - news_digest - INFO - [OK] Summarizer: Generated 6 summaries (3 cached, 3 new)
+2025-10-05 15:30:47,240 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-05 15:30:47,241 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 6 summaries
+2025-10-05 15:30:47,248 - news_digest - INFO - 🔄 Orchestrator: Routing to Bias Analyst
+2025-10-05 15:30:47,249 - news_digest - INFO - ✅ Orchestrator: Routing 6 summaries to Bias Analyst
+2025-10-05 15:30:47,249 - news_digest - INFO - ⚖️ Bias Analyst: Starting bias analysis
+2025-10-05 15:30:47,249 - news_digest - INFO - 📊 Using orchestrator priority: 2 articles
+2025-10-05 15:30:47,280 - news_digest - INFO - [CACHE] Using 1 cached analyses, generating 2 new ones
+2025-10-05 15:31:14,010 - news_digest - INFO - [CACHE] Cached 2 bias analyses
+2025-10-05 15:31:14,011 - news_digest - INFO - [OK] Bias Analyst: Generated 3 analyses (1 cached, 2 new)
+2025-10-05 15:31:14,015 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-05 15:31:14,015 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 3 analyses
+2025-10-05 15:31:14,018 - news_digest - INFO - [NEWSLETTER] Newsletter Composer: Creating newsletter
+2025-10-05 15:31:14,019 - news_digest - INFO - [CLUSTER] Processing 6 valid summaries out of 6 total
+2025-10-05 15:31:14,019 - news_digest - ERROR - [ERROR] Article clustering failed: 'NoneType' object has no attribute 'get'
+2025-10-05 15:31:14,021 - news_digest - ERROR - [TRACE] Traceback (most recent call last):
+  File "C:\Users\user\Desktop\THEFUCKINGPROJECT\news-digest\app\agents\newsletter_composer.py", line 203, in _cluster_articles
+    "perspective_balance": self._analyze_cluster_perspective(general_articles),
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\THEFUCKINGPROJECT\news-digest\app\agents\newsletter_composer.py", line 566, in _analyze_cluster_perspective
+    leaning = bias_analysis.get("political_leaning", "unknown")
+              ^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+2025-10-05 15:31:14,021 - news_digest - INFO - [FALLBACK] Created single cluster with 6 articles
+2025-10-05 15:31:47,095 - news_digest - INFO - [OK] Newsletter Composer: Created newsletter with 4 sections
+2025-10-05 15:31:47,099 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-05 15:31:47,099 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.33
+2025-10-05 15:31:47,101 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-05 15:31:53,612 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-05 15:31:53,614 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-05 15:32:00,109 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-05 15:32:00,112 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-05 15:38:36,499 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-05 15:38:36,663 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-05 15:38:36,670 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-05 15:38:36,672 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-05 15:38:36,672 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-05 15:38:36,701 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-05 15:38:36,701 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-05 15:38:36,705 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-05 15:38:36,705 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-05 15:38:36,705 - news_digest - INFO - [NEWS] News Collector: Starting news collection
+2025-10-05 15:38:36,707 - news_digest - INFO - [CACHE] Using 5 cached articles
+2025-10-05 15:38:36,713 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-05 15:38:36,713 - news_digest - INFO - [OK] Orchestrator: Collection validated - 5 articles
+2025-10-05 15:38:36,719 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-05 15:38:36,722 - news_digest - INFO - [OK] News Collector: Processed 3 articles
+2025-10-05 15:38:36,726 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-05 15:38:36,727 - news_digest - INFO - [OK] Orchestrator: Routing 3 articles to summarizer
+2025-10-05 15:38:36,727 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-05 15:38:36,755 - news_digest - INFO - [CACHE] Using 3 cached summaries, generating 3 new ones
+2025-10-05 15:38:38,421 - news_digest - INFO - ✅ Generated summary for article d5b10032df0748f2
+2025-10-05 15:38:39,199 - news_digest - INFO - ✅ Generated summary for article 42d8ea0f46a2230f
+2025-10-05 15:38:40,083 - news_digest - INFO - ✅ Generated summary for article 815e7a4f0962e047
+2025-10-05 15:38:40,084 - news_digest - INFO - [BATCH] Generated 3 summaries, 0 errors
+2025-10-05 15:38:40,117 - news_digest - INFO - [CACHE] Cached 3 summaries
+2025-10-05 15:38:40,117 - news_digest - INFO - [FILTER] Valid summaries: 3 cached + 3 new = 6 total
+2025-10-05 15:38:40,118 - news_digest - INFO - [OK] Summarizer: Generated 6 summaries (3 cached, 3 new)
+2025-10-05 15:38:40,122 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-05 15:38:40,122 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 6 summaries
+2025-10-05 15:38:40,128 - news_digest - INFO - 🔄 Orchestrator: Routing to Bias Analyst
+2025-10-05 15:38:40,128 - news_digest - INFO - ✅ Orchestrator: Routing 6 summaries to Bias Analyst
+2025-10-05 15:38:40,129 - news_digest - INFO - ⚖️ Bias Analyst: Starting bias analysis
+2025-10-05 15:38:40,129 - news_digest - INFO - 📊 Using orchestrator priority: 2 articles
+2025-10-05 15:38:40,156 - news_digest - INFO - [CACHE] Using 1 cached analyses, generating 2 new ones
+2025-10-05 15:39:06,020 - news_digest - INFO - [CACHE] Cached 2 bias analyses
+2025-10-05 15:39:06,021 - news_digest - INFO - [OK] Bias Analyst: Generated 3 analyses (1 cached, 2 new)
+2025-10-05 15:39:06,025 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-05 15:39:06,025 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 3 analyses
+2025-10-05 15:39:06,029 - news_digest - INFO - [NEWSLETTER] Newsletter Composer: Creating newsletter
+2025-10-05 15:39:06,030 - news_digest - INFO - [CLUSTER] Processing 6 valid summaries out of 6 total
+2025-10-05 15:39:06,032 - news_digest - ERROR - [ERROR] Article clustering failed: 'NoneType' object has no attribute 'get'
+2025-10-05 15:39:06,034 - news_digest - ERROR - [TRACE] Traceback (most recent call last):
+  File "C:\Users\user\Desktop\THEFUCKINGPROJECT\news-digest\app\agents\newsletter_composer.py", line 203, in _cluster_articles
+    "perspective_balance": self._analyze_cluster_perspective(general_articles),
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\THEFUCKINGPROJECT\news-digest\app\agents\newsletter_composer.py", line 566, in _analyze_cluster_perspective
+    leaning = bias_analysis.get("political_leaning", "unknown")
+              ^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+2025-10-05 15:39:06,036 - news_digest - INFO - [FALLBACK] Created single cluster with 6 articles
+2025-10-05 15:39:36,614 - news_digest - INFO - [OK] Newsletter Composer: Created newsletter with 4 sections
+2025-10-05 15:39:36,618 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-05 15:39:36,618 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.33
+2025-10-05 15:39:36,621 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-05 15:40:56,398 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-05 15:40:56,579 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-05 15:40:56,584 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-05 15:40:56,622 - news_digest - INFO - [START] Starting News Digest API
+2025-10-05 15:40:56,622 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-05 15:40:56,623 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-05 15:40:56,623 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-05 15:41:06,349 - news_digest - INFO - Received digest request for categories: ['technology']
+2025-10-05 15:41:06,349 - news_digest - INFO - 🚀 Starting LangGraph workflow...
+2025-10-05 15:41:06,349 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-05 15:41:06,376 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-05 15:41:06,376 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-05 15:41:06,381 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-05 15:41:06,381 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-05 15:41:06,382 - news_digest - INFO - [NEWS] News Collector: Starting news collection
+2025-10-05 15:41:06,385 - news_digest - INFO - [CACHE] Using 5 cached articles
+2025-10-05 15:41:06,389 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-05 15:41:06,395 - news_digest - INFO - [OK] Orchestrator: Collection validated - 5 articles
+2025-10-05 15:41:06,404 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-05 15:41:06,407 - news_digest - INFO - [OK] News Collector: Processed 3 articles
+2025-10-05 15:41:06,412 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-05 15:41:06,412 - news_digest - INFO - [OK] Orchestrator: Routing 3 articles to summarizer
+2025-10-05 15:41:06,412 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-05 15:41:06,448 - news_digest - INFO - [CACHE] Using 3 cached summaries, generating 3 new ones
+2025-10-05 15:41:08,032 - news_digest - INFO - ✅ Generated summary for article d5b10032df0748f2
+2025-10-05 15:41:08,860 - news_digest - INFO - ✅ Generated summary for article 42d8ea0f46a2230f
+2025-10-05 15:41:09,892 - news_digest - INFO - ✅ Generated summary for article 815e7a4f0962e047
+2025-10-05 15:41:09,893 - news_digest - INFO - [BATCH] Generated 3 summaries, 0 errors
+2025-10-05 15:41:09,943 - news_digest - INFO - [CACHE] Cached 3 summaries
+2025-10-05 15:41:09,943 - news_digest - INFO - [FILTER] Valid summaries: 3 cached + 3 new = 6 total
+2025-10-05 15:41:09,944 - news_digest - INFO - [OK] Summarizer: Generated 6 summaries (3 cached, 3 new)
+2025-10-05 15:41:09,948 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-05 15:41:09,948 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 6 summaries
+2025-10-05 15:41:09,954 - news_digest - INFO - 🔄 Orchestrator: Routing to Bias Analyst
+2025-10-05 15:41:09,954 - news_digest - INFO - ✅ Orchestrator: Routing 6 summaries to Bias Analyst
+2025-10-05 15:41:09,955 - news_digest - INFO - ⚖️ Bias Analyst: Starting bias analysis
+2025-10-05 15:41:09,955 - news_digest - INFO - 📊 Using orchestrator priority: 2 articles
+2025-10-05 15:41:09,989 - news_digest - INFO - [CACHE] Using 1 cached analyses, generating 2 new ones
+2025-10-05 15:41:49,076 - news_digest - INFO - [CACHE] Cached 2 bias analyses
+2025-10-05 15:41:49,076 - news_digest - INFO - [OK] Bias Analyst: Generated 3 analyses (1 cached, 2 new)
+2025-10-05 15:41:49,080 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-05 15:41:49,081 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 3 analyses
+2025-10-05 15:41:49,085 - news_digest - INFO - [NEWSLETTER] Newsletter Composer: Creating newsletter
+2025-10-05 15:41:49,085 - news_digest - INFO - [CLUSTER] Processing 6 valid summaries out of 6 total
+2025-10-05 15:41:49,085 - news_digest - ERROR - [ERROR] Article clustering failed: 'NoneType' object has no attribute 'get'
+2025-10-05 15:41:49,087 - news_digest - ERROR - [TRACE] Traceback (most recent call last):
+  File "C:\Users\user\Desktop\THEFUCKINGPROJECT\news-digest\app\agents\newsletter_composer.py", line 203, in _cluster_articles
+    "perspective_balance": self._analyze_cluster_perspective(general_articles),
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\THEFUCKINGPROJECT\news-digest\app\agents\newsletter_composer.py", line 566, in _analyze_cluster_perspective
+    leaning = bias_analysis.get("political_leaning", "unknown")
+              ^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+2025-10-05 15:41:49,088 - news_digest - INFO - [FALLBACK] Created single cluster with 6 articles
+2025-10-05 15:42:21,710 - news_digest - INFO - [OK] Newsletter Composer: Created newsletter with 4 sections
+2025-10-05 15:42:21,714 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-05 15:42:21,715 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.33
+2025-10-05 15:42:21,717 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-05 15:44:50,179 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-05 15:44:50,179 - news_digest - INFO - [OK] Cache manager closed
+2025-10-05 15:53:37,598 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-05 15:53:37,763 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-05 15:53:37,768 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-05 15:53:37,805 - news_digest - INFO - [START] Starting News Digest API
+2025-10-05 15:53:37,805 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-05 15:53:37,808 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-05 15:53:37,808 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-05 15:54:04,311 - news_digest - INFO - Received digest request for categories: ['technology']
+2025-10-05 15:54:04,312 - news_digest - INFO - 🚀 Starting LangGraph workflow...
+2025-10-05 15:54:04,312 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-05 15:54:04,338 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-05 15:54:04,338 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-05 15:54:04,342 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-05 15:54:04,343 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-05 15:54:04,343 - news_digest - INFO - [NEWS] News Collector: Starting news collection
+2025-10-05 15:54:04,365 - news_digest - ERROR - RSS parsing failed for https://feeds.arstechnica.com/arstechnica/index: No module named 'cgi'
+2025-10-05 15:54:04,368 - news_digest - ERROR - RSS parsing failed for https://techcrunch.com/feed/: No module named 'cgi'
+2025-10-05 15:54:04,370 - news_digest - ERROR - RSS parsing failed for https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml: No module named 'cgi'
+2025-10-05 15:54:04,841 - news_digest - INFO - [FETCH] NewsAPI: Fetched 5 articles for technology
+2025-10-05 15:54:04,965 - news_digest - INFO - [CACHE] Cached articles for categories: ['technology']
+2025-10-05 15:54:04,965 - news_digest - INFO - [OK] News Collector: Collected 5 unique articles
+2025-10-05 15:54:04,969 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-05 15:54:04,970 - news_digest - INFO - [OK] Orchestrator: Collection validated - 5 articles
+2025-10-05 15:54:04,976 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-05 15:54:04,980 - news_digest - INFO - [OK] News Collector: Processed 4 articles
+2025-10-05 15:54:04,985 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-05 15:54:04,985 - news_digest - INFO - [OK] Orchestrator: Routing 4 articles to summarizer
+2025-10-05 15:54:04,985 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-05 15:54:04,986 - news_digest - INFO - [CACHE] Using 0 cached summaries, generating 4 new ones
+2025-10-05 15:54:06,502 - news_digest - INFO - ✅ Generated summary for article 415b3a2b65f6940c
+2025-10-05 15:54:07,178 - news_digest - INFO - ✅ Generated summary for article d5b10032df0748f2
+2025-10-05 15:54:08,800 - news_digest - INFO - ✅ Generated summary for article 42d8ea0f46a2230f
+2025-10-05 15:54:09,496 - news_digest - INFO - ✅ Generated summary for article 815e7a4f0962e047
+2025-10-05 15:54:09,497 - news_digest - INFO - [BATCH] Generated 4 summaries, 0 errors
+2025-10-05 15:54:09,556 - news_digest - INFO - [CACHE] Cached 4 summaries
+2025-10-05 15:54:09,556 - news_digest - INFO - [FILTER] Valid summaries: 0 cached + 4 new = 4 total
+2025-10-05 15:54:09,556 - news_digest - INFO - [OK] Summarizer: Generated 4 summaries (0 cached, 4 new)
+2025-10-05 15:54:09,560 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-05 15:54:09,561 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 4 summaries
+2025-10-05 15:54:09,566 - news_digest - INFO - 🔄 Orchestrator: Routing to Bias Analyst
+2025-10-05 15:54:09,566 - news_digest - INFO - ✅ Orchestrator: Routing 4 summaries to Bias Analyst
+2025-10-05 15:54:09,566 - news_digest - INFO - ⚖️ Bias Analyst: Starting bias analysis
+2025-10-05 15:54:09,566 - news_digest - INFO - 📊 Using orchestrator priority: 1 articles
+2025-10-05 15:54:09,567 - news_digest - INFO - 📊 Added 0 additional articles for analysis
+2025-10-05 15:54:09,567 - news_digest - INFO - [CACHE] Using 0 cached analyses, generating 2 new ones
+2025-10-05 15:54:35,232 - news_digest - INFO - [CACHE] Cached 2 bias analyses
+2025-10-05 15:54:35,232 - news_digest - INFO - [OK] Bias Analyst: Generated 2 analyses (0 cached, 2 new)
+2025-10-05 15:54:35,236 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-05 15:54:35,236 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 2 analyses
+2025-10-05 15:54:35,240 - news_digest - INFO - [NEWSLETTER] Newsletter Composer: Creating newsletter
+2025-10-05 15:54:35,240 - news_digest - INFO - [CLUSTER] Processing 4 valid summaries out of 4 total
+2025-10-05 15:54:35,240 - news_digest - ERROR - [ERROR] Article clustering failed: 'NoneType' object has no attribute 'get'
+2025-10-05 15:54:35,242 - news_digest - ERROR - [TRACE] Traceback (most recent call last):
+  File "C:\Users\user\Desktop\THEFUCKINGPROJECT\news-digest\app\agents\newsletter_composer.py", line 203, in _cluster_articles
+    "perspective_balance": self._analyze_cluster_perspective(general_articles),
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\THEFUCKINGPROJECT\news-digest\app\agents\newsletter_composer.py", line 566, in _analyze_cluster_perspective
+    leaning = bias_analysis.get("political_leaning", "unknown")
+              ^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+2025-10-05 15:54:35,243 - news_digest - INFO - [FALLBACK] Created single cluster with 4 articles
+2025-10-05 15:55:23,938 - news_digest - INFO - [OK] Newsletter Composer: Created newsletter with 4 sections
+2025-10-05 15:55:23,942 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-05 15:55:23,942 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.00
+2025-10-05 15:55:23,945 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-05 15:55:23,945 - news_digest - WARNING - No digest_id in final_state, cannot store result
+2025-10-05 15:55:23,947 - news_digest - INFO - 📄 Exported newsletter JSON: None_newsletter.json
+2025-10-05 15:55:23,949 - news_digest - INFO - 📄 Exported newsletter HTML: None_newsletter.html
+2025-10-05 15:55:23,952 - news_digest - INFO - 📄 Exported newsletter Markdown: None_newsletter.md
+2025-10-05 15:55:23,952 - news_digest - INFO - 📄 Newsletter exported to files: None
+2025-10-05 16:07:13,526 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-05 16:07:13,527 - news_digest - INFO - [OK] Cache manager closed

@@ -1,0 +1,1 @@
+"""Core module for news digest application"""

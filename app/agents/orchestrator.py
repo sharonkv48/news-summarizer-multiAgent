@@ -1,0 +1,442 @@
+# Moderately smart orchestrator
+import logging
+from typing import Dict, List, Any, Optional, Tuple
+from datetime import datetime
+import json
+
+from ..core.clients import azure_clients
+from ..core.config import settings
+from ..services.cache import cache_manager
+from ..services.validation import ValidationService
+from ..utils.logger import logger
+
+class OrchestratorAgent:
+    """Moderately smart orchestrator that coordinates the multi-agent workflow"""
+    
+    def __init__(self):
+        self.validation_service = ValidationService()
+        self.retry_counts: Dict[str, int] = {}
+        self.max_retries = settings.MAX_RETRY_ATTEMPTS
+    
+    async def initialize_workflow(self, state: Dict[str, Any]) -> Dict[str, Any]:
+        """Initialize and validate the workflow state"""
+        try:
+            logger.info("[TARGET] Orchestrator: Initializing workflow")
+            
+            # [OK] FIX: Ensure all list fields are initialized
+            list_fields = [
+                'raw_articles', 'collection_errors', 'processed_articles', 
+                'processing_errors', 'summaries', 'summarization_errors',
+                'bias_analyses', 'bias_analysis_errors', 'clusters', 
+                'synthesis_errors', 'output_errors', 'completed_steps',
+                'orchestrator_decisions'  # ← ADD THIS LINE
+            ]
+            
+            for field in list_fields:
+                if field not in state or state[field] is None:
+                    state[field] = []
+                    logger.debug(f"[PROCESS] Initialized {field} to empty list")
+            
+            # Initialize dict fields
+            dict_fields = ['retry_count', 'validation_passed', 'quality_scores']
+            for field in dict_fields:
+                if field not in state or state[field] is None:
+                    state[field] = {}
+                    logger.debug(f"[PROCESS] Initialized {field} to empty dict")
+            
+            # Validate input parameters
+            validation_result = await self.validation_service.validate_input(state)
+            if not validation_result["valid"]:
+                raise ValueError(f"Input validation failed: {validation_result['errors']}")
+            
+            # Initialize state metadata
+            state.update({
+                "current_step": "initialize",
+                "workflow_started_at": datetime.now().isoformat()
+            })
+            
+            logger.info("[OK] Orchestrator: Workflow initialized successfully")
+            return state
+            
+        except Exception as e:
+            logger.error(f"[ERROR] Orchestrator: Workflow initialization failed: {str(e)}")
+            raise
+    
+    async def route_to_collector(self, state: Dict[str, Any]) -> Dict[str, Any]:
+        """Route to news collector with validation"""
+        try:
+            logger.info("[RETRY] Orchestrator: Routing to News Collector")
+            
+            # Record decision
+            decision = {
+                "step": "route_to_collector",
+                "timestamp": datetime.now().isoformat(),
+                "decision": "proceed_with_collection",
+                "reason": "Input validation passed, proceeding with news collection"
+            }
+            state["orchestrator_decisions"].append(decision)
+            
+            # Validate we have necessary parameters
+            if not state.get("categories") or not state.get("max_articles"):
+                raise ValueError("Missing required parameters for news collection")
+            
+            state["current_step"] = "news_collection"
+            state["validation_passed"]["pre_collection"] = True
+            
+            logger.info("[OK] Orchestrator: Successfully routed to News Collector")
+            return state
+            
+        except Exception as e:
+            logger.error(f"[ERROR] Orchestrator: Failed to route to collector: {str(e)}")
+            state.setdefault("collection_errors", []).append(f"Orchestrator routing error: {str(e)}")
+            raise
+    
+    async def validate_collection_results(self, state: Dict[str, Any]) -> Dict[str, Any]:
+        """Validate news collection results and decide next steps"""
+        try:
+            logger.info("[VALIDATE] Orchestrator: Validating collection results")
+            
+            raw_articles = state.get("raw_articles", [])
+            collection_errors = state.get("collection_errors", [])
+            
+            # Check if collection was successful
+            if collection_errors and len(raw_articles) == 0:
+                decision = {
+                    "step": "validate_collection",
+                    "timestamp": datetime.now().isoformat(),
+                    "decision": "retry_collection",
+                    "reason": "Collection failed with errors and no articles retrieved"
+                }
+                
+                retry_count = state["retry_count"].get("collection", 0)
+                if retry_count < self.max_retries:
+                    state["retry_count"]["collection"] = retry_count + 1
+                    state["current_step"] = "news_collection"  # Retry collection
+                    decision["decision"] = "retry_collection"
+                    decision["reason"] = f"Retry attempt {retry_count + 1}"
+                else:
+                    decision["decision"] = "abort_workflow"
+                    decision["reason"] = "Max retries exceeded for collection"
+                    raise ValueError("News collection failed after maximum retries")
+                    
+                state["orchestrator_decisions"].append(decision)
+                return state
+            
+            # Validate article quality and quantity
+            validation_result = await self.validation_service.validate_articles(raw_articles)
+            
+            if not validation_result["valid"]:
+                logger.warning(f"Article validation issues: {validation_result['warnings']}")
+            
+            decision = {
+                "step": "validate_collection",
+                "timestamp": datetime.now().isoformat(),
+                "decision": "proceed_to_processing",
+                "reason": f"Collection successful: {len(raw_articles)} articles, {len(collection_errors)} errors",
+                "validation_result": validation_result
+            }
+            
+            state["orchestrator_decisions"].append(decision)
+            state["validation_passed"]["collection"] = True
+            state["quality_scores"]["collection"] = validation_result.get("quality_score", 0.8)
+            state["current_step"] = "article_processing"
+            
+            logger.info(f"[OK] Orchestrator: Collection validated - {len(raw_articles)} articles")
+            return state
+            
+        except Exception as e:
+            logger.error(f"[ERROR] Orchestrator: Collection validation failed: {str(e)}")
+            state.setdefault("processing_errors", []).append(f"Collection validation error: {str(e)}")
+            raise
+    
+    async def route_to_summarizer(self, state: Dict[str, Any]) -> Dict[str, Any]:
+        """Route articles to summarizer with optimization decisions"""
+        try:
+            logger.info("[RETRY] Orchestrator: Routing to Summarizer")
+            
+            processed_articles = state.get("processed_articles", [])
+            
+            if not processed_articles:
+                raise ValueError("No processed articles available for summarization")
+            
+            # Make strategic decisions about summarization
+            summarization_strategy = await self._determine_summarization_strategy(processed_articles)
+            
+            decision = {
+                "step": "route_to_summarizer",
+                "timestamp": datetime.now().isoformat(),
+                "decision": "proceed_with_summarization",
+                "strategy": summarization_strategy,
+                "article_count": len(processed_articles),
+                "reason": f"Using {summarization_strategy} strategy for {len(processed_articles)} articles"
+            }
+            
+            state["orchestrator_decisions"].append(decision)
+            state["summarization_strategy"] = summarization_strategy
+            state["current_step"] = "summarization"
+            state["validation_passed"]["pre_summarization"] = True
+            
+            logger.info(f"[OK] Orchestrator: Routing {len(processed_articles)} articles to summarizer")
+            return state
+            
+        except Exception as e:
+            logger.error(f"[ERROR] Orchestrator: Failed to route to summarizer: {str(e)}")
+            state.setdefault("summarization_errors", []).append(f"Orchestrator routing error: {str(e)}")
+            raise
+    
+    async def validate_summarization_results(self, state: Dict[str, Any]) -> Dict[str, Any]:
+        """Validate summarization results and handle failures"""
+        try:
+            logger.info("[VALIDATE] Orchestrator: Validating summarization results")
+            
+            summaries = state.get("summaries", [])
+            summarization_errors = state.get("summarization_errors", [])
+            
+            # Check summarization success rate
+            success_rate = len(summaries) / len(state.get("processed_articles", [])) if state.get("processed_articles") else 0
+            
+            if success_rate < 0.5:  # If less than 50% success
+                retry_count = state["retry_count"].get("summarization", 0)
+                
+                if retry_count < self.max_retries:
+                    decision = {
+                        "step": "validate_summarization",
+                        "timestamp": datetime.now().isoformat(),
+                        "decision": "retry_summarization",
+                        "reason": f"Low success rate ({success_rate:.2f}), retry attempt {retry_count + 1}",
+                        "success_rate": success_rate
+                    }
+                    
+                    state["retry_count"]["summarization"] = retry_count + 1
+                    state["current_step"] = "summarization"
+                else:
+                    decision = {
+                        "step": "validate_summarization",
+                        "timestamp": datetime.now().isoformat(),
+                        "decision": "continue_with_partial",
+                        "reason": f"Max retries exceeded, continuing with {len(summaries)} summaries",
+                        "success_rate": success_rate
+                    }
+                    state["current_step"] = "bias_analysis"
+                    
+            else:
+                decision = {
+                    "step": "validate_summarization",
+                    "timestamp": datetime.now().isoformat(),
+                    "decision": "proceed_to_bias_analysis",
+                    "reason": f"Summarization successful: {len(summaries)} summaries generated",
+                    "success_rate": success_rate
+                }
+                state["current_step"] = "bias_analysis"
+            
+            state["orchestrator_decisions"].append(decision)
+            state["validation_passed"]["summarization"] = success_rate >= 0.3  # Minimum threshold
+            state["quality_scores"]["summarization"] = success_rate
+            
+            logger.info(f"[OK] Orchestrator: Summarization validated - {len(summaries)} summaries")
+            return state
+            
+        except Exception as e:
+            logger.error(f"[ERROR] Orchestrator: Summarization validation failed: {str(e)}")
+            state.setdefault("bias_analysis_errors", []).append(f"Summarization validation error: {str(e)}")
+            raise
+    
+    async def route_to_bias_analyst(self, state: Dict[str, Any]) -> Dict[str, Any]:
+        """Route to bias analyst with better prioritization"""
+        try:
+            logger.info("🔄 Orchestrator: Routing to Bias Analyst")
+            
+            summaries = state.get("summaries", [])
+            
+            # ✅ FIX: Filter invalid summaries
+            valid_summaries = [s for s in summaries if s is not None and isinstance(s, dict)]
+            
+            if not valid_summaries:
+                logger.warning("No valid summaries available for bias analysis")
+                state["current_step"] = "synthesis"  # Skip bias analysis
+                return state
+            
+            # ✅ FIX: Create better prioritization logic
+            prioritization_result = await self._create_better_prioritization(valid_summaries)
+            
+            decision = {
+                "step": "route_to_bias_analyst",
+                "timestamp": datetime.now().isoformat(),
+                "decision": "proceed_with_bias_analysis",
+                "prioritization": prioritization_result,
+                "articles_to_analyze": len(prioritization_result.get("high_priority", [])),
+                "reason": f"Prioritized {len(prioritization_result.get('high_priority', []))} articles for deep analysis"
+            }
+            
+            state["orchestrator_decisions"].append(decision)
+            state["bias_analysis_priority"] = prioritization_result
+            state["current_step"] = "bias_analysis"
+            state["validation_passed"]["pre_bias_analysis"] = True
+            
+            logger.info(f"✅ Orchestrator: Routing {len(valid_summaries)} summaries to Bias Analyst")
+            return state
+            
+        except Exception as e:
+            logger.error(f"❌ Orchestrator: Failed to route to bias analyst: {str(e)}")
+            state.setdefault("bias_analysis_errors", []).append(f"Orchestrator routing error: {str(e)}")
+            # Don't fail the workflow, just skip bias analysis
+            state["current_step"] = "synthesis"
+            return state
+    
+    async def validate_bias_analysis_results(self, state: Dict[str, Any]) -> Dict[str, Any]:
+        """Validate bias analysis results"""
+        try:
+            logger.info("[VALIDATE] Orchestrator: Validating bias analysis results")
+            
+            bias_analyses = state.get("bias_analyses", [])
+            bias_errors = state.get("bias_analysis_errors", [])
+            
+            # Basic validation of bias analysis results
+            validation_result = await self.validation_service.validate_bias_analyses(bias_analyses)
+            
+            decision = {
+                "step": "validate_bias_analysis",
+                "timestamp": datetime.now().isoformat(),
+                "decision": "proceed_to_synthesis",
+                "reason": f"Bias analysis completed: {len(bias_analyses)} analyses, {len(bias_errors)} errors",
+                "validation_result": validation_result
+            }
+            
+            state["orchestrator_decisions"].append(decision)
+            state["validation_passed"]["bias_analysis"] = validation_result["valid"]
+            state["quality_scores"]["bias_analysis"] = validation_result.get("quality_score", 0.8)
+            state["current_step"] = "synthesis"
+            
+            logger.info(f"[OK] Orchestrator: Bias analysis validated - {len(bias_analyses)} analyses")
+            return state
+            
+        except Exception as e:
+            logger.error(f"[ERROR] Orchestrator: Bias analysis validation failed: {str(e)}")
+            state.setdefault("synthesis_errors", []).append(f"Bias analysis validation error: {str(e)}")
+            raise
+    
+    async def finalize_workflow(self, state: Dict[str, Any]) -> Dict[str, Any]:
+        """Finalize workflow and prepare output"""
+        try:
+            logger.info("[SUCCESS] Orchestrator: Finalizing workflow")
+            
+            # Calculate overall quality score
+            quality_scores = state.get("quality_scores", {})
+            overall_quality = sum(quality_scores.values()) / len(quality_scores) if quality_scores else 0.8
+            
+            # Prepare final output
+            final_output = {
+                "digest_id": state.get("digest_id", f"digest_{datetime.now().strftime('%Y%m%d_%H%M%S')}"),
+                "generated_at": datetime.now().isoformat(),
+                "workflow_duration": await self._calculate_workflow_duration(state),
+                "overall_quality_score": overall_quality,
+                "articles_processed": len(state.get("processed_articles", [])),
+                "summaries_generated": len(state.get("summaries", [])),
+                "bias_analyses_completed": len(state.get("bias_analyses", [])),
+                "orchestrator_decisions": state.get("orchestrator_decisions", []),
+                "errors_encountered": self._count_total_errors(state)
+            }
+            
+            decision = {
+                "step": "finalize_workflow",
+                "timestamp": datetime.now().isoformat(),
+                "decision": "workflow_completed",
+                "reason": f"Workflow completed successfully with quality score: {overall_quality:.2f}",
+                "final_metrics": final_output
+            }
+            
+            state["orchestrator_decisions"].append(decision)
+            state["final_output"] = final_output
+            state["current_step"] = "completed"
+            state["completed_steps"].append("finalize")
+            
+            logger.info(f"[SUCCESS] Orchestrator: Workflow completed - Quality: {overall_quality:.2f}")
+            return state
+            
+        except Exception as e:
+            logger.error(f"[ERROR] Orchestrator: Workflow finalization failed: {str(e)}")
+            state.setdefault("output_errors", []).append(f"Finalization error: {str(e)}")
+            raise
+    
+    async def _determine_summarization_strategy(self, articles: List[Dict]) -> Dict[str, Any]:
+        """Determine optimal summarization strategy based on article characteristics"""
+        try:
+            # Simple strategy based on article count and content length
+            total_articles = len(articles)
+            avg_content_length = sum(len(article.get('content', '')) for article in articles) / total_articles if total_articles > 0 else 0
+            
+            strategy = {
+                "batch_size": min(5, total_articles),  # Process in small batches
+                "model": "gpt-35-turbo",  # Use cost-effective model
+                "max_tokens": 300 if avg_content_length > 1000 else 150,
+                "parallel_processing": total_articles > 3
+            }
+            
+            return strategy
+            
+        except Exception as e:
+            logger.warning(f"Failed to determine summarization strategy: {str(e)}")
+            return {"batch_size": 3, "model": "gpt-35-turbo", "max_tokens": 200, "parallel_processing": False}
+    
+    async def _create_better_prioritization(self, summaries: List[Dict]) -> Dict[str, Any]:
+        """Create better prioritization for bias analysis"""
+        try:
+            high_priority = []
+            medium_priority = []
+            
+            # Simple keyword-based prioritization
+            high_priority_keywords = ["political", "government", "election", "controversial", "debate"]
+            medium_priority_keywords = ["policy", "law", "bill", "regulation", "trump", "biden"]
+            
+            for i, summary in enumerate(summaries):
+                content = f"{summary.get('article_title', '')} {summary.get('summary', '')}".lower()
+                
+                # Check for high priority keywords
+                high_match = any(keyword in content for keyword in high_priority_keywords)
+                medium_match = any(keyword in content for keyword in medium_priority_keywords)
+                
+                if high_match:
+                    high_priority.append(i)
+                elif medium_match:
+                    medium_priority.append(i)
+            
+            # ✅ FIX: Ensure we have at least some articles to analyze
+            if not high_priority and not medium_priority:
+                # No keywords found, use first few articles
+                high_priority = list(range(min(2, len(summaries))))
+                medium_priority = list(range(2, min(4, len(summaries))))
+            
+            return {
+                "high_priority": high_priority,
+                "medium_priority": medium_priority,
+                "low_priority": [],  # We don't analyze low priority
+                "total_articles": len(summaries)
+            }
+            
+        except Exception as e:
+            logger.warning(f"Prioritization creation failed: {str(e)}")
+            # Fallback: analyze first few articles
+            return {
+                "high_priority": list(range(min(3, len(summaries)))),
+                "medium_priority": [],
+                "low_priority": [],
+                "total_articles": len(summaries)
+            }
+    
+    async def _calculate_workflow_duration(self, state: Dict[str, Any]) -> float:
+        """Calculate total workflow duration in seconds"""
+        try:
+            start_time = datetime.fromisoformat(state.get("workflow_started_at", datetime.now().isoformat()))
+            end_time = datetime.now()
+            return (end_time - start_time).total_seconds()
+        except:
+            return 0.0
+    
+    def _count_total_errors(self, state: Dict[str, Any]) -> int:
+        """Count total errors across all phases"""
+        error_fields = ["collection_errors", "processing_errors", "summarization_errors", 
+                       "bias_analysis_errors", "synthesis_errors", "output_errors"]
+        return sum(len(state.get(field, [])) for field in error_fields)
+
+# Global orchestrator instance
+orchestrator = OrchestratorAgent()

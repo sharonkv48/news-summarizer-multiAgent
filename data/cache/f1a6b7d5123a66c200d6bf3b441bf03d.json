@@ -1,0 +1,22 @@
+{
+  "key": "summary_42d8ea0f46a2230f",
+  "category": "summaries",
+  "value": {
+    "article_id": "42d8ea0f46a2230f",
+    "article_title": "Google reportedly testing MediaTek modem for Tensor G6 and Pixel 11 - 9to5Google",
+    "summary": "Google is reportedly testing a MediaTek modem for its upcoming Tensor G6 and Pixel 11 smartphones. This move comes shortly after the release of the Pixel 10. Rumors suggest that the Pixel 11 will feature the new MediaTek modem instead of the Qualcomm modem used in previous models. The switch is expected to take place in late 2024.",
+    "summary_length": 332,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-05T15:54:08.800357",
+    "source": "9to5google.com",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.559
+    },
+    "content_hash": "66f9bcd96f4c14f0b9f9fd3f90a77dca"
+  },
+  "created_at": "2025-10-05T15:54:09.528476",
+  "expires_at": "2025-10-06T15:54:09.528470",
+  "ttl_hours": 24
+}

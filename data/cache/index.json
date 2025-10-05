@@ -1,0 +1,52 @@
+{
+  "cache_entries": {
+    "news_articles": [
+      {
+        "key": "articles_technology_20251005",
+        "cache_key": "5286e7df9c202b24dda15354e0cc45d5",
+        "expires_at": "2025-10-05T21:54:04.950668",
+        "updated_at": "2025-10-05T15:54:04.963670"
+      }
+    ],
+    "summaries": [
+      {
+        "key": "summary_415b3a2b65f6940c",
+        "cache_key": "2d21e71176239d03e301576a22fcc7a0",
+        "expires_at": "2025-10-06T15:54:09.497422",
+        "updated_at": "2025-10-05T15:54:09.510592"
+      },
+      {
+        "key": "summary_d5b10032df0748f2",
+        "cache_key": "a9d9dc491316a87a221dc36829dbdad4",
+        "expires_at": "2025-10-06T15:54:09.514173",
+        "updated_at": "2025-10-05T15:54:09.526180"
+      },
+      {
+        "key": "summary_42d8ea0f46a2230f",
+        "cache_key": "f1a6b7d5123a66c200d6bf3b441bf03d",
+        "expires_at": "2025-10-06T15:54:09.528470",
+        "updated_at": "2025-10-05T15:54:09.540670"
+      },
+      {
+        "key": "summary_815e7a4f0962e047",
+        "cache_key": "3574e3b1870b2940c21f4f98648ac337",
+        "expires_at": "2025-10-06T15:54:09.542019",
+        "updated_at": "2025-10-05T15:54:09.554982"
+      }
+    ],
+    "bias_analyses": [
+      {
+        "key": "bias_analysis_815e7a4f0962e047",
+        "cache_key": "e55d00dca44f2ebeb3011e05e4728756",
+        "expires_at": "2025-10-07T15:54:35.205957",
+        "updated_at": "2025-10-05T15:54:35.218836"
+      },
+      {
+        "key": "bias_analysis_415b3a2b65f6940c",
+        "cache_key": "31a2be62600a5545ef4d959ce923aaa0",
+        "expires_at": "2025-10-07T15:54:35.220228",
+        "updated_at": "2025-10-05T15:54:35.231127"
+      }
+    ]
+  }
+}
