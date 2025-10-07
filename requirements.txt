@@ -13,3 +13,9 @@ pytest==7.4.3
 pytest-asyncio==0.21.1
 aiohttp
 feedparser==6.0.10
+streamlit
+requests
+pandas
+plotly
+slowapi
+pydantic-settings

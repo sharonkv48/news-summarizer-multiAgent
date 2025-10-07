@@ -1,0 +1,28 @@
+{
+  "key": "bias_analysis_104b84c8fb32b301",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "104b84c8fb32b301",
+    "article_title": "Max Scherzer, Chris Bassitt, Bo Bichette Left Off Blue Jays\u2019 ALDS Roster - MLB Trade Rumors",
+    "analysis_text": "1. **Political Leaning Assessment**: \n   - **Assessment**: Unknown\n   - **Confidence Level**: High\n   - **Rationale**: The content is focused on sports news, specifically the roster decisions of a baseball team for an upcoming series. There is no mention or implication of political issues, ideologies, or policies that would suggest a political leaning.\n\n2. **Sentiment Analysis**:\n   - **Assessment**: Neutral\n   - **Examples**: The article simply states facts about the team roster for an upcoming sports series. Phrases like \"The decision to leave out these notable players could impact the team's strategy and performance\" are speculative but not inherently positive or negative, as they do not favor one outcome or another.\n\n3. **Factuality Score and Evidence Quality Assessment**:\n   - **Assessment**: High\n   - **Rationale**: The article provides specific, verifiable information about the Blue Jays' roster for the ALDS, including the number of pitchers and position players. The mention of specific player names (Max Scherzer, Chris Bassitt, and Bo Bichette) who were left off the roster adds to the credibility and specificity of the report.\n\n4. **Specific Bias Indicators Found in the Text**:\n   - **Assessment**: None detected\n   - **Rationale**: The article does not use emotional or loaded language, nor does it present information in a one-sided manner. There is no selective reporting or omission of crucial facts that would be necessary to understand the news, and the framing does not favor any particular perspective or outcome.\n\n5. **Overall Objectivity Assessment**:\n   - **Assessment**: The article is objective.\n   - **Rationale**: It sticks to reporting specific, verifiable facts about the sports event and the team's roster decisions without adding subjective commentary or favoring any particular outcome or perspective. The tone is balanced and factual, suitable for the content being reported.\n\nIn conclusion, the news content analyzed is straightforward, focusing on the specifics of a sports team's roster decision without any political implications, emotional bias, or subjective sentiment. The reporting is factual and objective, making it a reliable source of information for the topic it covers.",
+    "priority": "medium",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-05T22:24:37.058834",
+    "political_leaning": "center",
+    "sentiment": "positive",
+    "factuality_score": 0.7,
+    "bias_confidence": "medium",
+    "bias_indicators": [
+      "one-sided",
+      "omission",
+      "selective reporting",
+      "framing"
+    ],
+    "key_findings": [],
+    "analysis_quality": "high",
+    "content_hash": "7c31bb3db3f5258d71cc70d61a27885a"
+  },
+  "created_at": "2025-10-05T22:24:37.098045",
+  "expires_at": "2025-10-07T22:24:37.098037",
+  "ttl_hours": 48
+}

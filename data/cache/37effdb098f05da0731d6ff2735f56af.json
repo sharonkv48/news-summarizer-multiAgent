@@ -1,0 +1,22 @@
+{
+  "key": "summary_f2fd6550c1ed4086",
+  "category": "summaries",
+  "value": {
+    "article_id": "f2fd6550c1ed4086",
+    "article_title": "The Antarctic Climate Shock Deepens As Collapsing Stratospheric Currents Accelerate Ice Melt, Disrupt Global Oceans, And Push Sea Levels Higher - Energy Reporters",
+    "summary": "Record-breaking Antarctic temperatures are signaling alarming climate changes as collapsing stratospheric currents are accelerating ice melt, disrupting global oceans, and raising sea levels. The collapse of the polar vortex speed is connected to changes in Pacific surface temperatures. This deepening Antarctic climate shock underscores the urgency of addressing climate change to mitigate its far-reaching impacts on the environment and sea levels globally.",
+    "summary_length": 460,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-06T00:06:11.291841",
+    "source": "Energy-reporters.com",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 2.15
+    },
+    "content_hash": "54501d6f3489f2df63c9b8a96e656e1e"
+  },
+  "created_at": "2025-10-06T00:06:18.353573",
+  "expires_at": "2025-10-07T00:06:18.353562",
+  "ttl_hours": 24
+}

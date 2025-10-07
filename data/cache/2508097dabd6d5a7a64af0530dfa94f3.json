@@ -1,0 +1,22 @@
+{
+  "key": "summary_c86e19cd7c1bd667",
+  "category": "summaries",
+  "value": {
+    "article_id": "c86e19cd7c1bd667",
+    "article_title": "Israel steps up deportations of flotilla activists - BBC",
+    "summary": "Israel has deported 137 activists who were detained during the interception of a flotilla attempting to deliver aid to Gaza. The activists were expelled by the Israeli foreign ministry on Saturday. This move is part of Israel's increased efforts to deport individuals involved in the flotilla.",
+    "summary_length": 293,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-06T00:06:09.883669",
+    "source": "BBC News",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.376
+    },
+    "content_hash": "d24eb49c38e54c36c81b17f9f41f03c3"
+  },
+  "created_at": "2025-10-06T00:06:18.333903",
+  "expires_at": "2025-10-07T00:06:18.333892",
+  "ttl_hours": 24
+}

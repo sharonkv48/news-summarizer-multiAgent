@@ -1,0 +1,22 @@
+{
+  "key": "summary_6f09bf540eb7e519",
+  "category": "summaries",
+  "value": {
+    "article_id": "6f09bf540eb7e519",
+    "article_title": "Rugby Championship: New Zealand beat Australia 28-14 in Perth - BBC",
+    "summary": "New Zealand defeated Australia 28-14 in Perth, with Quinn Tupaea scoring twice. Despite the win, New Zealand missed out on the Rugby Championship title as South Africa retained their crown by defeating Argentina.",
+    "summary_length": 212,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-05T22:23:45.455624",
+    "source": "BBC News",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 0.995
+    },
+    "content_hash": "714ee8ca4aff1c5bc9810ec76c17e5d6"
+  },
+  "created_at": "2025-10-05T22:23:47.963717",
+  "expires_at": "2025-10-06T22:23:47.963711",
+  "ttl_hours": 24
+}

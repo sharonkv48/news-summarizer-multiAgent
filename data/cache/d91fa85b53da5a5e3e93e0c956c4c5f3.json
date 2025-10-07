@@ -1,0 +1,22 @@
+{
+  "key": "summary_548c0b686ebd84bd",
+  "category": "summaries",
+  "value": {
+    "article_id": "548c0b686ebd84bd",
+    "article_title": "NYPD Reminder Ahead of Simchas Beis; Kids Program Announced - COLlive",
+    "summary": "The NYPD has issued a reminder ahead of the upcoming Simchas Beis HaShoeiva celebrations in Crown Heights, stating that vendors will not be permitted. Additionally, a children's program has been announced for the event. The reminder aims to ensure a smooth and safe experience for attendees during the festive nights.",
+    "summary_length": 317,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-06T16:47:49.070088",
+    "source": "COLlive - Chabad News",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.488
+    },
+    "content_hash": "302af7033aa9cb8466c20dcbda3333bb"
+  },
+  "created_at": "2025-10-06T16:47:59.835450",
+  "expires_at": "2025-10-07T16:47:59.835450",
+  "ttl_hours": 24
+}

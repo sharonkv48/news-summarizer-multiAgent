@@ -1,0 +1,22 @@
+{
+  "key": "summary_4938df84dc7b8340",
+  "category": "summaries",
+  "value": {
+    "article_id": "4938df84dc7b8340",
+    "article_title": "Jaguar Land Rover to restart some production after cyber-attack - BBC",
+    "summary": "Jaguar Land Rover is set to resume some production after being hit by a cyber-attack. The company plans to restart operations at its Wolverhampton plant first. The cyber-attack had disrupted JLR's manufacturing processes. The decision to restart production comes after addressing the issues caused by the attack. JLR is taking steps to recover from the cyber incident and get its production back on track.",
+    "summary_length": 405,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-07T10:30:30.726894",
+    "source": "BBC News",
+    "content_analysis": {
+      "original_length": 211,
+      "compression_ratio": 1.919
+    },
+    "content_hash": "e8cd507e701c7439bfb6eb9df641f956"
+  },
+  "created_at": "2025-10-07T10:30:35.764238",
+  "expires_at": "2025-10-08T10:30:35.764238",
+  "ttl_hours": 24
+}

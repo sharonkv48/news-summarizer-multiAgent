@@ -4,23 +4,25 @@
   "value": {
     "article_id": "90f959181f4ade09",
     "article_title": "5 Things To Know Before Starting Digimon Story: Time Stranger - Kotaku",
-    "analysis_text": "### Political Leaning Assessment:\n- **Political Leaning:** Unknown\n- **Confidence Level:** High\n\n**Rationale:** The content provided focuses on a video game and does not touch upon any political topics or ideologies. It strictly discusses game mechanics and features, which are apolitical in nature.\n\n### Sentiment Analysis:\n- **Sentiment:** Neutral\n\n**Rationale:** The text describes aspects of the game \"Digimon Story: Time Stranger\" in a straightforward manner, mentioning that it is not a complicated RPG and detailing some features like turn-based battles and waypoints. There is no praise, criticism, or emotional language that would suggest a positive or negative sentiment.\n\n### Factuality Assessment:\n- **Factuality Score:** Medium\n\n**Rationale:** The content makes specific claims about the game, such as its simplicity and the presence of waypoints. However, these claims are not backed by external sources or detailed evidence. The assertions seem plausible and are likely based on the game's features, but without external verification, a high factuality score cannot be justified.\n\n### Bias Indicators:\n- **Bias Indicators Found:** None\n\n**Rationale:** The text does not exhibit emotional or loaded language, nor does it present information in a one-sided manner. It does not appear to omit key information intentionally or frame the content to favor a specific perspective. The description is straightforward and focused on game features.\n\n### Overall Objectivity Assessment:\n- **Objectivity:** High\n\n**Rationale:** The content maintains a neutral tone and provides information directly related to the game without introducing subjective opinions or biases. It sticks to describing game mechanics, which is appropriate for the context of a game review or informational article.\n\n### Conclusion:\nThe analysis indicates that the article about \"Digimon Story: Time Stranger\" is politically neutral, factually moderate, and objectively presented without detectable bias. The sentiment is neutral, focusing solely on conveying information about the game's features.",
+    "analysis_text": "1. **Political Leaning Assessment with Confidence Level:**\n   - **Assessment:** Unknown\n   - **Confidence Level:** High\n   - **Rationale:** The content provided focuses solely on the features of a video game, which does not inherently relate to any political ideologies or leanings. The text discusses game mechanics and features without any reference to political themes or issues.\n\n2. **Sentiment Analysis with Specific Examples:**\n   - **Assessment:** Neutral\n   - **Rationale:** The text describes the game's features in a straightforward manner, such as being a \"straightforward RPG with turn-based monster battles and clear mission waypoints.\" There is no use of emotionally charged or evaluative language that would suggest a positive or negative sentiment.\n\n3. **Factuality Score and Evidence Quality Assessment:**\n   - **Assessment:** High\n   - **Rationale:** The content provides specific information about the game's mechanics, such as its genre (RPG), style of combat (turn-based monster battles), and gameplay design (clear mission waypoints). These are factual descriptions of the game's features, which can be easily verified by looking at the game itself or official descriptions.\n\n4. **Specific Bias Indicators Found in the Text:**\n   - **Assessment:** None detected\n   - **Rationale:** The text does not exhibit emotional or loaded language, one-sided presentation, selective reporting, framing, or rhetorical devices that manipulate perception. It simply describes the game's mechanics without any apparent bias.\n\n5. **Overall Objectivity Assessment:**\n   - **Assessment:** Objective\n   - **Rationale:** The content is focused on delivering factual information about the game without any subjective interpretation or bias. The language used is neutral, and the information is presented in a straightforward manner, making it an objective piece of writing.\n\nIn summary, the analysis of the provided text shows that it does not have a political leaning, maintains a neutral sentiment, presents information with high factuality, lacks bias indicators, and is overall objective.",
     "priority": "medium",
     "model_used": "gpt-4",
-    "analyzed_at": "2025-10-05T19:13:33.166270",
+    "analyzed_at": "2025-10-05T23:16:19.484837",
     "political_leaning": "center",
     "sentiment": "positive",
     "factuality_score": 0.9,
     "bias_confidence": "medium",
     "bias_indicators": [
-      "emotional language",
-      "one-sided"
+      "one-sided",
+      "selective reporting",
+      "framing",
+      "rhetorical devices"
     ],
     "key_findings": [],
     "analysis_quality": "high",
-    "content_hash": "eb32cf3d8d6ede5ac51bb353516e28bc"
+    "content_hash": "812cf584875b1fbfa35c6f8413f1f389"
   },
-  "created_at": "2025-10-05T19:13:43.010525",
-  "expires_at": "2025-10-07T19:13:43.010514",
+  "created_at": "2025-10-05T23:16:27.852455",
+  "expires_at": "2025-10-07T23:16:27.852449",
   "ttl_hours": 48
 }

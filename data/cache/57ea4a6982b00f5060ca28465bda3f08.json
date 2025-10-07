@@ -1,0 +1,22 @@
+{
+  "key": "summary_3a57e065235a8d6b",
+  "category": "summaries",
+  "value": {
+    "article_id": "3a57e065235a8d6b",
+    "article_title": "Farm bankruptcies are soaring amid low crop prices, while Trump considers bailout of up to $14 billion - Fortune",
+    "summary": "Farm bankruptcies have increased significantly this year due to low crop prices, despite historically low levels previously. The agricultural economy crisis is a major factor. President Trump is considering a bailout package of up to $14 billion to support struggling farmers.",
+    "summary_length": 276,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-06T16:47:55.809196",
+    "source": "Fortune",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.29
+    },
+    "content_hash": "e97b26852af4145049f6f44aa46c0a6b"
+  },
+  "created_at": "2025-10-06T16:47:59.953449",
+  "expires_at": "2025-10-07T16:47:59.953449",
+  "ttl_hours": 24
+}

@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_f928e2b3f124b325",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "f928e2b3f124b325",
+    "article_title": "Trump calls on Google to bring back Univision to YouTube TV, calls it \u2018very bad\u2019 for GOP ahead of midterms - CNN",
+    "analysis_text": "1. **Political Leaning Assessment:**\n   - **Leaning: Right**\n   - **Confidence Level: Medium**\n   - **Rationale:** The content focuses on President Donald Trump, a prominent figure in the Republican Party, and his actions to influence a media platform in a way that he believes would benefit the GOP. The emphasis on Trump's perspective and the potential political advantage for the GOP suggests a right-leaning bias.\n\n2. **Sentiment Analysis:**\n   - **Sentiment: Neutral**\n   - **Examples:**\n     - The article states facts about Trump's request to Google and the removal of Univision from YouTube TV without expressing support or criticism.\n     - The use of the phrase \u2018very bad\u2019 for GOP is a direct quote attributed to Trump, which does not reflect the sentiment of the article itself but rather reports on Trump's view.\n\n3. **Factuality Score and Evidence Quality Assessment:**\n   - **Factuality: Medium**\n   - **Evidence Quality: Medium**\n   - **Rationale:** The article mentions specific events such as Trump's urging of Google and the removal of Univision by YouTube TV. However, it lacks direct sources or links to official statements or announcements that could verify these claims. The absence of more detailed sourcing or broader context about why Univision was removed limits the ability to fully verify the factual accuracy.\n\n4. **Specific Bias Indicators Found in the Text:**\n   - **Selective Reporting/Omissions:** The article does not provide reasons behind YouTube TV\u2019s decision to remove Univision, nor does it include any response from Google or YouTube TV, which could provide a more balanced view.\n   - **Framing that favors one perspective:** The article primarily frames the issue from Trump's perspective and its implications for the GOP, without presenting opposing viewpoints or broader implications.\n\n5. **Overall Objectivity Assessment:**\n   - **Assessment: Moderately Objective**\n   - **Rationale:** The article reports on a specific issue involving a political figure's action and its implications. While it does provide this information without overt bias, the lack of diverse viewpoints and deeper context into YouTube TV's decision-making process or any counterarguments limits the objectivity. The article does not employ emotionally charged language, which supports a more neutral tone.\n\nIn conclusion, the article leans slightly right due to its focus on Trump and the GOP's interests, maintains a neutral sentiment by reporting actions and statements, and has a medium factuality due to some missing context and sources. The selective reporting and framing indicate a mild bias, affecting the overall objectivity.",
+    "priority": "high",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-07T10:31:28.691943",
+    "political_leaning": "right",
+    "sentiment": "negative",
+    "factuality_score": 0.8,
+    "bias_confidence": "high",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "bb87396aec4b5fe1f1879cf301afa1da"
+  },
+  "created_at": "2025-10-07T10:31:28.739611",
+  "expires_at": "2025-10-09T10:31:28.739611",
+  "ttl_hours": 48
+}

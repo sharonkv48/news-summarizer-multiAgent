@@ -1,0 +1,22 @@
+{
+  "key": "summary_4cd25f453daf780d",
+  "category": "summaries",
+  "value": {
+    "article_id": "4cd25f453daf780d",
+    "article_title": "Broncos vs. Eagles predictions: Final score picks for NFL Week 5 - Mile High Report",
+    "summary": "The Denver Broncos, coming off a strong win last week, are set to face the undefeated Philadelphia Eagles in Week 5 of the NFL season. The Broncos, with a 2-2 record, are aiming to continue their momentum, while the Eagles, at 4-0, are looking to maintain their perfect record. This matchup is crucial for the Broncos as they are in must-win mode. Predictions for the final score of the game are being made by various sources.",
+    "summary_length": 426,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-05T22:23:46.843845",
+    "source": "Mile High Report",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.991
+    },
+    "content_hash": "eaf83f0636586bafea70b98b6bf3f67a"
+  },
+  "created_at": "2025-10-05T22:23:47.979832",
+  "expires_at": "2025-10-06T22:23:47.979823",
+  "ttl_hours": 24
+}

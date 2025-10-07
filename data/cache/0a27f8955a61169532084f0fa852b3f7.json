@@ -4,19 +4,19 @@
   "value": {
     "article_id": "a9efdeadda2cbf8e",
     "article_title": "Snapchat is going to charge for storage \u2014 here\u2019s how to save your Memories for free - TechCrunch",
-    "summary": "Snapchat is planning to start charging for its Memories feature after offering it for free for nearly a decade. The company recently announced this change, which will impact users who have been using the feature to store their photos and videos. Users are advised to find alternative ways to save their Memories for free as Snapchat transitions to a paid storage model.",
-    "summary_length": 369,
+    "summary": "Snapchat is planning to start charging for its Memories feature, which has been free for nearly a decade. Users will now have a limited amount of free storage for their Memories. The company made this announcement recently, signaling a shift in its business model. Users are advised to find ways to save their Memories for free before the new charging system takes effect.",
+    "summary_length": 372,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-05T19:13:01.297989",
+    "generated_at": "2025-10-05T23:15:52.373437",
     "source": "TechCrunch",
     "content_analysis": {
       "original_length": 214,
-      "compression_ratio": 1.724
+      "compression_ratio": 1.738
     },
     "content_hash": "336d1a52bbcafbd3328253d1b0058504"
   },
-  "created_at": "2025-10-05T19:13:05.932097",
-  "expires_at": "2025-10-06T19:13:05.932091",
+  "created_at": "2025-10-05T23:15:56.167280",
+  "expires_at": "2025-10-06T23:15:56.167271",
   "ttl_hours": 24
 }

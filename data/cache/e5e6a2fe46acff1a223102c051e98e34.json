@@ -1,0 +1,22 @@
+{
+  "key": "summary_b1b736b49d75c90a",
+  "category": "summaries",
+  "value": {
+    "article_id": "b1b736b49d75c90a",
+    "article_title": "Singapore Grand Prix: George Russell beats Max Verstappen to pole at Marina Bay - BBC",
+    "summary": "George Russell secured pole position at the Singapore Grand Prix, beating Max Verstappen. Verstappen and Piastri failed to improve on their final laps, with Verstappen attributing his performance to Norris going slowly in front of him in the final sector. The incident occurred during the race.",
+    "summary_length": 294,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-05T22:23:41.022005",
+    "source": "BBC News",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.38
+    },
+    "content_hash": "41c8a7031b0ed8d9d4969abc81797cb0"
+  },
+  "created_at": "2025-10-05T22:23:47.904982",
+  "expires_at": "2025-10-06T22:23:47.904976",
+  "ttl_hours": 24
+}

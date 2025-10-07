@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_790b7650abce8947",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "790b7650abce8947",
+    "article_title": "DC\u2019s shutdown hasn\u2019t stopped the stock market. Here\u2019s what may - AP News",
+    "analysis_text": "1. **Political Leaning Assessment**: \n   - **Assessment**: Center\n   - **Confidence Level**: High\n   - **Rationale**: The content focuses on the factual relationship between the government shutdown and the stock market without promoting any political ideologies or policy perspectives. It does not favor any political side, nor does it criticize or support government actions, which is characteristic of a centrist, neutral approach.\n\n2. **Sentiment Analysis**:\n   - **Assessment**: Neutral\n   - **Examples**: The article states facts about the stock market's performance and the effects of the government shutdown on economic reporting. Phrases like \"the stock market continues to rise\" and \"Stock prices remain unaffected by the shutdown\" are purely descriptive and lack any emotional or evaluative language.\n\n3. **Factuality Score and Evidence Quality Assessment**:\n   - **Factuality Score**: High\n   - **Evidence Quality**: The article mentions specific, verifiable events such as the ongoing U.S. government shutdown and its impact on the release of economic reports. However, it does not cite specific sources for these facts. Despite this, the information aligns with widely known impacts of government shutdowns on federal data reporting, supporting the high factuality assessment.\n\n4. **Specific Bias Indicators Found in the Text**:\n   - **Indicators**: None evident\n   - **Explanation**: The article avoids emotional or loaded language, maintains a balanced presentation without favoring one perspective over another, and does not omit key facts relevant to the government shutdown\u2019s impact on the stock market. It does not use rhetorical devices to manipulate perception.\n\n5. **Overall Objectivity Assessment**:\n   - **Assessment**: The article is objective.\n   - **Justification**: It presents the information in a straightforward, factual manner without bias towards any political ideology or sentiment. The lack of emotional language, combined with a focus on delivering information relevant to the stock market and government shutdown, supports this objective stance.\n\nIn conclusion, the article from AP News about the stock market during the DC shutdown is politically neutral, factually high, and maintains an objective tone without evident biases.",
+    "priority": "high",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-06T16:51:52.716660",
+    "political_leaning": "center",
+    "sentiment": "mixed",
+    "factuality_score": 0.8,
+    "bias_confidence": "high",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "b56c5e90f7430ae0c54336d0cefef2c2"
+  },
+  "created_at": "2025-10-06T16:53:13.238269",
+  "expires_at": "2025-10-08T16:53:13.238269",
+  "ttl_hours": 48
+}

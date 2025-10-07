@@ -4,19 +4,19 @@
   "value": {
     "article_id": "11a45438c93f339d",
     "article_title": "Unity discloses a years-old security exploit and urges developers to update their games - The Verge",
-    "summary": "Unity has revealed a security vulnerability and is advising developers to update their games. The company has prepared fixes for the exploit. Valve has also responded by releasing an updated version of Steam.",
-    "summary_length": 208,
+    "summary": "Unity has revealed a security vulnerability that affects games built on its platform. The company is urging developers to update their games to address the exploit. Unity has already prepared fixes for the issue, and Valve has released an updated version of Steam to address the vulnerability as well.",
+    "summary_length": 301,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-05T19:13:02.311025",
+    "generated_at": "2025-10-05T23:15:53.160968",
     "source": "The Verge",
     "content_analysis": {
       "original_length": 212,
-      "compression_ratio": 0.981
+      "compression_ratio": 1.42
     },
     "content_hash": "ad79739df3c19784bd8fae034e1c2828"
   },
-  "created_at": "2025-10-05T19:13:05.945332",
-  "expires_at": "2025-10-06T19:13:05.945325",
+  "created_at": "2025-10-05T23:15:56.188081",
+  "expires_at": "2025-10-06T23:15:56.188073",
   "ttl_hours": 24
 }

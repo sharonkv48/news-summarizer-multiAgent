@@ -24,15 +24,19 @@ class NewsAPIService:
             self.session = aiohttp.ClientSession(timeout=timeout)
     
     async def fetch_articles(self, categories: List[str], max_articles: int = 20) -> List[Dict[str, Any]]:
-        """Fetch articles from NewsAPI"""
+        """Fetch articles from NewsAPI with proper category assignment"""
         try:
             await self._ensure_session()
             
             all_articles = []
+            articles_per_category = max(1, max_articles // len(categories)) if categories else max_articles
             
             for category in categories:
                 try:
-                    articles = await self._fetch_category_articles(category, max_articles)
+                    articles = await self._fetch_category_articles(category, articles_per_category)
+                    # ✅ FIX: Ensure each article has the correct category
+                    for article in articles:
+                        article['category'] = category  # Explicitly set category
                     all_articles.extend(articles)
                     
                     # Respect rate limits
@@ -140,9 +144,10 @@ class RSSService:
         }
     
     async def fetch_articles(self, categories: List[str], max_articles: int = 10) -> List[Dict[str, Any]]:
-        """Fetch articles from RSS feeds"""
+        """Fetch articles from RSS feeds with category filtering"""
         try:
             all_articles = []
+            articles_per_category = max(1, max_articles // len(categories)) if categories else max_articles
             
             for category in categories:
                 if category in self.rss_feeds:
@@ -150,6 +155,9 @@ class RSSService:
                     for feed_url in feeds:
                         try:
                             articles = await self._parse_rss_feed_safe(feed_url, category)
+                            # ✅ FIX: Ensure each article has the correct category
+                            for article in articles:
+                                article['category'] = category  # Explicitly set category
                             all_articles.extend(articles)
                         except Exception as e:
                             logger.error(f"RSS feed {feed_url} failed: {str(e)}")

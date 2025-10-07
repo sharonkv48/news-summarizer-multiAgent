@@ -1,0 +1,22 @@
+{
+  "key": "summary_b7d05c85fc159f48",
+  "category": "summaries",
+  "value": {
+    "article_id": "b7d05c85fc159f48",
+    "article_title": "Rangers Notes: Coaches, Offense, Eovaldi, Bradford - MLB Trade Rumors",
+    "summary": "The Texas Rangers made headlines by hiring Skip Schumaker as their new manager. The announcement was part of the team's end-of-season press conference held on Friday. Along with this major news, other updates were shared during the event.",
+    "summary_length": 238,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-06T00:06:16.009520",
+    "source": "MLB Trade Rumors",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.112
+    },
+    "content_hash": "658fca7e95a9dd0ceae7fbe5bdc84ab5"
+  },
+  "created_at": "2025-10-06T00:06:18.399363",
+  "expires_at": "2025-10-07T00:06:18.399354",
+  "ttl_hours": 24
+}

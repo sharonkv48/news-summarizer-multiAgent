@@ -13,6 +13,8 @@ from slowapi.errors import RateLimitExceeded
 from .core.config import settings
 from .core.clients import azure_clients
 from .core.graph import news_digest_graph
+# from .core.graph_simple import simple_news_digest_graph as news_digest_graph
+
 from .utils.logger import logger
 from .web.routes import router as api_router
 from .services.cache import cache_manager

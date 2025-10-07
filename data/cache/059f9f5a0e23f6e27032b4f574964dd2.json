@@ -1,0 +1,22 @@
+{
+  "key": "summary_1d16580dea5a6367",
+  "category": "summaries",
+  "value": {
+    "article_id": "1d16580dea5a6367",
+    "article_title": "\u201cThe Room Exploded\u201d: Teen Tries To Hide Allergic Reaction And It Doesn\u2019t End Well - Bored Panda",
+    "summary": "A teenager experienced a severe allergic reaction after trying to hide it, leading to a dangerous situation. The incident occurred due to the individual's past experiences with poverty and hunger, which influenced their behavior. The article emphasizes the importance of addressing health issues promptly and not concealing allergic reactions, as it can have serious consequences.",
+    "summary_length": 380,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-05T19:28:12.929032",
+    "source": "Boredpanda.com",
+    "content_analysis": {
+      "original_length": 215,
+      "compression_ratio": 1.767
+    },
+    "content_hash": "e10e84724f7c4ddfd2cde3ad337bb810"
+  },
+  "created_at": "2025-10-05T19:28:21.744351",
+  "expires_at": "2025-10-06T19:28:21.744345",
+  "ttl_hours": 24
+}

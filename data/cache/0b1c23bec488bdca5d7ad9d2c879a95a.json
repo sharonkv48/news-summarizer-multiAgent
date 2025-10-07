@@ -1,0 +1,22 @@
+{
+  "key": "summary_9621ba49f7012bc0",
+  "category": "summaries",
+  "value": {
+    "article_id": "9621ba49f7012bc0",
+    "article_title": "Stock Market on Oct. 3, 2025: Dow, S&P 500 close at record highs; Nasdaq retreats as tech stocks fall under pressure - MarketWatch",
+    "summary": "On October 3, 2025, the U.S. stock market saw a mixed close, with the S&P 500 and Dow Jones Industrial Average reaching record highs, continuing their winning streaks. However, the Nasdaq retreated due to pressure on tech stocks. The Dow and S&P 500 achieved new highs, while the Nasdaq faced a decline in tech shares.",
+    "summary_length": 318,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-05T19:48:42.099722",
+    "source": "MarketWatch",
+    "content_analysis": {
+      "original_length": 208,
+      "compression_ratio": 1.529
+    },
+    "content_hash": "211705bec0d33a886e80bfef49383ea4"
+  },
+  "created_at": "2025-10-05T19:48:43.125598",
+  "expires_at": "2025-10-06T19:48:43.125589",
+  "ttl_hours": 24
+}

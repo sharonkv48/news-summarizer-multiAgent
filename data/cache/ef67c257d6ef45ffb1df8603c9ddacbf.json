@@ -4,19 +4,19 @@
   "value": {
     "article_id": "7ec6a02c2fee5f98",
     "article_title": "One Of Steam's Most-Wishlisted Games Indefinitely Delayed Days Before Launch - Kotaku",
-    "summary": "The game \"Kingmakers\" was set to launch on Steam in Early Access, but the release has been indefinitely delayed by the developers at Redemption Road due to the game not being ready. The medieval sandbox shooter was highly anticipated and had garnered a significant number of wishlists on the platform. The delay comes just days before the scheduled launch date, leaving fans disappointed and awaiting further updates on when the game will be released.",
-    "summary_length": 451,
+    "summary": "The game \"Kingmakers\" was set to be released on Steam's Early Access platform but has been indefinitely delayed by the developer, Redemption Road, just days before its launch. The medieval sandbox shooter is not ready for release, prompting the team to work on further development before setting a new release date.",
+    "summary_length": 315,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-05T19:12:59.723257",
+    "generated_at": "2025-10-05T23:15:50.891271",
     "source": "Kotaku",
     "content_analysis": {
       "original_length": 214,
-      "compression_ratio": 2.107
+      "compression_ratio": 1.472
     },
     "content_hash": "bb21f1e9fe28de9903fdfe965adf2189"
   },
-  "created_at": "2025-10-05T19:13:05.918431",
-  "expires_at": "2025-10-06T19:13:05.918422",
+  "created_at": "2025-10-05T23:15:56.150169",
+  "expires_at": "2025-10-06T23:15:56.150160",
   "ttl_hours": 24
 }

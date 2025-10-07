@@ -1,0 +1,22 @@
+{
+  "key": "summary_4c203dfa4822a40e",
+  "category": "summaries",
+  "value": {
+    "article_id": "4c203dfa4822a40e",
+    "article_title": "Has Trump\u2019s government made political comedy feel important again? - The Washington Post",
+    "summary": "Government pressure was reported to have led to the removal of Jimmy Kimmel from the air following a comment made about Charlie Kirk's assassination. Additionally, Stephen Colbert's show, known for criticizing Donald Trump, was canceled. These events have raised questions about the impact of Trump's administration on political comedy and its perceived importance.",
+    "summary_length": 365,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-06T00:06:18.318591",
+    "source": "The Washington Post",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.714
+    },
+    "content_hash": "6e4e715b9b908e78eae67c724b17c52f"
+  },
+  "created_at": "2025-10-06T00:06:18.431905",
+  "expires_at": "2025-10-07T00:06:18.431894",
+  "ttl_hours": 24
+}

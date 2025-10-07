@@ -1,0 +1,22 @@
+{
+  "key": "summary_418884488842aa9a",
+  "category": "summaries",
+  "value": {
+    "article_id": "418884488842aa9a",
+    "article_title": "Dangerous mosquitoes that like warm temperatures found in East Bay - SFGATE",
+    "summary": "Health officials in the East Bay have identified the presence of Aedes aegypti mosquitoes, known carriers of diseases like dengue fever. These mosquitoes thrive in warm temperatures and have been linked to cases of dengue fever in California. Residents are advised to take precautions to safeguard against these dangerous mosquitoes.",
+    "summary_length": 333,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-05T19:28:15.030704",
+    "source": "SFGate",
+    "content_analysis": {
+      "original_length": 212,
+      "compression_ratio": 1.571
+    },
+    "content_hash": "b39947a3dd0ae20e4722972aeed61de5"
+  },
+  "created_at": "2025-10-05T19:28:21.773810",
+  "expires_at": "2025-10-06T19:28:21.773803",
+  "ttl_hours": 24
+}

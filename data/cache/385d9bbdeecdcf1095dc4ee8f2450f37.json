@@ -4,20 +4,24 @@
   "value": {
     "article_id": "497f9fe48693a6a4",
     "article_title": "Video game blockbuster 'Ghost of Yotei' wears its cinematic influences on its sleeve - WBUR",
-    "analysis_text": "### Analysis of News Content:\n\n#### 1. Political Leaning Assessment:\n- **Assessment**: Unknown\n- **Confidence Level**: High\n- **Rationale**: The content provided focuses solely on the description of a video game and its thematic setting. There is no mention of political issues, ideologies, or policies that could help determine a political leaning.\n\n#### 2. Sentiment Analysis:\n- **Assessment**: Neutral\n- **Specific Examples**: The text describes the game's setting and the role of the player without expressing any positive or negative judgments. Phrases like \"vengeful mercenary out for blood\" and \"pristine wilderness\" are purely descriptive, relating to the game's narrative and environment.\n\n#### 3. Factuality Score and Evidence Quality Assessment:\n- **Factuality Assessment**: High\n- **Evidence Quality**: The statement is straightforward and provides a basic description of the video game's plot and setting, which is verifiable by checking the game's official descriptions or reviews.\n\n#### 4. Specific Bias Indicators Found in the Text:\n- **Bias Indicators**: None detected\n- **Rationale**: The content does not exhibit emotional or loaded language that suggests bias. It does not frame any particular perspective nor does it omit crucial information that would be necessary for understanding the game's description. The presentation is factual and focuses on describing the game.\n\n#### 5. Overall Objectivity Assessment:\n- **Assessment**: The text is objective.\n- **Rationale**: It maintains a neutral tone and provides information without any apparent slant or bias. The content sticks to describing the video game without any subjective commentary or unnecessary embellishments.\n\n### Conclusion:\nThe provided content is a straightforward, neutral description of a video game, lacking political content, emotional bias, or subjective sentiment. It serves as a factual announcement or description rather than an opinion piece or an in-depth analysis.",
+    "analysis_text": "### Political Leaning Assessment:\n- **Political Leaning:** Unknown\n- **Confidence Level:** High\n  - **Rationale:** The content focuses solely on the description of a video game and its thematic elements. There are no political issues, policies, or ideologies discussed that would indicate a specific political leaning.\n\n### Sentiment Analysis:\n- **Sentiment:** Neutral\n  - **Specific Examples:** The text describes the game's setting and its cinematic influences without expressing any overt praise or criticism. Phrases like \"immerses players\" and \"promises an engaging experience\" are mildly positive but primarily serve to describe the game's features.\n\n### Factuality Score and Evidence Quality Assessment:\n- **Factuality Assessment:** Medium\n  - **Evidence Quality:** Some evidence\n  - **Rationale:** The article provides basic information about the game's release and its thematic setting. However, it lacks detailed evidence about the game's development, critical reception, or specific features beyond the general description.\n\n### Specific Bias Indicators Found in the Text:\n- **Bias Indicators:** None evident\n  - **Rationale:** The text does not exhibit emotional or loaded language, one-sided presentation, selective reporting, or framing that favors one perspective. It straightforwardly introduces the game without any apparent bias.\n\n### Overall Objectivity Assessment:\n- **Objectivity:** High\n  - **Rationale:** The content maintains a factual and balanced tone, primarily focusing on describing the video game without inserting subjective opinions or unnecessary embellishments. The absence of bias indicators and the neutral sentiment contribute to its objectivity.\n\nIn summary, the news content about \"Ghost of Yotei\" is politically neutral, factually moderate, and objectively presented without discernible bias. The focus is on providing information about the game's release and thematic elements, suitable for an audience interested in video game news.",
     "priority": "medium",
     "model_used": "gpt-4",
-    "analyzed_at": "2025-10-05T19:13:42.982972",
+    "analyzed_at": "2025-10-05T23:16:27.823183",
     "political_leaning": "center",
     "sentiment": "positive",
     "factuality_score": 0.7,
     "bias_confidence": "medium",
-    "bias_indicators": [],
+    "bias_indicators": [
+      "one-sided",
+      "selective reporting",
+      "framing"
+    ],
     "key_findings": [],
     "analysis_quality": "high",
-    "content_hash": "6299d60dad79e625f4346d2b2fbe2fe7"
+    "content_hash": "8a10e67be9810acb815bd4ba2220a907"
   },
-  "created_at": "2025-10-05T19:13:43.022876",
-  "expires_at": "2025-10-07T19:13:43.022869",
+  "created_at": "2025-10-05T23:16:27.865809",
+  "expires_at": "2025-10-07T23:16:27.865803",
   "ttl_hours": 48
 }

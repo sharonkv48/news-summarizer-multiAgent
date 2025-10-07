@@ -1,0 +1,22 @@
+{
+  "key": "summary_e3d4a8a85894115e",
+  "category": "summaries",
+  "value": {
+    "article_id": "e3d4a8a85894115e",
+    "article_title": "Scientists Identified Structural, Brain-Wide Changes During Menstruation - ScienceAlert",
+    "summary": "A 2023 study has revealed that the hormonal changes during the menstrual cycle not only impact reproductive organs but also lead to structural changes in the brain. The study sheds light on how these changes occur, offering new insights into the brain-wide effects of menstruation.",
+    "summary_length": 281,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-05T19:28:13.692821",
+    "source": "ScienceAlert",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.319
+    },
+    "content_hash": "871fb392871bb69db2f3c3bbc3651375"
+  },
+  "created_at": "2025-10-05T19:28:21.759047",
+  "expires_at": "2025-10-06T19:28:21.759037",
+  "ttl_hours": 24
+}

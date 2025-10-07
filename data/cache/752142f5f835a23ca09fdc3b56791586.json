@@ -1,0 +1,22 @@
+{
+  "key": "summary_abb1f360600bf5a4",
+  "category": "summaries",
+  "value": {
+    "article_id": "abb1f360600bf5a4",
+    "article_title": "With rollout of new album, Taylor Swift once again turns her lyrical skills into a business strategy - CBS News",
+    "summary": "Taylor Swift has released a new album, showcasing her ability to turn her songwriting skills into a successful business strategy. She remains a prominent figure in the music industry, with her latest album marking a new chapter in her career. Swift's continued success highlights her unique position as the only female musical artist in history to achieve...",
+    "summary_length": 358,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-05T22:29:31.255810",
+    "source": "CBS News",
+    "content_analysis": {
+      "original_length": 212,
+      "compression_ratio": 1.689
+    },
+    "content_hash": "4c5eeb5b3f917d66bf907e08f37b61bb"
+  },
+  "created_at": "2025-10-05T22:29:31.317699",
+  "expires_at": "2025-10-06T22:29:31.317690",
+  "ttl_hours": 24
+}

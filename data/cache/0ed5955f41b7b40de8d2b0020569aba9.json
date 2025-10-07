@@ -1,0 +1,22 @@
+{
+  "key": "summary_0541278d032265ef",
+  "category": "summaries",
+  "value": {
+    "article_id": "0541278d032265ef",
+    "article_title": "Tyreek Hill's future: Dolphins release expected in 2026 after knee surgery - CBS Sports",
+    "summary": "Miami Dolphins wide receiver Tyreek Hill is facing a lengthy recovery after dislocating his knee in a recent game against the Jets. His future in the NFL is now uncertain due to the injury. It is expected that the Dolphins will release him in 2026 following knee surgery.",
+    "summary_length": 271,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-06T00:06:17.178986",
+    "source": "CBS Sports",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.272
+    },
+    "content_hash": "4e637336c5f945abc8a8e5301b9c86ba"
+  },
+  "created_at": "2025-10-06T00:06:18.415798",
+  "expires_at": "2025-10-07T00:06:18.415789",
+  "ttl_hours": 24
+}

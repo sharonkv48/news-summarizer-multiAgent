@@ -1,0 +1,22 @@
+{
+  "key": "summary_03f314b624dce080",
+  "category": "summaries",
+  "value": {
+    "article_id": "03f314b624dce080",
+    "article_title": "Paddleboarder Sees Clump Of Feathers In Water And Realizes It's Breathing - The Dodo",
+    "summary": "A paddleboarder in Southwest Florida recently found a clump of feathers floating in the water, only to realize it was a living bird struggling to stay afloat. The incident occurred on a sunny day last month. The paddleboarder noticed the bird from a distance and quickly sprang into action to rescue it. The article does not provide further details on the bird's condition or the outcome of the rescue.",
+    "summary_length": 402,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-05T22:13:54.574031",
+    "source": "Thedodo.com",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.879
+    },
+    "content_hash": "b8d02d2b963e6b0f425d277381e9f9af"
+  },
+  "created_at": "2025-10-05T22:13:54.699393",
+  "expires_at": "2025-10-06T22:13:54.699384",
+  "ttl_hours": 24
+}

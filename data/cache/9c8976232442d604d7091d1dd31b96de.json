@@ -1,0 +1,22 @@
+{
+  "key": "summary_5183f19cead0ec44",
+  "category": "summaries",
+  "value": {
+    "article_id": "5183f19cead0ec44",
+    "article_title": "Tuberculosis confirmed at school district, students asked to check for symptoms - MLive.com",
+    "summary": "An individual at Fennville Public Schools in Michigan has been diagnosed with active tuberculosis. The school district has requested parents and students to be vigilant for symptoms of tuberculosis.",
+    "summary_length": 198,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-05T19:28:17.345684",
+    "source": "mlive.com",
+    "content_analysis": {
+      "original_length": 212,
+      "compression_ratio": 0.934
+    },
+    "content_hash": "5902022c873918603fff5464b2fa02e5"
+  },
+  "created_at": "2025-10-05T19:28:21.806347",
+  "expires_at": "2025-10-06T19:28:21.806340",
+  "ttl_hours": 24
+}

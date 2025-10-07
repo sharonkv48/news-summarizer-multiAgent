@@ -1,0 +1,22 @@
+{
+  "key": "summary_996fd8f11bc74e11",
+  "category": "summaries",
+  "value": {
+    "article_id": "996fd8f11bc74e11",
+    "article_title": "'Fast and Furious' star Tyrese Gibson arrested after his dogs killed neighbor's pooch outside Georgia home - New York Post",
+    "summary": "Tyrese Gibson, known for his role in \"Fast and Furious,\" was arrested in Georgia after his four mastiff dogs attacked and killed his neighbor's small dog. The incident was captured on footage showing the dogs near the neighbor's door before the attack.",
+    "summary_length": 252,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-05T22:29:29.011977",
+    "source": "New York Post",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.178
+    },
+    "content_hash": "2f087d7edf23655304bebcb4e8cd8aea"
+  },
+  "created_at": "2025-10-05T22:29:31.286762",
+  "expires_at": "2025-10-06T22:29:31.286755",
+  "ttl_hours": 24
+}

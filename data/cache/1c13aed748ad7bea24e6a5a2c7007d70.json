@@ -1,0 +1,22 @@
+{
+  "key": "summary_3ed5f20f37eab6b8",
+  "category": "summaries",
+  "value": {
+    "article_id": "3ed5f20f37eab6b8",
+    "article_title": "WNBA commissioner denies alleged statement saying Caitlin Clark should be \u2018grateful\u2019 to league for success - New York Post",
+    "summary": "WNBA Commissioner Cathy Engelbert denied making a statement suggesting that player Caitlin Clark should be grateful to the league for her success. This comes after player Napheesa Collier revealed a conversation where Engelbert allegedly mentioned Clark making $16 million off the court. The commissioner refuted this claim, emphasizing that the league supports all players equally. The incident highlights tensions within the WNBA regarding player compensation and recognition.",
+    "summary_length": 478,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-05T22:25:25.167681",
+    "source": "Fox News",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 2.234
+    },
+    "content_hash": "baed9116b021d1047478cc241fed04c5"
+  },
+  "created_at": "2025-10-05T22:25:25.244084",
+  "expires_at": "2025-10-06T22:25:25.244075",
+  "ttl_hours": 24
+}

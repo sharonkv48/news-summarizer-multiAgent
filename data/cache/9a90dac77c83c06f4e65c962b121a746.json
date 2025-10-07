@@ -1,0 +1,22 @@
+{
+  "key": "summary_790b7650abce8947",
+  "category": "summaries",
+  "value": {
+    "article_id": "790b7650abce8947",
+    "article_title": "DC\u2019s shutdown hasn\u2019t stopped the stock market. Here\u2019s what may - AP News",
+    "summary": "Despite the U.S. government shutdown, the stock market continues to rise. The shutdown has caused delays in releasing key economic reports that typically influence trading. Stock prices remain unaffected by the shutdown, prompting questions about what could potentially impact the market in the future.",
+    "summary_length": 302,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-06T16:47:51.198739",
+    "source": "Associated Press",
+    "content_analysis": {
+      "original_length": 212,
+      "compression_ratio": 1.425
+    },
+    "content_hash": "aa32944afcc86f3ead93020052d4912a"
+  },
+  "created_at": "2025-10-06T16:47:59.881449",
+  "expires_at": "2025-10-07T16:47:59.881449",
+  "ttl_hours": 24
+}

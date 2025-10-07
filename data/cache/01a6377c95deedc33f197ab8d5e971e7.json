@@ -1,0 +1,22 @@
+{
+  "key": "summary_76b70478840f2e4a",
+  "category": "summaries",
+  "value": {
+    "article_id": "76b70478840f2e4a",
+    "article_title": "Jeff Bezos slams AI \"industrial bubble,\" while Goldman Sachs' CEO expects \"drawdown\" - Axios",
+    "summary": "Jeff Bezos criticized the AI \"industrial bubble\" during Italian Tech Week in Turin, Italy. The Amazon founder expressed concerns about the current state of artificial intelligence. Meanwhile, Goldman Sachs CEO David Solomon also spoke at the event, predicting a \"drawdown\" in the industry. Both Bezos and Solomon highlighted their apprehensions about the AI sector, with Bezos specifically referring to it as an \"industrial bubble.\"",
+    "summary_length": 432,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-05T19:48:40.514214",
+    "source": "Axios",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 2.028
+    },
+    "content_hash": "b2cc42668cee7de64e307d60256e1e1f"
+  },
+  "created_at": "2025-10-05T19:48:43.108896",
+  "expires_at": "2025-10-06T19:48:43.108888",
+  "ttl_hours": 24
+}

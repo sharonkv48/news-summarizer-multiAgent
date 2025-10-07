@@ -1,0 +1,22 @@
+{
+  "key": "summary_1d35893bf9fd8b27",
+  "category": "summaries",
+  "value": {
+    "article_id": "1d35893bf9fd8b27",
+    "article_title": "Bad Bunny to kick off \u2018SNL\u2019 51st season with a group of new cast members - AP News",
+    "summary": "Bad Bunny will be the first musical guest of the 51st season of \"Saturday Night Live,\" which will feature a mix of new and returning cast members. The show is transitioning from its 50th season, which focused on celebrating its history, to a new season looking ahead. The upcoming season of SNL promises a blend of fresh faces and established talent as it continues to entertain audiences with its iconic sketch comedy format.",
+    "summary_length": 426,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-05T22:29:30.200457",
+    "source": "Associated Press",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 2.0
+    },
+    "content_hash": "c06ed60bba33b66f0a0912dc3e7b4a08"
+  },
+  "created_at": "2025-10-05T22:29:31.301547",
+  "expires_at": "2025-10-06T22:29:31.301537",
+  "ttl_hours": 24
+}

@@ -3,6 +3,7 @@ from typing import List, Optional, Dict, Any
 from datetime import datetime
 from fastapi import APIRouter, HTTPException, Query, WebSocket, WebSocketDisconnect
 from pydantic import BaseModel, Field
+import json
 
 from ..core.config import settings
 from ..core.graph import news_digest_graph
@@ -27,26 +28,52 @@ class DigestResponse(BaseModel):
     websocket_url: Optional[str] = None
 
 async def _store_digest_result(final_state: Dict[str, Any]):
-    """Store digest results for later retrieval"""
+    """Store digest results with circular reference handling"""
     try:
         digest_id = final_state.get("digest_id")
         if not digest_id:
             logger.warning("No digest_id in final_state, cannot store result")
             return
         
-        # ✅ FIX: Store the complete state
-        await cache_manager.set("digests", digest_id, final_state, ttl_hours=24)
-        logger.info(f"📦 Stored complete digest result: {digest_id}")
+        # ✅ FIX: Create a clean, serializable copy of the state
+        clean_state = _create_serializable_state(final_state)
         
-        # ✅ FIX: Also store newsletter separately
-        newsletter_content = final_state.get("newsletter_content")
-        if newsletter_content:
-            newsletter_key = f"{digest_id}_newsletter"
-            await cache_manager.set("newsletters", newsletter_key, newsletter_content, ttl_hours=24)
-            logger.info(f"📰 Stored newsletter separately: {newsletter_key}")
-            
+        # Store the clean state
+        await cache_manager.set("digests", digest_id, clean_state, ttl_hours=24)
+        logger.info(f"📦 Stored clean digest result: {digest_id}")
+        
     except Exception as e:
         logger.error(f"Failed to store digest result: {str(e)}")
+
+def _create_serializable_state(state: Dict[str, Any]) -> Dict[str, Any]:
+    """Create a JSON-serializable copy of the state without circular references"""
+    try:
+        # Convert to JSON and back to remove any non-serializable objects
+        state_json = json.dumps(state, default=_json_serializer, indent=2)
+        return json.loads(state_json)
+    except Exception as e:
+        logger.error(f"Failed to create serializable state: {e}")
+        # Fallback: create minimal state
+        return {
+            "digest_id": state.get("digest_id"),
+            "newsletter_content": state.get("newsletter_content"),
+            "final_output": state.get("final_output"),
+            "summaries_count": len(state.get("summaries", [])),
+            "bias_analyses_count": len(state.get("bias_analyses", [])),
+            "processed_articles_count": len(state.get("processed_articles", []))
+        }
+
+def _json_serializer(obj):
+    """Custom JSON serializer for non-serializable objects"""
+    if hasattr(obj, '__dict__'):
+        # Serialize objects by converting to dict
+        return obj.__dict__
+    elif hasattr(obj, 'isoformat'):
+        # Serialize datetime objects
+        return obj.isoformat()
+    else:
+        # For other non-serializable types, return string representation
+        return str(obj)
 
 @router.post("/digest", response_model=DigestResponse)
 async def generate_digest(request: DigestRequest):
@@ -64,6 +91,9 @@ async def generate_digest(request: DigestRequest):
                 detail=f"Invalid categories: {invalid_categories}. Valid categories: {valid_categories}"
             )
         
+        # ✅ FIX: Create digest_id first
+        digest_id = f"digest_{datetime.now().strftime('%Y%m%d_%H%M%S')}"
+        
         # Create properly initialized state
         from app.core.state import create_initial_state
         
@@ -72,9 +102,11 @@ async def generate_digest(request: DigestRequest):
             max_articles=request.max_articles,
             user_preferences=request.user_preferences or {}
         )
-        initial_state["digest_id"] = f"digest_{datetime.now().strftime('%Y%m%d_%H%M%S')}"
         
-        logger.info("🚀 Starting LangGraph workflow...")
+        # ✅ FIX: Set digest_id in initial state
+        initial_state["digest_id"] = digest_id
+        
+        logger.info(f"🚀 Starting LangGraph workflow for {digest_id}...")
         
         # Run the workflow
         try:
@@ -83,14 +115,18 @@ async def generate_digest(request: DigestRequest):
             logger.error(f"❌ LangGraph workflow failed: {str(e)}", exc_info=True)
             raise HTTPException(status_code=500, detail=f"Workflow execution failed: {str(e)}")
         
-        # ✅ FIX: Store the complete result
+        # ✅ FIX: Ensure digest_id is preserved in final_state
+        if "digest_id" not in final_state:
+            final_state["digest_id"] = digest_id
+            logger.info(f"🔧 Added missing digest_id to final_state: {digest_id}")
+        
+        # Store the result
         await _store_digest_result(final_state)
         
-        # ✅ FIX: Export to files immediately
+        # Export to files
         newsletter_content = final_state.get("newsletter_content")
         if newsletter_content:
             from app.services.storage import newsletter_exporter
-            digest_id = final_state.get("digest_id")
             try:
                 await newsletter_exporter.export_newsletter_json(newsletter_content, digest_id)
                 await newsletter_exporter.export_newsletter_html(newsletter_content, digest_id)
@@ -103,11 +139,11 @@ async def generate_digest(request: DigestRequest):
         estimated_time = final_state.get("final_output", {}).get("workflow_duration", 0)
         
         return DigestResponse(
-            digest_id=final_state.get("digest_id", initial_state["digest_id"]),
+            digest_id=digest_id,  # ✅ Use the known digest_id
             status="completed",
             message="Digest generation completed successfully",
             estimated_time=round(estimated_time),
-            websocket_url=f"/api/v1/ws/digest-progress/{initial_state['digest_id']}"
+            websocket_url=f"/api/v1/ws/digest-progress/{digest_id}"
         )
         
     except HTTPException:

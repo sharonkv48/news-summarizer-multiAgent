@@ -4,19 +4,19 @@
   "value": {
     "article_id": "249403fe8ee1157c",
     "article_title": "Google\u2019s Gemini AI app could soon be getting a big makeover - TechCrunch",
-    "summary": "Google is considering a significant redesign for its Gemini AI app following the popularity of OpenAI's Sora video editing app. Sora has achieved top ranking in the U.S. App Store, prompting Google to shift focus towards a visually enhanced version of Gemini AI. This potential makeover aims to enhance the app's visual aspects and user experience. The move reflects a growing trend in the tech industry towards more visually engaging applications.",
-    "summary_length": 448,
+    "summary": "Google is considering revamping its Gemini AI app to focus more on visuals, following the success of OpenAI's Sora video editing app. Sora is currently at the top of the U.S. App Store. Google's potential makeover for Gemini AI aims to enhance its visual elements. The company appears to be exploring ways to improve the app's user experience and visual appeal.",
+    "summary_length": 361,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-05T19:13:04.880309",
+    "generated_at": "2025-10-05T23:15:55.326978",
     "source": "TechCrunch",
     "content_analysis": {
       "original_length": 214,
-      "compression_ratio": 2.093
+      "compression_ratio": 1.687
     },
     "content_hash": "e10a805ce255778aa13552b740c43533"
   },
-  "created_at": "2025-10-05T19:13:05.972771",
-  "expires_at": "2025-10-06T19:13:05.972763",
+  "created_at": "2025-10-05T23:15:56.215795",
+  "expires_at": "2025-10-06T23:15:56.215787",
   "ttl_hours": 24
 }

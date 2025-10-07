@@ -25,17 +25,19 @@ class NewsCollectorAgent:
         }
     
     async def collect_news(self, state: Dict[str, Any]) -> Dict[str, Any]:
-        """Main news collection method"""
+        """Main news collection method with better category focus"""
         try:
-            logger.info("[NEWS] News Collector: Starting news collection")
-            
             categories = state.get("categories", ["technology"])
             max_articles = state.get("max_articles", 20)
             user_prefs = state.get("user_preferences", {})
             
-            # Determine collection strategy
-            strategy = user_prefs.get("collection_strategy", "balanced")
-            collection_config = self.collection_strategies.get(strategy, self.collection_strategies["balanced"])
+            # ✅ IMPROVEMENT: Prioritize primary category
+            primary_category = categories[0] if categories else "technology"
+            secondary_categories = categories[1:] if len(categories) > 1 else []
+            
+            # Calculate article distribution
+            primary_count = int(max_articles * 0.7)  # 70% to primary category
+            secondary_count = max_articles - primary_count
             
             # Check cache first
             cached_articles = await self._get_cached_articles(categories, max_articles)
@@ -45,44 +47,18 @@ class NewsCollectorAgent:
                 state["collection_source"] = "cache"
                 return state
             
-            # Fetch from multiple sources
-            newsapi_articles = []
-            rss_articles = []
-            errors = []
+            # Collect primary category articles first
+            primary_articles = await self._fetch_category_with_focus(primary_category, primary_count)
             
-            # Parallel collection from different sources
-            try:
-                # Always try NewsAPI first
-                newsapi_task = self.news_api_service.fetch_articles(
-                    categories=categories,
-                    max_articles=int(max_articles * collection_config["newsapi_weight"])
-                )
-                
-                # Try RSS but don't fail if it doesn't work
-                rss_task = self.rss_service.fetch_articles(
-                    categories=categories,
-                    max_articles=int(max_articles * collection_config["rss_weight"])
-                )
-                
-                newsapi_articles, rss_articles = await asyncio.gather(
-                    newsapi_task, rss_task, return_exceptions=True
-                )
-                
-                # Handle exceptions from gather
-                if isinstance(newsapi_articles, Exception):
-                    errors.append(f"NewsAPI failed: {str(newsapi_articles)}")
-                    newsapi_articles = []
-                if isinstance(rss_articles, Exception):
-                    # Don't treat RSS failure as critical error
-                    logger.warning(f"RSS collection failed (non-critical): {str(rss_articles)}")
-                    rss_articles = []
-                    
-            except Exception as e:
-                errors.append(f"Parallel collection failed: {str(e)}")
-                logger.error(f"[ERROR] News Collector: Parallel collection error: {str(e)}")
+            # Then collect secondary categories
+            secondary_articles = []
+            if secondary_categories and secondary_count > 0:
+                for category in secondary_categories:
+                    category_articles = await self._fetch_category_with_focus(category, secondary_count // len(secondary_categories))
+                    secondary_articles.extend(category_articles)
             
-            # Combine and deduplicate articles
-            all_articles = newsapi_articles + rss_articles
+            # Combine and deduplicate
+            all_articles = primary_articles + secondary_articles
             
             # If no articles from APIs, use cache if available
             if not all_articles and cached_articles:
@@ -91,31 +67,29 @@ class NewsCollectorAgent:
             
             unique_articles = await self._deduplicate_articles(all_articles)
             
-            # Limit to max_articles
-            final_articles = unique_articles[:max_articles]
+            # Ensure primary category dominance
+            final_articles = self._prioritize_primary_category(unique_articles, primary_category, max_articles)
             
             # Cache the results if we have new articles
             if final_articles and final_articles != cached_articles:
                 await self._cache_articles(categories, final_articles)
             
-            # Update state
+            # Update state with improved metrics
             state["raw_articles"] = final_articles
-            state["collection_errors"] = errors
             state["collection_metrics"] = {
                 "total_collected": len(all_articles),
                 "unique_articles": len(unique_articles),
                 "final_count": len(final_articles),
-                "newsapi_count": len(newsapi_articles) if not isinstance(newsapi_articles, Exception) else 0,
-                "rss_count": len(rss_articles) if not isinstance(rss_articles, Exception) else 0,
-                "strategy_used": strategy,
-                "cache_used": len(cached_articles) if cached_articles else 0
+                "primary_category": primary_category,
+                "primary_count": len([a for a in final_articles if a.get('category') == primary_category]),
+                "secondary_count": len([a for a in final_articles if a.get('category') != primary_category])
             }
             
-            logger.info(f"[OK] News Collector: Collected {len(final_articles)} unique articles")
+            logger.info(f"✅ News Collector: Collected {len(final_articles)} articles ({state['collection_metrics']['primary_count']} primary)")
             return state
             
         except Exception as e:
-            logger.error(f"[ERROR] News Collector: Collection failed: {str(e)}")
+            logger.error(f"❌ News Collector: Collection failed: {str(e)}")
             state.setdefault("collection_errors", []).append(f"Collection failed: {str(e)}")
             # Try to use cache as fallback
             cached_articles = await self._get_cached_articles(
@@ -127,6 +101,96 @@ class NewsCollectorAgent:
                 state["collection_source"] = "cache_fallback"
                 logger.info(f"[RETRY] Using {len(cached_articles)} cached articles as fallback")
             return state
+    
+    async def _fetch_category_with_focus(self, category: str, max_articles: int) -> List[Dict]:
+        """Fetch articles for a specific category with focused strategy"""
+        try:
+            # Determine collection strategy based on category
+            strategy = self._get_category_strategy(category)
+            collection_config = self.collection_strategies.get(strategy, self.collection_strategies["balanced"])
+            
+            newsapi_articles = []
+            rss_articles = []
+            
+            # Parallel collection from different sources
+            try:
+                newsapi_task = self.news_api_service.fetch_articles(
+                    categories=[category],
+                    max_articles=int(max_articles * collection_config["newsapi_weight"])
+                )
+                
+                rss_task = self.rss_service.fetch_articles(
+                    categories=[category],
+                    max_articles=int(max_articles * collection_config["rss_weight"])
+                )
+                
+                newsapi_articles, rss_articles = await asyncio.gather(
+                    newsapi_task, rss_task, return_exceptions=True
+                )
+                
+                # Handle exceptions from gather
+                if isinstance(newsapi_articles, Exception):
+                    logger.warning(f"NewsAPI failed for {category}: {str(newsapi_articles)}")
+                    newsapi_articles = []
+                if isinstance(rss_articles, Exception):
+                    logger.warning(f"RSS collection failed for {category}: {str(rss_articles)}")
+                    rss_articles = []
+                    
+            except Exception as e:
+                logger.error(f"Parallel collection failed for {category}: {str(e)}")
+            
+            # Combine articles and ensure category is set
+            all_articles = newsapi_articles + rss_articles
+            for article in all_articles:
+                article['category'] = category
+            
+            return all_articles[:max_articles]
+            
+        except Exception as e:
+            logger.error(f"Category-focused collection failed for {category}: {str(e)}")
+            return []
+    
+    def _get_category_strategy(self, category: str) -> str:
+        """Determine collection strategy based on category"""
+        strategy_map = {
+            "technology": "balanced",
+            "politics": "comprehensive", 
+            "business": "balanced",
+            "entertainment": "fast",
+            "sports": "fast",
+            "science": "comprehensive"
+        }
+        return strategy_map.get(category, "balanced")
+    
+    def _prioritize_primary_category(self, articles: List[Dict], primary_category: str, max_articles: int) -> List[Dict]:
+        """Ensure primary category articles are prioritized in final selection"""
+        try:
+            primary_articles = []
+            secondary_articles = []
+            
+            for article in articles:
+                if article.get('category') == primary_category:
+                    primary_articles.append(article)
+                else:
+                    secondary_articles.append(article)
+            
+            # Ensure we have at least 60% primary category articles
+            target_primary = min(len(primary_articles), int(max_articles * 0.6))
+            target_secondary = max_articles - target_primary
+            
+            # If we don't have enough primary articles, take all we have
+            if len(primary_articles) < target_primary:
+                target_primary = len(primary_articles)
+                target_secondary = max_articles - target_primary
+            
+            final_articles = primary_articles[:target_primary] + secondary_articles[:target_secondary]
+            
+            logger.info(f"📊 Category prioritization: {len(primary_articles)} primary, {len(secondary_articles)} secondary -> {len(final_articles)} final")
+            return final_articles
+            
+        except Exception as e:
+            logger.warning(f"Category prioritization failed: {str(e)}")
+            return articles[:max_articles]  # Fallback to simple limit
     
     async def process_articles(self, state: Dict[str, Any]) -> Dict[str, Any]:
         """Process and clean collected articles"""

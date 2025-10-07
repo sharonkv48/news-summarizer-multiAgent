@@ -4,25 +4,26 @@
   "value": {
     "article_id": "415b3a2b65f6940c",
     "article_title": "Google does Gemini for Home Q&A: Early Access vs. Public Preview, 3rd-party speakers, launch schedule - 9to5Google",
-    "analysis_text": "1. **Political Leaning Assessment:**\n   - **Assessment:** Unknown\n   - **Confidence Level:** High\n   - **Rationale:** The content provided focuses solely on technological updates from Google, specifically regarding its Home product line. There is no mention or implication of political issues, ideologies, or policies. The information is strictly related to product features and schedules, which do not align with any political spectrum.\n\n2. **Sentiment Analysis:**\n   - **Assessment:** Neutral\n   - **Examples:** The text provides straightforward information about Google's Home team addressing user questions and details about the Early Access program, Public Preview, third-party speaker compatibility, and the launch schedule. There is no use of positive or negative language that conveys emotions or opinions; it simply states facts about the product.\n\n3. **Factuality Score and Evidence Quality Assessment:**\n   - **Assessment:** Medium\n   - **Rationale:** The content mentions specific features and programs related to Google's Home products, such as \"Early Access program,\" \"Public Preview,\" and \"third-party speaker compatibility.\" However, it lacks direct sources, quotes, or links that verify these claims. The information appears credible but would benefit from direct sourcing to confirm the details.\n\n4. **Specific Bias Indicators Found in the Text:**\n   - **Indicators:** None evident\n   - **Explanation:** The text does not exhibit emotional or loaded language, nor does it present information in a one-sided manner. There are no omissions of essential facts that would suggest selective reporting, and it does not frame the information in a way that favors a particular perspective. The content is straightforward and focuses on delivering information about the product.\n\n5. **Overall Objectivity Assessment:**\n   - **Assessment:** High\n   - **Rationale:** The news content maintains a high level of objectivity by sticking to factual reporting about Google's product updates without introducing subjective opinions, emotional undertones, or biased framing. The language is neutral, and the information is presented in a balanced manner, making it a reliable source for readers seeking updates on Google Home products.",
+    "analysis_text": "1. **Political Leaning Assessment**: \n   - **Assessment**: Unknown\n   - **Confidence Level**: High\n   - **Rationale**: The content provided focuses solely on technological updates related to Google's Home products. There are no indications of political themes, ideologies, or any references to political subjects.\n\n2. **Sentiment Analysis**:\n   - **Assessment**: Neutral\n   - **Examples**: The text provides straightforward information about Google's Home team addressing user questions and details about the Early Access program, third-party speaker compatibility, and the launch schedule. There is no use of positive or negative evaluative language that would suggest a praising or condemning tone.\n\n3. **Factuality Score and Evidence Quality Assessment**:\n   - **Assessment**: Medium\n   - **Rationale**: The content mentions specific features and programs related to Google's Home products, such as the \"Early Access program\" and \"third-party speaker compatibility.\" However, it lacks direct sources, quotes, or links that would allow verification of the claims. The information appears to be based on an event or announcement but does not provide detailed evidence or sources.\n\n4. **Specific Bias Indicators Found in the Text**:\n   - **Indicators**: None evident\n   - **Explanation**: The text does not exhibit emotional or loaded language, nor does it present information in a one-sided manner. There is no selective reporting or framing evident in the brief content provided. The text maintains a factual and informative tone without rhetorical devices that manipulate perception.\n\n5. **Overall Objectivity Assessment**:\n   - **Assessment**: Objective\n   - **Rationale**: The content is focused on delivering specific information about a product update without any apparent bias or subjective interpretation. The absence of emotional language, one-sided reporting, and manipulative rhetorical devices contributes to its objectivity.\n\nIn summary, the news content about Google's Gemini for Home is politically neutral, maintains a neutral sentiment, has a medium factuality due to lack of detailed sources, shows no significant bias indicators, and is overall objective in its presentation.",
     "priority": "medium",
     "model_used": "gpt-4",
-    "analyzed_at": "2025-10-05T15:54:35.205832",
+    "analyzed_at": "2025-10-06T00:04:02.275470",
     "political_leaning": "center",
     "sentiment": "positive",
     "factuality_score": 0.7,
     "bias_confidence": "medium",
     "bias_indicators": [
+      "emotional language",
       "one-sided",
-      "omission",
       "selective reporting",
-      "framing"
+      "framing",
+      "rhetorical devices"
     ],
     "key_findings": [],
     "analysis_quality": "high",
     "content_hash": "69dda8ba78572a9c9f67e6934066696b"
   },
-  "created_at": "2025-10-05T15:54:35.220234",
-  "expires_at": "2025-10-07T15:54:35.220228",
+  "created_at": "2025-10-06T00:04:02.292054",
+  "expires_at": "2025-10-08T00:04:02.292047",
   "ttl_hours": 48
 }

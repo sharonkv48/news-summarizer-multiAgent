@@ -1,0 +1,20 @@
+{
+  "key": "articles_technology_20251006",
+  "category": "news_articles",
+  "value": [
+    {
+      "title": "Developers using Unity warned to patch games ASAP following the discovery of a serious security vulnerability - Eurogamer",
+      "content": "Developers who have created their games using Unity have been warned to patch them as soon as possible following the discovery of a security vulnerability in Unity versions 2017.1 and later.\r\nIn a st\u2026 [+1871 chars]",
+      "source": "Eurogamer.net",
+      "url": "https://www.eurogamer.net/developers-using-unity-warned-to-patch-games-asap-following-the-discovery-of-a-serious-security-vulnerability",
+      "published_at": "2025-10-04T15:06:08Z",
+      "category": "technology",
+      "author": "Vikki Blake",
+      "image_url": "https://assetsio.gnwcdn.com/Image-of-a-catapillar-like-creature-in-Grounded-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "language": "en"
+    }
+  ],
+  "created_at": "2025-10-06T00:06:07.357415",
+  "expires_at": "2025-10-06T06:06:07.357408",
+  "ttl_hours": 6
+}

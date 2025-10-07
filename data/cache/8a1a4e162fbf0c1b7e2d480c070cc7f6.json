@@ -1,0 +1,22 @@
+{
+  "key": "summary_7134d85aacd49fb3",
+  "category": "summaries",
+  "value": {
+    "article_id": "7134d85aacd49fb3",
+    "article_title": "If Earth had not collided with Theia 4.5 billion years ago, you would not be reading this - Earth.com",
+    "summary": "New research suggests that Earth's basic chemical composition was established within three million years of the Solar System's formation, around 4.5 billion years ago. The study indicates that this rapid development was influenced by a collision with a Mars-sized protoplanet called Theia. The impact of Theia on Earth played a crucial role in shaping the planet's composition and ultimately led to the conditions necessary for life to evolve. This collision is believed to have been a defining moment in Earth's history, highlighting the significance of such cosmic events in shaping our planet's development.",
+    "summary_length": 610,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-05T22:13:53.537109",
+    "source": "Earth.com",
+    "content_analysis": {
+      "original_length": 212,
+      "compression_ratio": 2.877
+    },
+    "content_hash": "6b763816d53c67bd100b0b7b2a9115ab"
+  },
+  "created_at": "2025-10-05T22:13:54.681013",
+  "expires_at": "2025-10-06T22:13:54.681004",
+  "ttl_hours": 24
+}
