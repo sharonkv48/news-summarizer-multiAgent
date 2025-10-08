@@ -1,0 +1,75 @@
+{
+  "key": "articles_technology_20251008",
+  "category": "news_articles",
+  "value": [
+    {
+      "title": "Jony Ive Says He Wants His OpenAI Devices to \u2018Make Us Happy\u2019 - WIRED",
+      "content": "At OpenAIs developer conference in San Francisco on Monday, CEO Sam Altman and ex-Apple designer Jony Ive spoke in vague terms about the family of devices the pair are currently working to develop.\r\n\u2026 [+1926 chars]",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/sam-altman-and-jony-ives-ai-device-dev-day/",
+      "published_at": "2025-10-07T01:19:00Z",
+      "category": "technology",
+      "author": "Reece Rogers, Boone Ashworth",
+      "image_url": "https://media.wired.com/photos/68e408a2089e9a406fb333fb/191:100/w_1280,c_limit/gear-jony-ive-openai-AP25141660380307.jpg",
+      "language": "en"
+    },
+    {
+      "title": "Retro Zelda-Inspired Adventure 'Mina The Hollower' Has Been Delayed For Switch 2 And Switch - Nintendo Life",
+      "content": "Image: Yacht Club Games\r\nYacht Club Games' new title Mina the Hollower was on track for a 31st October 2025 release, but it seems the plans have now changed.\r\nIn an official statement on the company'\u2026 [+1891 chars]",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2025/10/retro-zelda-inspired-adventure-mina-the-hollower-has-been-delayed-for-switch-2-and-switch",
+      "published_at": "2025-10-07T00:35:00Z",
+      "category": "technology",
+      "author": "Liam Doolan",
+      "image_url": "https://images.nintendolife.com/4078b5dd58b4e/large.jpg",
+      "language": "en"
+    },
+    {
+      "title": "Xbox sale round-up October 7, 2025 - TrueAchievements",
+      "content": "New Xbox sales are now live, with big discounts on Star Wars Jedi: Fallen Order, Titanfall 2, Tom Clancy's The Division, Star Wars Battlefront II, Watch_Dogs, Star Wars Battlefront, Golf With Your Fr\u2026 [+13 chars]",
+      "source": "TrueAchievements",
+      "url": "https://www.trueachievements.com/n60433/xbox-sale-roundup-october-7-2025",
+      "published_at": "2025-10-07T00:08:41Z",
+      "category": "technology",
+      "author": null,
+      "image_url": "https://www.trueachievements.com/imgs/113480/xbox-weekly-sales.jpg",
+      "language": "en"
+    },
+    {
+      "title": "Nintendo Is Suing A Reddit Moderator For $4.5 Million - GameSpot",
+      "content": "Last year, Nintendo sued James Williams, a moderator for a Switch pirates page on Reddit who posted under the name Archbox. Now, Nintendo has set the damages it wants from the court, and it could lea\u2026 [+1395 chars]",
+      "source": "GameSpot",
+      "url": "https://www.gamespot.com/articles/nintendo-is-suing-a-reddit-moderator-for-4-5-million/1100-6535259/",
+      "published_at": "2025-10-06T23:42:06Z",
+      "category": "technology",
+      "author": "Blair Marnell",
+      "image_url": "https://www.gamespot.com/a/uploads/screen_kubrick/1837/18375603/4581186-supermarioshocked2.jpg",
+      "language": "en"
+    },
+    {
+      "title": "Snapchat users share fury at upcoming fees for Memories storage - BBC",
+      "content": "Liv McMahonTechnology reporter\r\n\"Half of my life is on this app and now they expect us to pay for it.\"\r\nOne-star reviews and a sense of injustice have dominated online discussion since the popular me\u2026 [+5384 chars]",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/c4g5ypl6nkzo",
+      "published_at": "2025-10-06T23:40:34Z",
+      "category": "technology",
+      "author": null,
+      "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/d504/live/11b47050-a06e-11f0-8687-4726d7177866.jpg",
+      "language": "en"
+    },
+    {
+      "title": "Microsoft is plugging more holes that let you use Windows 11 without an online account - The Verge",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nMicrosoft really doesnt want you creating a local account on Windows 11.\r\nMicrosoft really doesnt want you creating a local account on Windows 11.\r\nby\r\nTom Warre\u2026 [+2957 chars]",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/793579/microsoft-windows-11-local-account-bypass-workaround-changes",
+      "published_at": "2025-10-06T22:37:42Z",
+      "category": "technology",
+      "author": "Tom Warren",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/STK109_WINDOWS_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "language": "en"
+    }
+  ],
+  "created_at": "2025-10-08T10:38:24.528202",
+  "expires_at": "2025-10-08T16:38:24.528202",
+  "ttl_hours": 6
+}

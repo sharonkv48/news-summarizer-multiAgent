@@ -1,0 +1,22 @@
+{
+  "key": "summary_4ec7e9e04d405e33",
+  "category": "summaries",
+  "value": {
+    "article_id": "4ec7e9e04d405e33",
+    "article_title": "Experts Say This Anti-Inflammatory Food Can Also Improve Your Gut Health - AOL.com",
+    "summary": "Experts suggest that an anti-inflammatory food can enhance gut health. Inflammation is a natural bodily response to illness or injury. The article discusses the benefits of incorporating this food into one's diet for improved overall health.",
+    "summary_length": 241,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-07T16:30:20.574286",
+    "source": "GoodHousekeeping.com",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.131
+    },
+    "content_hash": "9ebef5b88084fff9e99845f6fc4f5d8d"
+  },
+  "created_at": "2025-10-07T16:30:23.885320",
+  "expires_at": "2025-10-08T16:30:23.885320",
+  "ttl_hours": 24
+}

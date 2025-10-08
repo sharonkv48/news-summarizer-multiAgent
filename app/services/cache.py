@@ -50,6 +50,40 @@ class CacheManager:
             self.locks[key] = asyncio.Lock()
         return self.locks[key]
     
+    def _make_serializable(self, obj: Any) -> Any:
+        """Convert an object to a JSON-serializable form"""
+        try:
+            if obj is None or isinstance(obj, (str, int, float, bool)):
+                return obj
+            elif isinstance(obj, (list, tuple)):
+                return [self._make_serializable(item) for item in obj]
+            elif isinstance(obj, dict):
+                return {str(k): self._make_serializable(v) for k, v in obj.items()}
+            elif hasattr(obj, 'isoformat'):
+                # Handle datetime objects
+                return obj.isoformat()
+            elif hasattr(obj, '__dict__'):
+                # Convert objects to dict
+                return self._make_serializable(obj.__dict__)
+            else:
+                # For other types, return string representation
+                return str(obj)
+        except Exception as e:
+            logger.warning(f"Failed to make object serializable: {e}")
+            return f"<unserializable: {type(obj).__name__}>"
+    
+    def _json_fallback(self, obj):
+        """Fallback for JSON serialization of complex objects"""
+        try:
+            if hasattr(obj, 'isoformat'):
+                return obj.isoformat()
+            elif hasattr(obj, '__dict__'):
+                return {k: self._json_fallback(v) for k, v in obj.__dict__.items() if not k.startswith('_')}
+            else:
+                return str(obj)
+        except:
+            return f"<unserializable: {type(obj).__name__}>"
+    
     async def get(self, category: str, key: str) -> Optional[Any]:
         """Get value from cache"""
         if not self._initialized:
@@ -79,7 +113,7 @@ class CacheManager:
             return None
     
     async def set(self, category: str, key: str, value: Any, ttl_hours: Optional[int] = None):
-        """Set value in cache with TTL"""
+        """Set value in cache with TTL and circular reference handling"""
         if not self._initialized:
             raise RuntimeError("Cache manager not initialized")
         
@@ -89,10 +123,11 @@ class CacheManager:
         ttl = ttl_hours or settings.CACHE_TTL_HOURS
         expires_at = datetime.now() + timedelta(hours=ttl)
         
+        # ✅ FIX: Create cache data with safe serialization
         cache_data = {
             'key': key,
             'category': category,
-            'value': value,
+            'value': self._make_serializable(value),  # ← FIX: Make value serializable
             'created_at': datetime.now().isoformat(),
             'expires_at': expires_at.isoformat(),
             'ttl_hours': ttl
@@ -101,8 +136,10 @@ class CacheManager:
         lock = self._get_lock(cache_key)
         async with lock:
             try:
+                # ✅ FIX: Use custom JSON encoder
+                json_data = json.dumps(cache_data, indent=2, default=self._json_fallback)
                 async with aiofiles.open(file_path, 'w') as f:
-                    await f.write(json.dumps(cache_data, indent=2, default=str))
+                    await f.write(json_data)
                 
                 # Update index
                 await self._update_index(category, key, cache_key, expires_at)

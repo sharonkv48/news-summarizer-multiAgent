@@ -1,0 +1,22 @@
+{
+  "key": "summary_3d6260a45ff0266c",
+  "category": "summaries",
+  "value": {
+    "article_id": "3d6260a45ff0266c",
+    "article_title": "How Much It Costs to Drive an E.V. and a Gas Car in Every State",
+    "summary": "The cost of driving an electric vehicle (E.V.) versus a gas car varies by state. Charging an E.V. battery is generally cheaper than refueling with gas. However, the actual cost difference depends on the state in which you reside. This article explores the comparative costs of driving an E.V. and a gas car in different states.",
+    "summary_length": 327,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-08T16:04:48.172884",
+    "source": "Rss",
+    "content_analysis": {
+      "original_length": 113,
+      "compression_ratio": 2.894
+    },
+    "content_hash": "79115254c186a1625ba88ab69bf6d39d"
+  },
+  "created_at": "2025-10-08T16:04:50.033821",
+  "expires_at": "2025-10-09T16:04:50.033821",
+  "ttl_hours": 24
+}

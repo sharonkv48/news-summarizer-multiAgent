@@ -1,0 +1,22 @@
+{
+  "key": "summary_3d65e05117836b6f",
+  "category": "summaries",
+  "value": {
+    "article_id": "3d65e05117836b6f",
+    "article_title": "Dust storms around the Great Salt Lake more frequent than previously thought - KSL.com",
+    "summary": "Dust storms around the Great Salt Lake are occurring more frequently than previously believed, according to a report by the Great Salt Lake Collaborative. The study highlights the impact of these dust storms on air quality and public health in the region. The findings emphasize the need for increased monitoring and awareness of these events to mitigate their effects. This research is part of a collaborative effort involving various organizations to inform the public about environmental issues in the area.",
+    "summary_length": 510,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-08T11:01:53.352926",
+    "source": "KSL.com",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 2.383
+    },
+    "content_hash": "f2fa8da2ab22bcd3e7712de59aae6744"
+  },
+  "created_at": "2025-10-08T11:01:54.382960",
+  "expires_at": "2025-10-09T11:01:54.382960",
+  "ttl_hours": 24
+}

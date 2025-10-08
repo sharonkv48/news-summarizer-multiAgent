@@ -1,0 +1,22 @@
+{
+  "key": "summary_f54a24ee46e192c5",
+  "category": "summaries",
+  "value": {
+    "article_id": "f54a24ee46e192c5",
+    "article_title": "Stock futures are little changed after S&P 500, Nasdaq log new highs: Live updates - CNBC",
+    "summary": "Stock futures remained steady on Tuesday following the S&P 500 and Nasdaq reaching new highs at the start of the trading week. Futures linked to the Dow Jones Industrial Average dropped by 0.1%, equivalent to 66 points. This development comes after U.S. stocks achieved record levels.",
+    "summary_length": 284,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-08T16:04:41.299400",
+    "source": "CNBC",
+    "content_analysis": {
+      "original_length": 209,
+      "compression_ratio": 1.359
+    },
+    "content_hash": "2d55cfdd38520ae45403baa2e5a7cf79"
+  },
+  "created_at": "2025-10-08T16:04:49.891819",
+  "expires_at": "2025-10-09T16:04:49.890819",
+  "ttl_hours": 24
+}

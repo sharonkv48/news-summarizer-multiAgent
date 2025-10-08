@@ -1,0 +1,22 @@
+{
+  "key": "summary_0f557650f9662c33",
+  "category": "summaries",
+  "value": {
+    "article_id": "0f557650f9662c33",
+    "article_title": "Ancient Signal Confirms What The Very First Animals Truly Looked Like - ScienceAlert",
+    "summary": "Scientists have long debated the appearance of the first animal in evolutionary history. A recent study sheds light on this by analyzing genetic data from modern species. The findings suggest that the first animal was likely a simple creature resembling a sponge. This research provides valuable insights into the early stages of animal evolution and challenges previous assumptions about the appearance of the first animals.",
+    "summary_length": 425,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-08T11:01:50.468085",
+    "source": "ScienceAlert",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.995
+    },
+    "content_hash": "ab73504eb67da5115477a816dc01d16f"
+  },
+  "created_at": "2025-10-08T11:01:54.326917",
+  "expires_at": "2025-10-09T11:01:54.326917",
+  "ttl_hours": 24
+}

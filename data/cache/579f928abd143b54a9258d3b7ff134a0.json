@@ -1,0 +1,22 @@
+{
+  "key": "summary_dda15240b66728ff",
+  "category": "summaries",
+  "value": {
+    "article_id": "dda15240b66728ff",
+    "article_title": "Monday Night Football: Trevor Lawrence leads Jaguars to 31-28 win over Chiefs - NBC Sports",
+    "summary": "Trevor Lawrence guided the Jacksonville Jaguars to a significant 31-28 victory against the Kansas City Chiefs on Monday Night Football, coinciding with his birthday. The rookie quarterback played a pivotal role in the win, showcasing a strong performance. Lawrence's 1-yard touchdown run contributed to the team's success, marking a memorable moment for the Jaguars.",
+    "summary_length": 366,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-08T10:59:21.211053",
+    "source": "NBCSports.com",
+    "content_analysis": {
+      "original_length": 212,
+      "compression_ratio": 1.726
+    },
+    "content_hash": "979bd23224cebde2c05f825234b16d9c"
+  },
+  "created_at": "2025-10-08T10:59:24.818405",
+  "expires_at": "2025-10-09T10:59:24.818405",
+  "ttl_hours": 24
+}

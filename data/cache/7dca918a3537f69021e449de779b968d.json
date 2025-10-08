@@ -1,0 +1,22 @@
+{
+  "key": "summary_85245244c792809d",
+  "category": "summaries",
+  "value": {
+    "article_id": "85245244c792809d",
+    "article_title": "Scientists seek \u2018anti-Ozempic\u2019 to stop cancer patients wasting away - The Times",
+    "summary": "Scientists are searching for a drug similar to Ozempic to prevent cancer patients from experiencing muscle wasting. Tobias Janowitz, who observed his mother's decline during the final stages of cancer, noted her loss of interest in activities. The search for an \"anti-Ozempic\" drug aims to combat this muscle wasting phenomenon in cancer patients.",
+    "summary_length": 347,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-07T16:30:22.761082",
+    "source": "Thetimes.com",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.621
+    },
+    "content_hash": "fda9b69570513b1ecdf1aaeeeb79b6c9"
+  },
+  "created_at": "2025-10-07T16:30:23.924320",
+  "expires_at": "2025-10-08T16:30:23.924320",
+  "ttl_hours": 24
+}

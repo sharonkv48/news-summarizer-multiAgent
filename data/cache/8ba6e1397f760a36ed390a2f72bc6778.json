@@ -1,0 +1,22 @@
+{
+  "key": "summary_174b1051487043c8",
+  "category": "summaries",
+  "value": {
+    "article_id": "174b1051487043c8",
+    "article_title": "The judge tasked with deciding Google\u2019s fate would rather not - The Verge",
+    "summary": "A judge assigned to determine Google's fate in a tech monopoly case seems hesitant to break up the company. This reluctance reflects a broader trend among judges handling similar cases. The article suggests that judges may be cautious about dismantling tech giants accused of monopolistic practices.",
+    "summary_length": 299,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-08T16:04:46.955511",
+    "source": "The Verge",
+    "content_analysis": {
+      "original_length": 212,
+      "compression_ratio": 1.41
+    },
+    "content_hash": "06c0125102d626f0e3032e57ee53b13d"
+  },
+  "created_at": "2025-10-08T16:04:50.018823",
+  "expires_at": "2025-10-09T16:04:50.018823",
+  "ttl_hours": 24
+}

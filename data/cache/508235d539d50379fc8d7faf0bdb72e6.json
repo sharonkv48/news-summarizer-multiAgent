@@ -1,0 +1,22 @@
+{
+  "key": "summary_c47b37a03cb91fd9",
+  "category": "summaries",
+  "value": {
+    "article_id": "c47b37a03cb91fd9",
+    "article_title": "N.J. Attorney General Investigating Uber Over Handling of Sexual Assaults",
+    "summary": "The New Jersey attorney general is investigating Uber over concerns that the company may have misrepresented the safety of its service, specifically regarding the handling of sexual assaults.",
+    "summary_length": 191,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-08T16:04:49.889819",
+    "source": "Rss",
+    "content_analysis": {
+      "original_length": 130,
+      "compression_ratio": 1.469
+    },
+    "content_hash": "f304c24ae6e7e86b4ffd4549259d84a6"
+  },
+  "created_at": "2025-10-08T16:04:50.064817",
+  "expires_at": "2025-10-09T16:04:50.064817",
+  "ttl_hours": 24
+}

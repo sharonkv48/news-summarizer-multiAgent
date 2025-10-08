@@ -1,0 +1,22 @@
+{
+  "key": "summary_c2f4d0a710d5f4bb",
+  "category": "summaries",
+  "value": {
+    "article_id": "c2f4d0a710d5f4bb",
+    "article_title": "Government shutdown hits air travel, closing a control tower and causing delays across the country - CNN",
+    "summary": "The government shutdown has impacted air travel, leading to the closure of a control tower and causing delays nationwide. At Hollywood Burbank Airport in California, a pilot experienced disruptions when contacting the air traffic control tower. The shutdown has resulted in challenges for air traffic control operations, affecting the efficiency and safety of flights across the country.",
+    "summary_length": 387,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-08T15:57:05.447525",
+    "source": "CNN",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.817
+    },
+    "content_hash": "75071d1c9fed13803d2a4cc6a1a78eda"
+  },
+  "created_at": "2025-10-08T15:57:09.722368",
+  "expires_at": "2025-10-09T15:57:09.722368",
+  "ttl_hours": 24
+}

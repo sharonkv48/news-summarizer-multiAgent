@@ -1,0 +1,22 @@
+{
+  "key": "summary_d202bba015e8f374",
+  "category": "summaries",
+  "value": {
+    "article_id": "d202bba015e8f374",
+    "article_title": "Why Diamonds Are Computer Chips\u2019 New Best Friend",
+    "summary": "Researchers are exploring the use of diamonds to address the issue of excessive heat generation in data centers, which consume significant amounts of electricity. The unique physical properties of diamonds are being considered as a potential solution to this problem. By leveraging diamonds, there is potential to reduce energy wastage and improve the efficiency of data centers.",
+    "summary_length": 379,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-08T16:04:49.236365",
+    "source": "Rss",
+    "content_analysis": {
+      "original_length": 150,
+      "compression_ratio": 2.527
+    },
+    "content_hash": "543e9cd362fbf8bc23fd4e3315c7fe07"
+  },
+  "created_at": "2025-10-08T16:04:50.049822",
+  "expires_at": "2025-10-09T16:04:50.049822",
+  "ttl_hours": 24
+}

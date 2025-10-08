@@ -42,60 +42,64 @@ class NewsletterComposerAgent:
         }
     
     async def create_newsletter(self, state: Dict[str, Any]) -> Dict[str, Any]:
-        """Main method to create the final newsletter - FIXED VERSION"""
+        """Main method to create the final newsletter"""
         try:
             logger.info("🎨 Newsletter Composer: Creating newsletter")
             
             summaries = state.get("summaries", [])
             bias_analyses = state.get("bias_analyses", [])
             user_preferences = state.get("user_preferences", {})
+            categories = state.get("categories", ["general"])  # Get the actual categories
             
-            # ✅ FIX: Filter valid summaries
-            valid_summaries = []
-            for summary in summaries:
-                if (summary is not None and 
-                    isinstance(summary, dict) and 
-                    summary.get("article_id") and 
-                    summary.get("article_title") is not None and
-                    summary.get("summary") is not None):
-                    valid_summaries.append(summary)
-            
-            logger.info(f"📋 Processing {len(valid_summaries)} valid summaries out of {len(summaries)} total")
+            # Filter valid summaries
+            valid_summaries = [s for s in summaries if s is not None and isinstance(s, dict)]
             
             if not valid_summaries:
                 logger.warning("⚠️ No valid summaries available for newsletter creation")
                 state["newsletter_content"] = self._create_empty_newsletter()
                 return state
             
-            # ✅ FIX: Cluster articles with comprehensive error handling
-            clusters = []
-            try:
-                clusters = await self._cluster_articles(valid_summaries, bias_analyses)
-            except Exception as e:
-                logger.error(f"Clustering failed completely: {e}")
-                # Create emergency cluster directly
-                clusters = self._create_direct_cluster(valid_summaries, bias_analyses)
+            # Determine newsletter template
+            template_name = user_preferences.get("newsletter_template", "balanced")
+            template = self.newsletter_templates.get(template_name, self.newsletter_templates["balanced"])
             
-            logger.info(f"🔍 Sending to analysis: {len(clusters)} clusters with {sum(len(c.get('articles', [])) for c in clusters)} total articles")
+            # Cluster articles by topic and perspective
+            clusters = await self._cluster_articles(summaries, bias_analyses)
             
-            # ✅ FIX: If clustering produced no clusters, create direct newsletter
-            if not clusters:
-                logger.warning("🔄 No clusters created, using direct newsletter generation")
-                newsletter_content = await self._create_direct_newsletter(valid_summaries, bias_analyses, user_preferences)
-            else:
-                # Generate newsletter sections normally
-                newsletter_content = await self._generate_newsletter_content(clusters, user_preferences)
+            # Generate newsletter sections - PASS CATEGORIES to analysis
+            newsletter_sections = await self._generate_newsletter_sections(clusters, template, user_preferences, categories)
+            
+            # Create final newsletter structure
+            newsletter_content = {
+                "template": template_name,
+                "title": await self._generate_newsletter_title(clusters, template, categories),
+                "generated_at": datetime.now().isoformat(),
+                "sections": newsletter_sections,
+                "metadata": {
+                    "total_articles": len(valid_summaries),
+                    "articles_analyzed": len(bias_analyses),
+                    "clusters_created": len(clusters),
+                    "perspective_balance": self._calculate_perspective_balance(clusters),
+                    "reading_time": self._estimate_reading_time(newsletter_sections),
+                    "categories": categories  # Include categories in metadata
+                }
+            }
+            
+            # Validate newsletter quality
+            validation_result = await self._validate_newsletter(newsletter_content)
             
             # Update state
             state["newsletter_content"] = newsletter_content
             state["clusters"] = clusters
             state["newsletter_metrics"] = {
-                "template_used": user_preferences.get("newsletter_template", "balanced"),
-                "clusters_created": len(clusters),
-                "articles_in_newsletter": len(valid_summaries)
+                "template_used": template_name,
+                "validation_result": validation_result,
+                "sections_generated": len(newsletter_sections),
+                "total_clusters": len(clusters),
+                "categories_processed": categories
             }
             
-            logger.info(f"✅ Newsletter Composer: Created newsletter with content")
+            logger.info(f"✅ Newsletter Composer: Created newsletter for categories {categories}")
             return state
             
         except Exception as e:
@@ -103,6 +107,206 @@ class NewsletterComposerAgent:
             state.setdefault("synthesis_errors", []).append(f"Newsletter creation failed: {str(e)}")
             state["newsletter_content"] = self._create_fallback_newsletter(state)
             return state
+
+    async def _generate_comprehensive_analysis(self, clusters: List[Dict], categories: List[str]) -> Dict[str, Any]:
+        """Generate comprehensive analysis that adapts to any category"""
+        try:
+            # Extract themes and stories
+            themes_stories = self._extract_themes_and_stories(clusters)
+            
+            if not themes_stories:
+                return self._create_fallback_analysis()
+            
+            # Build dynamic prompt based on actual categories
+            analysis_prompt = self._build_dynamic_analysis_prompt(themes_stories, categories)
+            
+            analysis_content = await azure_clients.create_chat_completion(
+                client_type="gpt4",
+                messages=[
+                    {
+                        "role": "system", 
+                        "content": self._get_dynamic_system_prompt(categories)
+                    },
+                    {
+                        "role": "user", 
+                        "content": analysis_prompt
+                    }
+                ],
+                model_deployment=self.model_deployment,
+                max_tokens=600,
+                temperature=0.7
+            )
+            
+            if analysis_content:
+                return {
+                    "title": "Analysis & Insights",
+                    "content": analysis_content.strip(),
+                    "key_takeaways": self._extract_insightful_takeaways(analysis_content)
+                }
+            
+            return self._create_fallback_analysis()
+            
+        except Exception as e:
+            logger.error(f"Comprehensive analysis failed: {str(e)}")
+            return self._create_fallback_analysis()
+
+    def _get_dynamic_system_prompt(self, categories: List[str]) -> str:
+        """Generate system prompt that adapts to the selected categories"""
+        category_descriptions = {
+            "technology": "technology, AI, software, hardware, and digital innovation",
+            "science": "scientific discoveries, research, and experimental findings", 
+            "politics": "political developments, government policies, and international relations",
+            "business": "business trends, economic developments, and market analysis",
+            "health": "healthcare, medical research, and public health",
+            "sports": "sports events, athletic achievements, and sports business",
+            "entertainment": "entertainment industry, media, and cultural trends"
+        }
+        
+        # Describe the categories in the prompt
+        category_texts = []
+        for category in categories:
+            if category in category_descriptions:
+                category_texts.append(category_descriptions[category])
+            else:
+                category_texts.append(category)
+        
+        if category_texts:
+            categories_desc = " and ".join(category_texts)
+        else:
+            categories_desc = "various topics"
+        
+        return f"""You are an expert analyst specializing in {categories_desc}. Create insightful analysis that:
+
+1. **Connects seemingly unrelated stories** to reveal bigger patterns and trends
+2. **Explains the significance and real-world implications** of these developments
+3. **Identifies emerging patterns** and what they might mean for the future
+4. **Provides context** about why these developments matter to readers
+5. **Highlights the most important insights** across all stories
+
+Write in an engaging, accessible style for educated readers. Focus on meaningful synthesis and insight, not statistical summaries."""
+
+    def _build_dynamic_analysis_prompt(self, themes_stories: Dict[str, List[str]], categories: List[str]) -> str:
+        """Build analysis prompt that adapts to categories"""
+        prompt_parts = []
+        
+        for theme, stories in themes_stories.items():
+            prompt_parts.append(f"=== {theme.upper()} ===")
+            for i, story in enumerate(stories[:3], 1):  # Limit to 3 stories per theme
+                prompt_parts.append(f"{i}. {story}")
+            prompt_parts.append("")
+        
+        stories_text = "\n".join(prompt_parts)
+        
+        # Dynamic guidance based on categories
+        analysis_focus = self._get_analysis_focus_guidance(categories)
+        
+        return f"""Analyze these news stories grouped by theme:
+
+{stories_text}
+
+{analysis_focus}
+
+Provide an insightful synthesis that:
+1. **Connects the dots** between different stories and themes
+2. **Explains the broader significance** of these developments  
+3. **Highlights emerging patterns** and what they might indicate
+4. **Discusses potential implications** for society, policy, or future trends
+5. **Provides forward-looking perspective** on where these developments might lead
+
+Write in an engaging, insightful style that helps readers understand the bigger picture beyond individual stories."""
+
+    def _get_analysis_focus_guidance(self, categories: List[str]) -> str:
+        """Provide category-specific guidance for the analysis"""
+        focus_guides = {
+            "technology": "Focus on technological innovation, digital transformation, and how these developments might shape future tech landscapes.",
+            "science": "Focus on scientific significance, research implications, and how these discoveries advance human knowledge.",
+            "politics": "Focus on policy implications, governance impacts, and how these developments might affect political landscapes.",
+            "business": "Focus on economic implications, market trends, and business opportunities or challenges revealed.",
+            "health": "Focus on healthcare implications, public health impacts, and medical advancements.",
+            "sports": "Focus on athletic achievements, sports industry trends, and cultural significance.",
+            "entertainment": "Focus on cultural impact, industry trends, and entertainment evolution."
+        }
+        
+        focus_parts = []
+        for category in categories:
+            if category in focus_guides:
+                focus_parts.append(focus_guides[category])
+        
+        if focus_parts:
+            return "SPECIAL FOCUS: " + " ".join(focus_parts)
+        else:
+            return "Focus on the broader significance and implications of these developments."
+
+    def _extract_themes_and_stories(self, clusters: List[Dict]) -> Dict[str, List[str]]:
+        """Extract thematic groupings from stories with category awareness"""
+        themes_stories = {}
+        
+        # Define theme keywords for different categories
+        theme_keywords = {
+            "Technology & Innovation": ['ai', 'artificial intelligence', 'machine learning', 'algorithm', 'software', 'hardware', 'digital', 'tech', 'innovation'],
+            "Science & Discovery": ['research', 'study', 'scientists', 'discovery', 'experiment', 'finding', 'scientific'],
+            "Politics & Policy": ['government', 'policy', 'law', 'election', 'congress', 'senate', 'administration', 'political'],
+            "Business & Economy": ['business', 'company', 'market', 'economic', 'financial', 'trade', 'industry', 'startup'],
+            "Health & Medicine": ['health', 'medical', 'disease', 'treatment', 'healthcare', 'medicine', 'patient', 'hospital'],
+            "Environment & Climate": ['climate', 'environment', 'ecological', 'sustainability', 'pollution', 'conservation'],
+            "Space & Astronomy": ['space', 'planet', 'astronomy', 'cosmic', 'nasa', 'universe', 'galaxy'],
+            "Society & Culture": ['society', 'cultural', 'community', 'social', 'people', 'public'],
+            "International Affairs": ['international', 'global', 'foreign', 'diplomacy', 'united nations', 'world']
+        }
+        
+        for cluster in clusters:
+            for article_data in cluster.get("articles", []):
+                article = article_data.get("article", {})
+                if not article or not article.get("summary"):
+                    continue
+                
+                title = article.get("article_title", "")
+                summary = article.get("summary", "")
+                full_content = f"{title} {summary}".lower()
+                
+                # Find the best matching theme
+                best_theme = "General News"
+                best_score = 0
+                
+                for theme, keywords in theme_keywords.items():
+                    score = sum(1 for keyword in keywords if keyword in full_content)
+                    if score > best_score:
+                        best_score = score
+                        best_theme = theme
+                
+                if best_theme not in themes_stories:
+                    themes_stories[best_theme] = []
+                
+                themes_stories[best_theme].append(f"{title}: {summary}")
+        
+        return themes_stories
+
+    def _extract_insightful_takeaways(self, analysis_content: str) -> List[str]:
+        """Extract key takeaways from analysis content"""
+        # Simple extraction - you can enhance this with more sophisticated NLP
+        sentences = analysis_content.split('. ')
+        key_sentences = [s.strip() for s in sentences if len(s.split()) > 8 and len(s.split()) < 25]
+        
+        if len(key_sentences) >= 3:
+            return key_sentences[:3]
+        else:
+            return [
+                "Multiple interconnected developments shaping current landscape",
+                "Emerging patterns suggest evolving trends across sectors",
+                "Strategic implications for various stakeholders"
+            ]
+
+    def _create_fallback_analysis(self) -> Dict[str, Any]:
+        """Create fallback analysis when generation fails"""
+        return {
+            "title": "Analysis & Insights",
+            "content": "Comprehensive analysis is temporarily unavailable. Today's coverage spans multiple important developments worth monitoring.",
+            "key_takeaways": [
+                "Monitor emerging trends across key sectors",
+                "Track policy and technology developments",
+                "Watch for innovation and market shifts"
+            ]
+        }
 
     def _create_direct_cluster(self, valid_summaries: List[Dict], bias_analyses: List[Dict]) -> List[Dict]:
         """Create a direct cluster without any complex logic"""
@@ -334,28 +538,127 @@ class NewsletterComposerAgent:
         """Estimate reading time for direct newsletter"""
         return max(2, len(sections) * 2)  # Simple estimate
 
-    async def _generate_newsletter_content(self, clusters: List[Dict], user_preferences: Dict) -> Dict[str, Any]:
-        """Generate newsletter content from clusters"""
-        template_name = user_preferences.get("newsletter_template", "balanced")
-        template = self.newsletter_templates.get(template_name, self.newsletter_templates["balanced"])
-        
-        # Generate newsletter sections
-        newsletter_sections = await self._generate_newsletter_sections(clusters, template, user_preferences)
-        
-        # Create final newsletter structure
-        return {
-            "template": template_name,
-            "title": await self._generate_newsletter_title(clusters, template),
-            "generated_at": datetime.now().isoformat(),
-            "sections": newsletter_sections,
-            "metadata": {
-                "total_articles": sum(len(cluster.get('articles', [])) for cluster in clusters),
-                "articles_analyzed": sum(1 for cluster in clusters for article in cluster.get('articles', []) if article.get('bias_analysis')),
-                "clusters_created": len(clusters),
-                "perspective_balance": self._calculate_perspective_balance(clusters),
-                "reading_time": self._estimate_reading_time(newsletter_sections)
+    async def _generate_newsletter_sections(self, clusters: List[Dict], template: Dict, user_preferences: Dict, categories: List[str]) -> Dict[str, Any]:
+        """Generate all newsletter sections based on template and categories"""
+        try:
+            sections = {}
+            
+            for section_name in template["sections"]:
+                try:
+                    if section_name == "header":
+                        sections[section_name] = await self._generate_header_section(clusters, user_preferences, categories)
+                    elif section_name == "top_stories":
+                        sections[section_name] = await self._generate_top_stories_section(clusters)
+                    elif section_name == "quick_briefs":
+                        sections[section_name] = await self._generate_quick_briefs_section(clusters)
+                    elif section_name == "analysis_insights":
+                        # PASS CATEGORIES to analysis generation
+                        sections[section_name] = await self._generate_comprehensive_analysis(clusters, categories)
+                    elif section_name == "lead_story":
+                        sections[section_name] = await self._generate_lead_story_section(clusters)
+                    elif section_name == "featured_analysis":
+                        sections[section_name] = await self._generate_featured_analysis_section(clusters)
+                    elif section_name == "sector_updates":
+                        sections[section_name] = await self._generate_sector_updates_section(clusters)
+                    elif section_name == "key_takeaways":
+                        sections[section_name] = await self._generate_key_takeaways_section(clusters)
+                    elif section_name == "key_developments":
+                        sections[section_name] = await self._generate_key_developments_section(clusters)
+                    elif section_name == "implications":
+                        sections[section_name] = await self._generate_implications_section(clusters)
+                    elif section_name == "actionable_insights":
+                        sections[section_name] = await self._generate_actionable_insights_section(clusters)
+                    elif section_name == "controversial_topics":
+                        sections[section_name] = await self._generate_controversial_topics_section(clusters)
+                    elif section_name == "perspective_comparison":
+                        sections[section_name] = await self._generate_perspective_comparison_section(clusters)
+                    elif section_name == "balanced_summary":
+                        sections[section_name] = await self._generate_balanced_summary_section(clusters)
+                    else:
+                        sections[section_name] = await self._generate_generic_section(section_name, clusters)
+                        
+                except Exception as e:
+                    logger.warning(f"Section {section_name} generation failed: {str(e)}")
+                    sections[section_name] = self._create_fallback_section(section_name)
+            
+            return sections
+            
+        except Exception as e:
+            logger.error(f"Section generation failed: {str(e)}")
+            return self._create_fallback_sections(template["sections"])
+
+    async def _generate_header_section(self, clusters: List[Dict], user_preferences: Dict, categories: List[str]) -> Dict[str, Any]:
+        """Generate newsletter header with title and summary"""
+        try:
+            total_articles = sum(len(cluster["articles"]) for cluster in clusters)
+            top_topics = [cluster["topic"] for cluster in clusters[:3]]
+            
+            header_prompt = f"""Create an engaging newsletter header for a news digest covering {total_articles} articles across {', '.join(categories)} categories.
+
+Main topics: {', '.join(top_topics)}
+Date: {datetime.now().strftime('%B %d, %Y')}
+
+Create a compelling title and 2-3 sentence overview that highlights the key themes."""
+
+            header_content = await azure_clients.create_chat_completion(
+                client_type="gpt4",
+                messages=[
+                    {"role": "system", "content": "You are an expert newsletter writer creating engaging headers."},
+                    {"role": "user", "content": header_prompt}
+                ],
+                model_deployment=self.model_deployment,
+                max_tokens=200,
+                temperature=0.7
+            )
+            
+            return {
+                "title": "AI News Digest" if not header_content else header_content.split('\n')[0].replace('#', '').strip(),
+                "overview": header_content if header_content else f"Today's digest covers {total_articles} stories across {len(clusters)} key topics.",
+                "date": datetime.now().strftime('%B %d, %Y'),
+                "article_count": total_articles,
+                "top_topics": top_topics,
+                "categories": categories
             }
-        }
+            
+        except Exception as e:
+            logger.error(f"Header generation failed: {str(e)}")
+            return {
+                "title": "AI News Digest",
+                "overview": "Your balanced news summary for today.",
+                "date": datetime.now().strftime('%B %d, %Y'),
+                "article_count": sum(len(cluster["articles"]) for cluster in clusters),
+                "top_topics": [cluster["topic"] for cluster in clusters[:2]],
+                "categories": categories
+            }
+
+    async def _generate_newsletter_title(self, clusters: List[Dict], template: Dict, categories: List[str]) -> str:
+        """Generate an engaging newsletter title"""
+        try:
+            top_topics = [cluster["topic"] for cluster in clusters[:2]]
+            topic_str = " & ".join(top_topics).replace('_', ' ').title()
+            categories_str = " & ".join(categories).title()
+            
+            title_prompt = f"""Generate an engaging newsletter title about {topic_str} news covering {categories_str} categories.
+            The newsletter covers {sum(len(c['articles']) for c in clusters)} stories.
+            Make it compelling but professional."""
+
+            title = await azure_clients.create_chat_completion(
+                client_type="gpt4",
+                messages=[
+                    {"role": "system", "content": "Create engaging newsletter titles."},
+                    {"role": "user", "content": title_prompt}
+                ],
+                model_deployment=self.model_deployment,
+                max_tokens=50,
+                temperature=0.8
+            )
+            
+            return title.strip() if title else f"{template['name']} - {categories_str} - {datetime.now().strftime('%B %d')}"
+            
+        except Exception as e:
+            logger.warning(f"Title generation failed: {str(e)}")
+            categories_str = " & ".join(categories).title()
+            return f"{template['name']} - {categories_str} - {datetime.now().strftime('%B %d, %Y')}"
 
     async def _cluster_articles(self, summaries: List[Dict], bias_analyses: List[Dict]) -> List[Dict]:
         """Cluster articles by topic with comprehensive error handling"""
@@ -641,96 +944,6 @@ class NewsletterComposerAgent:
             logger.error(f"🚨 Emergency clustering failed: {e}")
             # Ultimate fallback - return empty to trigger newsletter creation with summaries
             return []
-
-    async def _generate_newsletter_sections(self, clusters: List[Dict], template: Dict, user_preferences: Dict) -> Dict[str, Any]:
-        """Generate all newsletter sections based on template"""
-        try:
-            sections = {}
-            
-            for section_name in template["sections"]:
-                try:
-                    if section_name == "header":
-                        sections[section_name] = await self._generate_header_section(clusters, user_preferences)
-                    elif section_name == "top_stories":
-                        sections[section_name] = await self._generate_top_stories_section(clusters)
-                    elif section_name == "quick_briefs":
-                        sections[section_name] = await self._generate_quick_briefs_section(clusters)
-                    elif section_name == "analysis_insights":
-                        sections[section_name] = await self._generate_analysis_section(clusters)
-                    elif section_name == "lead_story":
-                        sections[section_name] = await self._generate_lead_story_section(clusters)
-                    elif section_name == "featured_analysis":
-                        sections[section_name] = await self._generate_featured_analysis_section(clusters)
-                    elif section_name == "sector_updates":
-                        sections[section_name] = await self._generate_sector_updates_section(clusters)
-                    elif section_name == "key_takeaways":
-                        sections[section_name] = await self._generate_key_takeaways_section(clusters)
-                    elif section_name == "key_developments":
-                        sections[section_name] = await self._generate_key_developments_section(clusters)
-                    elif section_name == "implications":
-                        sections[section_name] = await self._generate_implications_section(clusters)
-                    elif section_name == "actionable_insights":
-                        sections[section_name] = await self._generate_actionable_insights_section(clusters)
-                    elif section_name == "controversial_topics":
-                        sections[section_name] = await self._generate_controversial_topics_section(clusters)
-                    elif section_name == "perspective_comparison":
-                        sections[section_name] = await self._generate_perspective_comparison_section(clusters)
-                    elif section_name == "balanced_summary":
-                        sections[section_name] = await self._generate_balanced_summary_section(clusters)
-                    else:
-                        sections[section_name] = await self._generate_generic_section(section_name, clusters)
-                        
-                except Exception as e:
-                    logger.warning(f"Section {section_name} generation failed: {str(e)}")
-                    sections[section_name] = self._create_fallback_section(section_name)
-            
-            return sections
-            
-        except Exception as e:
-            logger.error(f"Section generation failed: {str(e)}")
-            return self._create_fallback_sections(template["sections"])
-    
-    async def _generate_header_section(self, clusters: List[Dict], user_preferences: Dict) -> Dict[str, Any]:
-        """Generate newsletter header with title and summary"""
-        try:
-            total_articles = sum(len(cluster["articles"]) for cluster in clusters)
-            top_topics = [cluster["topic"] for cluster in clusters[:3]]
-            
-            header_prompt = f"""Create an engaging newsletter header for a news digest covering {total_articles} articles.
-
-Main topics: {', '.join(top_topics)}
-Date: {datetime.now().strftime('%B %d, %Y')}
-
-Create a compelling title and 2-3 sentence overview that highlights the key themes."""
-
-            header_content = await azure_clients.create_chat_completion(
-                client_type="gpt4",
-                messages=[
-                    {"role": "system", "content": "You are an expert newsletter writer creating engaging headers."},
-                    {"role": "user", "content": header_prompt}
-                ],
-                model_deployment=self.model_deployment,
-                max_tokens=200,
-                temperature=0.7
-            )
-            
-            return {
-                "title": "AI News Digest" if not header_content else header_content.split('\n')[0].replace('#', '').strip(),
-                "overview": header_content if header_content else f"Today's digest covers {total_articles} stories across {len(clusters)} key topics.",
-                "date": datetime.now().strftime('%B %d, %Y'),
-                "article_count": total_articles,
-                "top_topics": top_topics
-            }
-            
-        except Exception as e:
-            logger.error(f"Header generation failed: {str(e)}")
-            return {
-                "title": "AI News Digest",
-                "overview": "Your balanced news summary for today.",
-                "date": datetime.now().strftime('%B %d, %Y'),
-                "article_count": sum(len(cluster["articles"]) for cluster in clusters),
-                "top_topics": [cluster["topic"] for cluster in clusters[:2]]
-            }
     
     async def _generate_top_stories_section(self, clusters: List[Dict]) -> Dict[str, Any]:
         """Generate top stories section with balanced perspectives"""
@@ -968,175 +1181,6 @@ Keep it extremely concise while capturing the essential information."""
         except Exception as e:
             logger.warning(f"Quick brief generation failed: {str(e)}")
             return None
-    
-    async def _generate_analysis_section(self, clusters: List[Dict]) -> Dict[str, Any]:
-        """Generate analysis and insights section with REAL data only"""
-        try:
-            # Collect REAL statistics from actual articles
-            real_stats = self._collect_real_statistics(clusters)
-            
-            # If we don't have enough data, skip analysis
-            if real_stats["total_articles"] < 3:
-                return {
-                    "title": "Analysis & Insights",
-                    "content": "Insufficient data for comprehensive analysis today.",
-                    "key_takeaways": ["Check back tomorrow for more detailed insights."],
-                    "data_quality": "limited"
-                }
-            
-            analysis_prompt = self._create_data_grounded_prompt(real_stats)
-            
-            analysis_content = await azure_clients.create_chat_completion(
-                client_type="gpt4",
-                messages=[
-                    {
-                        "role": "system", 
-                        "content": """You are a media analysis expert. Analyze news coverage patterns based on PROVIDED DATA ONLY.
-
-CRITICAL RULES:
-1. ONLY use statistics and facts provided below
-2. DO NOT make up or assume any numbers
-3. DO NOT reference articles not mentioned in the data
-4. Focus on patterns actually present in the provided data
-5. If data is limited, acknowledge this limitation
-
-Provide 3-4 evidence-based insights."""
-                    },
-                    {
-                        "role": "user", 
-                        "content": analysis_prompt
-                    }
-                ],
-                model_deployment=self.model_deployment,
-                max_tokens=400,
-                temperature=0.3
-            )
-            
-            return {
-                "title": "Analysis & Insights",
-                "content": analysis_content.strip() if analysis_content else "Analysis based on today's coverage patterns.",
-                "real_statistics": real_stats,
-                "key_takeaways": self._extract_evidence_based_takeaways(analysis_content, real_stats),
-                "data_quality": "comprehensive" if real_stats["total_articles"] >= 5 else "moderate"
-            }
-            
-        except Exception as e:
-            logger.error(f"Analysis section generation failed: {str(e)}")
-            return {
-                "title": "Analysis & Insights",
-                "content": "Media analysis insights are temporarily unavailable.",
-                "key_takeaways": []
-            }
-
-    def _collect_real_statistics(self, clusters: List[Dict]) -> Dict[str, Any]:
-        """Collect REAL statistics from articles to prevent hallucinations"""
-        all_articles = []
-        for cluster in clusters:
-            # ✅ FIX: Validate cluster is not None
-            if cluster is None or not isinstance(cluster, dict):
-                logger.warning(f"[SKIP] Invalid cluster object: {cluster}")
-                continue
-            all_articles.extend(cluster.get("articles", []))
-        
-        # Count actual topics
-        topic_counts = {}
-        sentiment_counts = {"positive": 0, "negative": 0, "neutral": 0, "mixed": 0}
-        leaning_counts = {"left": 0, "center": 0, "right": 0, "unknown": 0}
-        source_counts = {}
-        
-        for article_data in all_articles:
-            # ✅ CRITICAL FIX: Validate article_data is not None
-            if article_data is None or not isinstance(article_data, dict):
-                logger.warning(f"[SKIP] Invalid article_data object: {article_data}")
-                continue
-                
-            article = article_data.get("article")
-            if article is None or not isinstance(article, dict):
-                logger.warning(f"[SKIP] Invalid article in article_data")
-                continue
-                
-            bias_analysis = article_data.get("bias_analysis")
-            if bias_analysis is not None and not isinstance(bias_analysis, dict):
-                bias_analysis = {}
-            
-            # Count by detected cluster topic
-            cluster_topic = "general"
-            for cluster in clusters:
-                if cluster is None or not isinstance(cluster, dict):
-                    continue
-                if article_data in cluster.get("articles", []):
-                    cluster_topic = cluster.get("topic", "general")
-                    break
-            topic_counts[cluster_topic] = topic_counts.get(cluster_topic, 0) + 1
-            
-            # Count sentiments and leanings from ACTUAL bias analysis
-            if bias_analysis:
-                sentiment = bias_analysis.get("sentiment", "neutral")
-                if sentiment in sentiment_counts:
-                    sentiment_counts[sentiment] = sentiment_counts.get(sentiment, 0) + 1
-                
-                leaning = bias_analysis.get("political_leaning", "unknown")
-                if leaning in leaning_counts:
-                    leaning_counts[leaning] = leaning_counts.get(leaning, 0) + 1
-            else:
-                sentiment_counts["neutral"] += 1
-                leaning_counts["unknown"] += 1
-            
-            # Count sources
-            source = article.get("source", "Unknown")
-            if source:
-                source_counts[source] = source_counts.get(source, 0) + 1
-        
-        return {
-            "total_articles": len(all_articles),
-            "topic_distribution": topic_counts,
-            "sentiment_distribution": sentiment_counts,
-            "political_leanings": leaning_counts,
-            "source_diversity": len(source_counts),
-            "top_sources": dict(sorted(source_counts.items(), key=lambda x: x[1], reverse=True)[:3]) if source_counts else {},
-            "coverage_focus": max(topic_counts.items(), key=lambda x: x[1])[0] if topic_counts else "general"
-        }
-
-    def _create_data_grounded_prompt(self, real_stats: Dict) -> str:
-        """Create analysis prompt with REAL data only"""
-        return f"""Based on today's analysis of {real_stats['total_articles']} news articles, provide insights about the media coverage.
-
-REAL DATA - USE ONLY THESE STATISTICS:
-
-COVERAGE DISTRIBUTION:
-{json.dumps(real_stats['topic_distribution'], indent=2)}
-
-SENTIMENT ANALYSIS:
-{json.dumps(real_stats['sentiment_distribution'], indent=2)}
-
-POLITICAL LEANINGS:
-{json.dumps(real_stats['political_leanings'], indent=2)}
-
-SOURCE DIVERSITY: {real_stats['source_diversity']} different sources
-TOP SOURCES: {', '.join(real_stats['top_sources'].keys())}
-MAIN COVERAGE FOCUS: {real_stats['coverage_focus']}
-
-Provide 3-4 insights based ONLY on the above data. Do not make up any numbers or facts."""
-
-    def _extract_evidence_based_takeaways(self, analysis_content: str, real_stats: Dict) -> List[str]:
-        """Extract takeaways that are actually supported by the data"""
-        takeaways = []
-        
-        # Evidence-based takeaways from real data
-        if real_stats["sentiment_distribution"].get("positive", 0) > real_stats["sentiment_distribution"].get("negative", 0):
-            takeaways.append("Overall coverage leaned slightly positive today")
-        
-        if real_stats["political_leanings"].get("center", 0) > 0:
-            takeaways.append("Multiple perspectives represented in coverage")
-        
-        if real_stats["source_diversity"] >= 3:
-            takeaways.append(f"Diverse coverage from {real_stats['source_diversity']} different sources")
-        
-        main_topic, main_count = max(real_stats["topic_distribution"].items(), key=lambda x: x[1])
-        if main_count / real_stats["total_articles"] > 0.5:
-            takeaways.append(f"Strong focus on {main_topic.replace('_', ' ')} topics")
-        
-        return takeaways[:4]  # Max 4 takeaways
 
     def _analyze_cluster_perspective(self, cluster_articles: List[Dict]) -> Dict[str, int]:
         """Analyze political perspective balance in a cluster"""
@@ -1231,33 +1275,6 @@ Provide 3-4 insights based ONLY on the above data. Do not make up any numbers or
         }
         
         return notes.get(leaning, "Multiple perspectives considered")
-    
-    async def _generate_newsletter_title(self, clusters: List[Dict], template: Dict) -> str:
-        """Generate an engaging newsletter title"""
-        try:
-            top_topics = [cluster["topic"] for cluster in clusters[:2]]
-            topic_str = " & ".join(top_topics).replace('_', ' ').title()
-            
-            title_prompt = f"""Generate an engaging newsletter title about {topic_str} news.
-            The newsletter covers {sum(len(c['articles']) for c in clusters)} stories.
-            Make it compelling but professional."""
-
-            title = await azure_clients.create_chat_completion(
-                client_type="gpt4",
-                messages=[
-                    {"role": "system", "content": "Create engaging newsletter titles."},
-                    {"role": "user", "content": title_prompt}
-                ],
-                model_deployment=self.model_deployment,
-                max_tokens=50,
-                temperature=0.8
-            )
-            
-            return title.strip() if title else f"{template['name']} - {datetime.now().strftime('%B %d')}"
-            
-        except Exception as e:
-            logger.warning(f"Title generation failed: {str(e)}")
-            return f"{template['name']} - {datetime.now().strftime('%B %d, %Y')}"
     
     def _calculate_perspective_balance(self, clusters: List[Dict]) -> Dict[str, float]:
         """Calculate overall perspective balance percentages"""
@@ -1471,7 +1488,7 @@ Provide 3-4 insights based ONLY on the above data. Do not make up any numbers or
             for cluster in clusters:
                 all_articles.extend(cluster.get("articles", []))
             
-            analysis_content = await self._generate_analysis_section(clusters)
+            analysis_content = await self._generate_comprehensive_analysis(clusters, ["general"])
             takeaways = analysis_content.get("key_takeaways", [])
             
             if not takeaways:

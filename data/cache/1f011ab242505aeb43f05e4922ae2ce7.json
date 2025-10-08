@@ -1,0 +1,22 @@
+{
+  "key": "summary_9df31204f3c6e366",
+  "category": "summaries",
+  "value": {
+    "article_id": "9df31204f3c6e366",
+    "article_title": "Supreme Court to Consider Illinois Mail-In Balloting Lawsuit",
+    "summary": "The Supreme Court will review a lawsuit challenging Illinois' mail-in ballot laws, which allow ballots postmarked by Election Day to be counted if received within 14 days.",
+    "summary_length": 171,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-08T15:57:07.035419",
+    "source": "Rss",
+    "content_analysis": {
+      "original_length": 108,
+      "compression_ratio": 1.583
+    },
+    "content_hash": "68f297c9cd306c76e6aa53ec852c5358"
+  },
+  "created_at": "2025-10-08T15:57:09.761363",
+  "expires_at": "2025-10-09T15:57:09.761363",
+  "ttl_hours": 24
+}

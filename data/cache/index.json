@@ -96,6 +96,36 @@
         "cache_key": "e265855cb2814cdb522807c740e48173",
         "expires_at": "2025-10-07T16:33:19.607387",
         "updated_at": "2025-10-07T10:33:19.619435"
+      },
+      {
+        "key": "articles_health_20251007",
+        "cache_key": "33527c8690c04789a032527e4d754d4c",
+        "expires_at": "2025-10-07T22:30:13.740769",
+        "updated_at": "2025-10-07T16:30:13.756782"
+      },
+      {
+        "key": "articles_technology_20251008",
+        "cache_key": "ae32414550a3e537b06bb179e89bae49",
+        "expires_at": "2025-10-08T16:38:24.528202",
+        "updated_at": "2025-10-08T10:38:24.545252"
+      },
+      {
+        "key": "articles_science_20251008",
+        "cache_key": "3350a906e54dae29a8189de32436f94d",
+        "expires_at": "2025-10-08T17:01:48.791073",
+        "updated_at": "2025-10-08T11:01:48.806075"
+      },
+      {
+        "key": "articles_politics_20251008",
+        "cache_key": "1f332cd9820dbbc64295f2a193f00fb2",
+        "expires_at": "2025-10-08T21:57:02.136791",
+        "updated_at": "2025-10-08T15:57:02.149797"
+      },
+      {
+        "key": "articles_business_20251008",
+        "cache_key": "2728692a743da02f90cd1e8e92a47863",
+        "expires_at": "2025-10-08T22:04:38.616247",
+        "updated_at": "2025-10-08T16:04:38.630239"
       }
     ],
     "summaries": [
@@ -680,6 +710,228 @@
         "cache_key": "d96ff2003fd51545c834741d4efe5bb0",
         "expires_at": "2025-10-08T10:33:29.476866",
         "updated_at": "2025-10-07T10:33:29.489863"
+      },
+      {
+        "key": "summary_293f1459714d474a",
+        "cache_key": "00d3c1f554dbe81b3c072b6a2d164094",
+        "expires_at": "2025-10-08T16:30:23.781325",
+        "updated_at": "2025-10-07T16:30:23.795321"
+      },
+      {
+        "key": "summary_2a47d07b7103df1c",
+        "cache_key": "071c71185d53e05ea473ec58afa0e93a",
+        "expires_at": "2025-10-08T16:30:23.801325",
+        "updated_at": "2025-10-07T16:30:23.814313"
+      },
+      {
+        "key": "summary_ffdb763617603dc6",
+        "cache_key": "61d78b5c000dddf81a74af553d169b3f",
+        "expires_at": "2025-10-08T16:30:23.819317",
+        "updated_at": "2025-10-07T16:30:23.835320"
+      },
+      {
+        "key": "summary_31f744f2154538b0",
+        "cache_key": "69c6edd3be32eabd31890061536ec0d2",
+        "expires_at": "2025-10-08T16:30:23.838316",
+        "updated_at": "2025-10-07T16:30:23.850316"
+      },
+      {
+        "key": "summary_83f467ebf214e0c9",
+        "cache_key": "1b75b261bdb2a3e93333bdf05dfaf0c5",
+        "expires_at": "2025-10-08T16:30:23.853312",
+        "updated_at": "2025-10-07T16:30:23.874320"
+      },
+      {
+        "key": "summary_4ec7e9e04d405e33",
+        "cache_key": "9849118400801d2329683098dca04d9f",
+        "expires_at": "2025-10-08T16:30:23.885320",
+        "updated_at": "2025-10-07T16:30:23.904314"
+      },
+      {
+        "key": "summary_0c875a79992f7c6f",
+        "cache_key": "9229906c4568abdc6fe5d2482a592a7f",
+        "expires_at": "2025-10-08T16:30:23.907316",
+        "updated_at": "2025-10-07T16:30:23.921315"
+      },
+      {
+        "key": "summary_85245244c792809d",
+        "cache_key": "7dca918a3537f69021e449de779b968d",
+        "expires_at": "2025-10-08T16:30:23.924320",
+        "updated_at": "2025-10-07T16:30:23.935315"
+      },
+      {
+        "key": "summary_0fd179ae339b10be",
+        "cache_key": "65c7ab945db76c037b4f704bb70ab3d4",
+        "expires_at": "2025-10-08T16:30:23.938312",
+        "updated_at": "2025-10-07T16:30:23.948320"
+      },
+      {
+        "key": "summary_cf2daedb6d26c612",
+        "cache_key": "44d65506a1f02cde149a84586b8a2822",
+        "expires_at": "2025-10-09T10:54:24.161669",
+        "updated_at": "2025-10-08T10:54:24.178665"
+      },
+      {
+        "key": "summary_e5caa8a75ce537b4",
+        "cache_key": "ac0f136250fd2aabda6d4c6fbb51ea1e",
+        "expires_at": "2025-10-09T10:54:24.182671",
+        "updated_at": "2025-10-08T10:54:24.203669"
+      },
+      {
+        "key": "summary_6f4eb065ac7e2be5",
+        "cache_key": "88433a56d43eca9386e26764c35cb64a",
+        "expires_at": "2025-10-09T10:54:24.207667",
+        "updated_at": "2025-10-08T10:54:24.222662"
+      },
+      {
+        "key": "summary_af7cd45788c47a71",
+        "cache_key": "e123f46641dd6c0fd808aad6e3ca77b5",
+        "expires_at": "2025-10-09T10:54:24.226667",
+        "updated_at": "2025-10-08T10:54:24.240661"
+      },
+      {
+        "key": "summary_2c1a4438c0fd64c9",
+        "cache_key": "6792867e1caa9b48568936f8b8cc06f3",
+        "expires_at": "2025-10-09T10:54:24.244668",
+        "updated_at": "2025-10-08T10:54:24.259661"
+      },
+      {
+        "key": "summary_dda15240b66728ff",
+        "cache_key": "579f928abd143b54a9258d3b7ff134a0",
+        "expires_at": "2025-10-09T10:59:24.818405",
+        "updated_at": "2025-10-08T10:59:24.837465"
+      },
+      {
+        "key": "summary_4d9c5a5c1d5f749b",
+        "cache_key": "fb888aadaf3b946c74643876820ec65a",
+        "expires_at": "2025-10-09T10:59:24.842472",
+        "updated_at": "2025-10-08T10:59:24.856465"
+      },
+      {
+        "key": "summary_5614bc66c4e822fb",
+        "cache_key": "5ddd9b01ba76cb1bd17f4d0378c581c1",
+        "expires_at": "2025-10-09T10:59:24.896462",
+        "updated_at": "2025-10-08T10:59:24.911462"
+      },
+      {
+        "key": "summary_0f557650f9662c33",
+        "cache_key": "6e95672d2052e6f3f6b1684e9c0b43ed",
+        "expires_at": "2025-10-09T11:01:54.326917",
+        "updated_at": "2025-10-08T11:01:54.341962"
+      },
+      {
+        "key": "summary_b8d4eaf8d280f01c",
+        "cache_key": "53794e1d4ab9054dbaea3a6aa69954d2",
+        "expires_at": "2025-10-09T11:01:54.346966",
+        "updated_at": "2025-10-08T11:01:54.360957"
+      },
+      {
+        "key": "summary_75eb12d58d9c42b0",
+        "cache_key": "c568cfa6ceb32966acbbc12a4431837b",
+        "expires_at": "2025-10-09T11:01:54.364963",
+        "updated_at": "2025-10-08T11:01:54.379957"
+      },
+      {
+        "key": "summary_3d65e05117836b6f",
+        "cache_key": "04db185fe49eee11841f1461c97a2f04",
+        "expires_at": "2025-10-09T11:01:54.382960",
+        "updated_at": "2025-10-08T11:01:54.397964"
+      },
+      {
+        "key": "summary_ce57997cd733a033",
+        "cache_key": "b32a456d204248fb15472f0187fe7587",
+        "expires_at": "2025-10-09T11:01:54.401965",
+        "updated_at": "2025-10-08T11:01:54.415961"
+      },
+      {
+        "key": "summary_30cb3ad886ab6bcb",
+        "cache_key": "3c9cb9aea30b27fddaea644a00236650",
+        "expires_at": "2025-10-09T15:57:09.705419",
+        "updated_at": "2025-10-08T15:57:09.719315"
+      },
+      {
+        "key": "summary_c2f4d0a710d5f4bb",
+        "cache_key": "2bb4a842f31fc1de1c3dbf5069538adb",
+        "expires_at": "2025-10-09T15:57:09.722368",
+        "updated_at": "2025-10-08T15:57:09.737360"
+      },
+      {
+        "key": "summary_652cb4de0efca6e2",
+        "cache_key": "27bff08271b33fc424a432032c29db26",
+        "expires_at": "2025-10-09T15:57:09.743359",
+        "updated_at": "2025-10-08T15:57:09.758365"
+      },
+      {
+        "key": "summary_9df31204f3c6e366",
+        "cache_key": "1f011ab242505aeb43f05e4922ae2ce7",
+        "expires_at": "2025-10-09T15:57:09.761363",
+        "updated_at": "2025-10-08T15:57:09.776362"
+      },
+      {
+        "key": "summary_dadc7001f880d7d4",
+        "cache_key": "9e1b82fabd414746b859626f01993b5a",
+        "expires_at": "2025-10-09T15:57:09.780366",
+        "updated_at": "2025-10-08T15:57:09.792365"
+      },
+      {
+        "key": "summary_3da48bb001eff665",
+        "cache_key": "fe0a7b4b7a1348b675a4dfcac40ff090",
+        "expires_at": "2025-10-09T15:57:09.796362",
+        "updated_at": "2025-10-08T15:57:09.810367"
+      },
+      {
+        "key": "summary_f54a24ee46e192c5",
+        "cache_key": "2f0af38dc6b220bc0f1839a10772432e",
+        "expires_at": "2025-10-09T16:04:49.890819",
+        "updated_at": "2025-10-08T16:04:49.904822"
+      },
+      {
+        "key": "summary_bfe8c5ccaab756f9",
+        "cache_key": "06277bbcd5c7389622e09468e6bc879a",
+        "expires_at": "2025-10-09T16:04:49.931820",
+        "updated_at": "2025-10-08T16:04:49.952830"
+      },
+      {
+        "key": "summary_6524dfb5b4100639",
+        "cache_key": "d310e4eea6c84078819a4be26c9795d6",
+        "expires_at": "2025-10-09T16:04:49.956819",
+        "updated_at": "2025-10-08T16:04:49.971823"
+      },
+      {
+        "key": "summary_cc9a79f805b0c83c",
+        "cache_key": "06530f30cd89fe974f42881cfdea4500",
+        "expires_at": "2025-10-09T16:04:49.979819",
+        "updated_at": "2025-10-08T16:04:49.995822"
+      },
+      {
+        "key": "summary_2d47e77802e2b986",
+        "cache_key": "dd209aa810b179c6e0503d40d9dced9f",
+        "expires_at": "2025-10-09T16:04:49.999817",
+        "updated_at": "2025-10-08T16:04:50.013824"
+      },
+      {
+        "key": "summary_174b1051487043c8",
+        "cache_key": "8ba6e1397f760a36ed390a2f72bc6778",
+        "expires_at": "2025-10-09T16:04:50.018823",
+        "updated_at": "2025-10-08T16:04:50.030820"
+      },
+      {
+        "key": "summary_3d6260a45ff0266c",
+        "cache_key": "0a66f1b9690ba6792b503fcfa87349be",
+        "expires_at": "2025-10-09T16:04:50.033821",
+        "updated_at": "2025-10-08T16:04:50.045822"
+      },
+      {
+        "key": "summary_d202bba015e8f374",
+        "cache_key": "8de34755b40b073f95123425ce4e2279",
+        "expires_at": "2025-10-09T16:04:50.049822",
+        "updated_at": "2025-10-08T16:04:50.061821"
+      },
+      {
+        "key": "summary_c47b37a03cb91fd9",
+        "cache_key": "508235d539d50379fc8d7faf0bdb72e6",
+        "expires_at": "2025-10-09T16:04:50.064817",
+        "updated_at": "2025-10-08T16:04:50.077820"
       }
     ],
     "bias_analyses": [
@@ -922,6 +1174,128 @@
         "cache_key": "1e6e677dd9529725fb77b713a8a4b9f8",
         "expires_at": "2025-10-09T10:34:18.008741",
         "updated_at": "2025-10-07T10:34:18.021752"
+      },
+      {
+        "key": "bias_analysis_83f467ebf214e0c9",
+        "cache_key": "14e02282297b089797ca0cddcba96339",
+        "expires_at": "2025-10-09T16:31:00.262095",
+        "updated_at": "2025-10-07T16:31:00.275093"
+      },
+      {
+        "key": "bias_analysis_293f1459714d474a",
+        "cache_key": "b7104d396f815070a5355660d1a46446",
+        "expires_at": "2025-10-09T16:31:00.278099",
+        "updated_at": "2025-10-07T16:31:00.290265"
+      },
+      {
+        "key": "bias_analysis_af7cd45788c47a71",
+        "cache_key": "319ce0e02fd12e2b214ad5209749cf23",
+        "expires_at": "2025-10-10T10:54:48.932792",
+        "updated_at": "2025-10-08T10:54:48.946373"
+      },
+      {
+        "key": "bias_analysis_cf2daedb6d26c612",
+        "cache_key": "d6c83684d443db3ad44a303a22156580",
+        "expires_at": "2025-10-10T10:54:48.949423",
+        "updated_at": "2025-10-08T10:54:48.962421"
+      },
+      {
+        "key": "bias_analysis_dda15240b66728ff",
+        "cache_key": "bed11bc38f141d5c4c2793e7f612f8da",
+        "expires_at": "2025-10-10T11:00:20.006416",
+        "updated_at": "2025-10-08T11:00:20.021434"
+      },
+      {
+        "key": "bias_analysis_4d9c5a5c1d5f749b",
+        "cache_key": "8d9f35a60e39460ef50b5dda476daace",
+        "expires_at": "2025-10-10T11:00:20.025408",
+        "updated_at": "2025-10-08T11:00:20.037848"
+      },
+      {
+        "key": "bias_analysis_0f557650f9662c33",
+        "cache_key": "d123d6f0c4c239ca0a4bb8c1253803f5",
+        "expires_at": "2025-10-10T11:02:33.548227",
+        "updated_at": "2025-10-08T11:02:33.565227"
+      },
+      {
+        "key": "bias_analysis_b8d4eaf8d280f01c",
+        "cache_key": "8fe4a516f735a44f87b4fede6222764f",
+        "expires_at": "2025-10-10T11:02:33.569221",
+        "updated_at": "2025-10-08T11:02:33.583058"
+      },
+      {
+        "key": "bias_analysis_c2f4d0a710d5f4bb",
+        "cache_key": "7d6ff37d0aebeca798d5b715b0508f4a",
+        "expires_at": "2025-10-10T15:58:26.688679",
+        "updated_at": "2025-10-08T15:58:26.701666"
+      },
+      {
+        "key": "bias_analysis_9df31204f3c6e366",
+        "cache_key": "b7c98060ba14a470f6aee905b6cc9c2f",
+        "expires_at": "2025-10-10T15:58:26.705675",
+        "updated_at": "2025-10-08T15:58:26.717666"
+      },
+      {
+        "key": "bias_analysis_652cb4de0efca6e2",
+        "cache_key": "4ce5115fa0e64568c192922111fc60ae",
+        "expires_at": "2025-10-10T15:58:26.737667",
+        "updated_at": "2025-10-08T15:58:26.749674"
+      },
+      {
+        "key": "bias_analysis_3da48bb001eff665",
+        "cache_key": "76077527782d54372a9a9993348cd955",
+        "expires_at": "2025-10-10T15:58:26.753683",
+        "updated_at": "2025-10-08T15:58:26.765674"
+      },
+      {
+        "key": "bias_analysis_2d47e77802e2b986",
+        "cache_key": "8e1daad4c921268851b8ebea36beb562",
+        "expires_at": "2025-10-10T16:05:13.918712",
+        "updated_at": "2025-10-08T16:05:13.931699"
+      },
+      {
+        "key": "bias_analysis_6524dfb5b4100639",
+        "cache_key": "48edee307cbf1aecb37e399e8fea4125",
+        "expires_at": "2025-10-10T16:05:13.934704",
+        "updated_at": "2025-10-08T16:05:13.947706"
+      }
+    ],
+    "digests": [
+      {
+        "key": "digest_20251007_163013",
+        "cache_key": "204c123eb7916ec6050779a888a5bbbb",
+        "expires_at": "2025-10-08T16:32:12.284195",
+        "updated_at": "2025-10-07T16:32:13.036189"
+      },
+      {
+        "key": "digest_20251008_105411",
+        "cache_key": "da10118df2db4c308b14d044c6a260ad",
+        "expires_at": "2025-10-09T10:55:49.414722",
+        "updated_at": "2025-10-08T10:55:50.259708"
+      },
+      {
+        "key": "digest_20251008_105916",
+        "cache_key": "42cf0478959b1dc9e1ff87541d161bdf",
+        "expires_at": "2025-10-09T11:00:47.135085",
+        "updated_at": "2025-10-08T11:00:47.906094"
+      },
+      {
+        "key": "digest_20251008_110148",
+        "cache_key": "7f26743b09c4d47134d82ddb34e98202",
+        "expires_at": "2025-10-09T11:03:41.547584",
+        "updated_at": "2025-10-08T11:03:42.369589"
+      },
+      {
+        "key": "digest_20251008_155700",
+        "cache_key": "8a40460ff41b8bebce73846005752d9f",
+        "expires_at": "2025-10-09T15:59:08.310105",
+        "updated_at": "2025-10-08T15:59:09.073468"
+      },
+      {
+        "key": "digest_20251008_160436",
+        "cache_key": "0bcf0f862e196da90f8ce7e8b1dca80c",
+        "expires_at": "2025-10-09T16:05:50.701887",
+        "updated_at": "2025-10-08T16:05:51.514881"
       }
     ]
   }

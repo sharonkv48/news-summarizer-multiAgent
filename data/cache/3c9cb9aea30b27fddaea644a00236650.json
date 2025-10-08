@@ -1,0 +1,22 @@
+{
+  "key": "summary_30cb3ad886ab6bcb",
+  "category": "summaries",
+  "value": {
+    "article_id": "30cb3ad886ab6bcb",
+    "article_title": "Gaza peace talks: The key sticking points - BBC",
+    "summary": "Israel and Hamas negotiators are in Egypt for indirect talks to end the Israel-Gaza war, the closest they've come to a deal in two years. The key sticking points in the peace talks include issues like easing the blockade on Gaza, prisoner releases, and infrastructure projects. The talks aim to address long-standing grievances and find a way to maintain calm in the region.",
+    "summary_length": 374,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-08T15:57:04.465958",
+    "source": "BBC News",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.756
+    },
+    "content_hash": "4d78d3ec887b3f85a75f5ce2c0a70208"
+  },
+  "created_at": "2025-10-08T15:57:09.705419",
+  "expires_at": "2025-10-09T15:57:09.705419",
+  "ttl_hours": 24
+}

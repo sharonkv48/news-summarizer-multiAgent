@@ -1,0 +1,22 @@
+{
+  "key": "summary_0fd179ae339b10be",
+  "category": "summaries",
+  "value": {
+    "article_id": "0fd179ae339b10be",
+    "article_title": "Striking images capture an antibiotic slaying bacteria in real time - Live Science",
+    "summary": "Scientists have unveiled striking images capturing antibiotics in action as they kill disease-causing bacteria by penetrating their membranes and attacking their insides. The images reveal the detailed process of antibiotics defeating bacteria, shedding light on how these drugs work at a microscopic level. This breakthrough provides valuable insights into the mechanisms behind antibiotic efficacy and could potentially lead to the development of more effective treatments against bacterial infections.",
+    "summary_length": 504,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-07T16:30:23.780321",
+    "source": "Live Science",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 2.366
+    },
+    "content_hash": "170cc1163c629268cc67e4a30d12c6da"
+  },
+  "created_at": "2025-10-07T16:30:23.938312",
+  "expires_at": "2025-10-08T16:30:23.938312",
+  "ttl_hours": 24
+}
