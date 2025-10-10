@@ -1,0 +1,22 @@
+{
+  "key": "summary_04a870b8c92d5466",
+  "category": "summaries",
+  "value": {
+    "article_id": "04a870b8c92d5466",
+    "article_title": "Intel Debuts New Technology in Make-or-Break Moment for CEO\u2019s Turnaround Bid",
+    "summary": "Intel has introduced new 18A chips, a crucial move for CEO Pat Gelsinger's efforts to turn the company around. The successful launch of these chips in consumer products is seen as vital for rebuilding Intel's reputation. Kevin O'Buckley, a general manager at Intel, emphasized the importance of demonstrating improved performance to regain credibility. This development marks a significant moment in Intel's journey to recover and compete in the tech industry.",
+    "summary_length": 460,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T18:56:28.209013",
+    "source": "Financial Post",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 2.15
+    },
+    "content_hash": "9e2d1f9ce9653c30e0e3bc8d65d8a6bc"
+  },
+  "created_at": "2025-10-10T18:56:38.466387",
+  "expires_at": "2025-10-11T18:56:38.466387",
+  "ttl_hours": 24
+}

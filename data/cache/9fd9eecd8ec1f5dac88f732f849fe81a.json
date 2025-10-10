@@ -1,0 +1,71 @@
+{
+  "key": "articles_health_20251010",
+  "category": "news_articles",
+  "value": [
+    {
+      "title": "Thirteen killed as hospital shelled in besieged Sudan city, BBC told",
+      "content": "At least 13 people have been killed after an attack on one of the last remaining hospitals in el-Fasher, a Sudanese city trapped under siege.\r\nSixteen others, including a doctor and nurse, were injur\u2026 [+1635 chars]",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/c4gw1gj4kk7o",
+      "published_at": "2025-10-09T11:21:53Z",
+      "category": "health",
+      "author": null,
+      "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/3f06/live/2f33ce40-a501-11f0-9156-136a18fa2a3c.jpg",
+      "language": "en"
+    },
+    {
+      "title": "Doctors Are Begging People To Take \"Menorexia\" Seriously, So Here's Everything You Need To Know About This Major Health Issue",
+      "content": "Its estimated that 28.8 million people in the United States will be diagnosed with an eating disorder at some point in their lifetime, and women remain at the highest risk.\r\n Eternalcreative / Getty \u2026 [+8323 chars]",
+      "source": "Buzzfeed",
+      "url": "https://www.buzzfeed.com/brittanywong/menorexia-midlife-eating-disorder",
+      "published_at": "2025-10-09T11:16:02Z",
+      "category": "health",
+      "author": "Brittany Wong",
+      "image_url": "https://s.yimg.com/ny/api/res/1.2/SGNyrzmbOFtA9L4Q0yhz6A--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD03OTc7Y2Y9d2VicA--/https://media.zenfs.com/en/buzzfeed_articles_778/08f4f596a15cc83b65684a61ca73ad0d",
+      "language": "en"
+    },
+    {
+      "title": "Chinese Surgeons Perform First Pig-to-Human Liver Transplant",
+      "content": "Chinese surgeons at Xijing Hospital of the Air Force Medical University transplanting a genetically modified pig kidney into a brain-dead recipient last year.",
+      "source": "Rss",
+      "url": "https://www.nytimes.com/2025/10/09/health/chinese-surgeons-first-pig-human-liver-transplant.html",
+      "published_at": "Thu, 09 Oct 2025 04:01:27 +0000",
+      "category": "health",
+      "author": "Roni Caryn Rabin",
+      "language": "en"
+    },
+    {
+      "title": "He Was Expected to Get Alzheimer\u2019s 25 Years Ago. Why Hasn\u2019t He?",
+      "content": "Scientists are searching for the secret in Doug Whitney\u2019s biology that has protected him from dementia, hoping it could lead to ways to treat or prevent Alzheimer\u2019s for many other people.",
+      "source": "Rss",
+      "url": "https://www.nytimes.com/2025/10/07/health/alzheimers-gene-mutation.html",
+      "published_at": "Tue, 07 Oct 2025 15:05:11 +0000",
+      "category": "health",
+      "author": "Pam Belluck and M. Scott Brauer",
+      "language": "en"
+    },
+    {
+      "title": "Taking Too Much Tylenol Has Proven Risks. Trump Didn\u2019t Talk About Those.",
+      "content": "Experts emphasize that Tylenol is safe when taken as directed, and the overall percentage of acetaminophen users who overdose is very small.",
+      "source": "Rss",
+      "url": "https://www.nytimes.com/2025/10/07/health/tylenol-acetominophen-liver-damage-kenvue.html",
+      "published_at": "Tue, 07 Oct 2025 13:43:08 +0000",
+      "category": "health",
+      "author": "Rebecca Robbins",
+      "language": "en"
+    },
+    {
+      "title": "What Is Conversion Therapy? A History of the Practice.",
+      "content": "The Supreme Court will hear a challenge on Tuesday to Colorado\u2019s ban on conversion therapy, with implications for more than 20 states with similar laws.",
+      "source": "Rss",
+      "url": "https://www.nytimes.com/2025/10/07/us/politics/conversion-therapy-supreme-court.html",
+      "published_at": "Tue, 07 Oct 2025 19:12:59 +0000",
+      "category": "health",
+      "author": "Ellen Barry",
+      "language": "en"
+    }
+  ],
+  "created_at": "2025-10-10T16:52:04.564517",
+  "expires_at": "2025-10-10T22:52:04.564517",
+  "ttl_hours": 6
+}

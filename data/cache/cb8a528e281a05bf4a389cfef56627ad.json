@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_3f43c8237121b514",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "3f43c8237121b514",
+    "article_title": "TCS's muted Q2 results; chipmaker Graphcore's India bet",
+    "analysis_text": "### 1. Political Leaning Assessment:\n- **Assessment**: Unknown\n- **Confidence Level**: High\n- **Rationale**: The content provided focuses on corporate and market news, which typically does not directly align with specific political ideologies. There is no mention of policy, government actions, or political figures that could suggest a leaning towards progressive, conservative, or centrist views.\n\n### 2. Sentiment Analysis:\n- **Assessment**: Neutral\n- **Examples**: The phrases \"subdued second-quarter results\" and \"interest in the Indian market\" are factual statements without any overt positive or negative connotations. The mention of various topics like AI, corporate notices, and market updates are presented without any emotionally charged language or biased commentary.\n\n### 3. Factuality Score and Evidence Quality:\n- **Assessment**: Medium\n- **Rationale**: The text provides a brief overview of several business-related news items without delving into detailed evidence or sources. For instance, it mentions TCS's \"subdued second-quarter results\" and Graphcore's \"interest in the Indian market\" without providing specific data or quotes from credible sources to back these claims.\n\n### 4. Specific Bias Indicators Found:\n- **Indicators**:\n  - **Potential Selective Reporting**: The brief mentions of various topics might omit necessary details that could provide a fuller understanding of the issues.\n  - **Lack of Detailed Evidence**: The article does not provide in-depth information or sources which could help verify the claims made.\n  \n### 5. Overall Objectivity Assessment:\n- **Assessment**: Moderately Objective\n- **Rationale**: The content is presented in a straightforward manner, focusing on delivering news without overt bias. However, the lack of detailed evidence and potential selective reporting of information slightly undermines the objectivity, as it does not fully equip the reader with all sides or in-depth analysis of the news topics mentioned.\n\nIn conclusion, the news content is politically neutral and maintains a neutral sentiment in its presentation. The factuality is rated medium due to a lack of detailed evidence and sources. There are minor bias indicators related to selective reporting and insufficient evidence, but overall, the content maintains a moderate level of objectivity.",
+    "priority": "medium",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-10T19:12:11.437387",
+    "political_leaning": "center",
+    "sentiment": "positive",
+    "factuality_score": 0.8,
+    "bias_confidence": "high",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "3531521c7453bac36cf58c3e131421ba"
+  },
+  "created_at": "2025-10-10T19:12:25.697330",
+  "expires_at": "2025-10-12T19:12:25.697330",
+  "ttl_hours": 48
+}

@@ -1,0 +1,22 @@
+{
+  "key": "summary_4bb3ef42bd87ffca",
+  "category": "summaries",
+  "value": {
+    "article_id": "4bb3ef42bd87ffca",
+    "article_title": "Expert Predictions for Florida football's Week 7 SEC matchup against Texas A&M Aggies",
+    "summary": "The Florida Gators are set to play against the Texas A&M Aggies in College Station during Week 7 of the 2025 football season. Florida secured its second win of the season last Saturday. Expert predictions for this SEC matchup are being discussed as the teams prepare to face off.",
+    "summary_length": 279,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:48:52.019334",
+    "source": "USA Today",
+    "content_analysis": {
+      "original_length": 209,
+      "compression_ratio": 1.335
+    },
+    "content_hash": "b35cf3e39446723778d324c395e689ad"
+  },
+  "created_at": "2025-10-10T16:48:57.065649",
+  "expires_at": "2025-10-11T16:48:57.065649",
+  "ttl_hours": 24
+}

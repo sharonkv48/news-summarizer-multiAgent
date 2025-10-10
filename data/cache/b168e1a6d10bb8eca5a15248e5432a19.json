@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_35e5c92a00445627",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "35e5c92a00445627",
+    "article_title": "Bills fan reveals twist after he caught errant pass from Josh Allen, sparking viral moment",
+    "analysis_text": "### Political Leaning Assessment:\n- **Leaning:** Unknown\n- **Confidence Level:** High\n- **Rationale:** The content provided focuses solely on a sports-related event and does not touch upon any political issues, ideologies, or policies. It discusses a fan catching a pass during a football game, which is apolitical in nature.\n\n### Sentiment Analysis:\n- **Sentiment:** Neutral\n- **Specific Examples:** The text simply recounts an event that occurred during a football game without expressing any opinions or emotional reactions. Words like \"errant pass,\" \"viral moment,\" and \"loss\" are factual descriptions of the events and do not convey any positive or negative sentiments.\n\n### Factuality Score and Evidence Quality Assessment:\n- **Factuality:** High\n- **Evidence Quality:** High\n- **Rationale:** The content mentions a specific event (a fan catching a pass from Josh Allen) during a specific game (Buffalo Bills vs. New England Patriots). These are verifiable details that can be confirmed by game footage or other media reports. There are no speculative or unsubstantiated claims made.\n\n### Specific Bias Indicators Found in the Text:\n- **Bias Indicators:** None\n- **Rationale:** The text does not use emotional or loaded language, nor does it present information in a one-sided manner. There are no omissions or selective reporting evident, as the focus is narrowly on a single incident within a game. The framing is neutral, focusing solely on describing what happened without manipulation.\n\n### Overall Objectivity Assessment:\n- **Objectivity:** High\n- **Rationale:** The content sticks to factual reporting of a specific incident in a sports game without incorporating any subjective opinions, emotional undertones, or biased framing. It provides information in a straightforward and clear manner, suitable for an audience seeking factual details about the event.\n\nIn conclusion, the news content analyzed is apolitical, neutral in sentiment, high in factuality, free from bias, and highly objective. It serves as a straightforward recount of an event during a sports game.",
+    "priority": "medium",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-10T16:49:15.887771",
+    "political_leaning": "center",
+    "sentiment": "positive",
+    "factuality_score": 0.4,
+    "bias_confidence": "high",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "96718b83aadcd1a675fc2295c8eeeaaf"
+  },
+  "created_at": "2025-10-10T16:49:37.047875",
+  "expires_at": "2025-10-12T16:49:37.047875",
+  "ttl_hours": 48
+}

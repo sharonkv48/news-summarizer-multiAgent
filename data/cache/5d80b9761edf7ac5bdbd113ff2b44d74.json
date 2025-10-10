@@ -1,0 +1,22 @@
+{
+  "key": "summary_57344aebeb669bab",
+  "category": "summaries",
+  "value": {
+    "article_id": "57344aebeb669bab",
+    "article_title": "\u2018A House of Dynamite\u2019 Review: Kathryn Bigelow\u2019s Alarming Command and Control",
+    "summary": "The news article reviews Kathryn Bigelow's film \"A House of Dynamite,\" focusing on Maj. Gonzales, played by Anthony Ramos, who leads a missile defense base in Fort Greely, Alaska. The film showcases Gonzales' alarming command and control of the base.",
+    "summary_length": 250,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:41:58.707335",
+    "source": "Rss",
+    "content_analysis": {
+      "original_length": 102,
+      "compression_ratio": 2.451
+    },
+    "content_hash": "cbb3183d18ff4197d67a7d96ebfe3b4f"
+  },
+  "created_at": "2025-10-10T16:41:59.133431",
+  "expires_at": "2025-10-11T16:41:59.133431",
+  "ttl_hours": 24
+}

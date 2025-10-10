@@ -1,0 +1,22 @@
+{
+  "key": "summary_04080daa28b65f7d",
+  "category": "summaries",
+  "value": {
+    "article_id": "04080daa28b65f7d",
+    "article_title": "Ferrari shares plunge 13% after carmaker updates guidance, halves EV sales target - CNBC",
+    "summary": "Ferrari's shares dropped by 13% following the company's revised guidance and halving of its electric vehicle (EV) sales target. The luxury carmaker's stock took a hit after the announcement, with significant implications for its future performance and market outlook.",
+    "summary_length": 267,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:12:04.180764",
+    "source": "CNBC",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.254
+    },
+    "content_hash": "6ca7f328dd7383aed5895fafc1e1cdc6"
+  },
+  "created_at": "2025-10-10T16:12:08.814280",
+  "expires_at": "2025-10-11T16:12:08.814280",
+  "ttl_hours": 24
+}

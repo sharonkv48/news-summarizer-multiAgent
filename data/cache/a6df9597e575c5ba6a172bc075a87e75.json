@@ -1,0 +1,22 @@
+{
+  "key": "summary_f8bdd9052504cdfe",
+  "category": "summaries",
+  "value": {
+    "article_id": "f8bdd9052504cdfe",
+    "article_title": "Judge Rejects \u2018Unprecedented\u2019 Indictment Amid Trump\u2019s D.C. Clampdown",
+    "summary": "Judge Zia M. Faruqui rejected an indictment in Washington, D.C., criticizing federal prosecutors for bypassing normal legal procedures. The judge described the prosecutors' actions as an \"end run\" around justice. This decision comes amid increased scrutiny of the Justice Department's handling of cases under the Trump administration.",
+    "summary_length": 334,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:55:06.864055",
+    "source": "Rss",
+    "content_analysis": {
+      "original_length": 115,
+      "compression_ratio": 2.904
+    },
+    "content_hash": "23361f6ceb671e7d6c417cfe36d34b70"
+  },
+  "created_at": "2025-10-10T16:55:08.083618",
+  "expires_at": "2025-10-11T16:55:08.083618",
+  "ttl_hours": 24
+}

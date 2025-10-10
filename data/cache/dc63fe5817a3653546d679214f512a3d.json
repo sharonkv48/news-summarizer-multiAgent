@@ -1,0 +1,22 @@
+{
+  "key": "summary_89e715fc388fe75a",
+  "category": "summaries",
+  "value": {
+    "article_id": "89e715fc388fe75a",
+    "article_title": "Chinese Surgeons Perform First Pig-to-Human Liver Transplant",
+    "summary": "Chinese surgeons at Xijing Hospital of the Air Force Medical University successfully performed the first pig-to-human liver transplant. This groundbreaking surgery involved transplanting a genetically modified pig kidney into a brain-dead recipient. The procedure marks a significant advancement in the field of organ transplantation and raises hopes for addressing the shortage of human organs for transplant. The surgery was conducted last year at the hospital, showcasing China's progress in medical research and innovation.",
+    "summary_length": 527,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:52:08.758447",
+    "source": "Rss",
+    "content_analysis": {
+      "original_length": 158,
+      "compression_ratio": 3.335
+    },
+    "content_hash": "f884018df270e823afa7845afbaef134"
+  },
+  "created_at": "2025-10-10T16:52:13.143371",
+  "expires_at": "2025-10-11T16:52:13.143371",
+  "ttl_hours": 24
+}

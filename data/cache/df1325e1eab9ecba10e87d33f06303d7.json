@@ -1,0 +1,22 @@
+{
+  "key": "summary_b2d29c70dcd53f22",
+  "category": "summaries",
+  "value": {
+    "article_id": "b2d29c70dcd53f22",
+    "article_title": "Apple's M4 Mac Mini Is Small, Mighty and Under $500",
+    "summary": "Apple's latest Mac Mini featuring the M4 chip is available for under $500, offering a powerful and compact computing option. Despite the end of Prime Big Deal Days, discounts on top tech products like this Mac Mini are still available.",
+    "summary_length": 235,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T18:56:19.421677",
+    "source": "CNET",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.098
+    },
+    "content_hash": "162946c570362fe739c48defdad1c13b"
+  },
+  "created_at": "2025-10-10T18:56:38.163731",
+  "expires_at": "2025-10-11T18:56:38.163731",
+  "ttl_hours": 24
+}

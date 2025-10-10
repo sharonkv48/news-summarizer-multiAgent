@@ -1,0 +1,22 @@
+{
+  "key": "summary_7408df5f03c0b5a6",
+  "category": "summaries",
+  "value": {
+    "article_id": "7408df5f03c0b5a6",
+    "article_title": "Alienware\u2019s incredible 27-inch 4K QD-OLED gaming monitor is $200 off - The Verge",
+    "summary": "Alienware's 27-inch 4K QD-OLED gaming monitor is currently discounted by $200. This deal is not part of Amazon's Prime Day offers.",
+    "summary_length": 130,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:09:40.210618",
+    "source": "The Verge",
+    "content_analysis": {
+      "original_length": 210,
+      "compression_ratio": 0.619
+    },
+    "content_hash": "1267eb86f522bca2b6e90295ce8a5337"
+  },
+  "created_at": "2025-10-10T16:09:44.566029",
+  "expires_at": "2025-10-11T16:09:44.566029",
+  "ttl_hours": 24
+}

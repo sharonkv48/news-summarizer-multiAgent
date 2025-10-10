@@ -1,0 +1,22 @@
+{
+  "key": "summary_a2cce492a6e85d8f",
+  "category": "summaries",
+  "value": {
+    "article_id": "a2cce492a6e85d8f",
+    "article_title": "Kyle Van Noy: Odafe Oweh trade \"definitely a wakeup call\"",
+    "summary": "Kyle Van Noy of the Baltimore Ravens described the trade of edge rusher Odafe Oweh to the Los Angeles Chargers for safety Alohi Gilman as a \"wakeup call.\" The Ravens returned to practice after the trade, marking a significant roster change for the team.",
+    "summary_length": 253,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:48:48.328317",
+    "source": "NBCSports.com",
+    "content_analysis": {
+      "original_length": 212,
+      "compression_ratio": 1.193
+    },
+    "content_hash": "d32ee469c4b7f27202fe5c9dfbb12b78"
+  },
+  "created_at": "2025-10-10T16:48:56.969970",
+  "expires_at": "2025-10-11T16:48:56.969970",
+  "ttl_hours": 24
+}

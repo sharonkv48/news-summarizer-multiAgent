@@ -1,0 +1,22 @@
+{
+  "key": "summary_deaca222e6735224",
+  "category": "summaries",
+  "value": {
+    "article_id": "deaca222e6735224",
+    "article_title": "Columbus Blue Jackets (0 pts) vs. Nashville Predators (0 pts) Game Preview",
+    "summary": "The Columbus Blue Jackets are set to face the Nashville Predators in their season opener at Bridgestone Arena. Both teams will kick off their 2025-26 season with this game. The match marks the beginning of the new season for both teams.",
+    "summary_length": 236,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:48:42.899514",
+    "source": "The Hockey News",
+    "content_analysis": {
+      "original_length": 212,
+      "compression_ratio": 1.113
+    },
+    "content_hash": "ea9b846b5d8fdfe26cc14ee5e3beca6c"
+  },
+  "created_at": "2025-10-10T16:48:56.819936",
+  "expires_at": "2025-10-11T16:48:56.819936",
+  "ttl_hours": 24
+}

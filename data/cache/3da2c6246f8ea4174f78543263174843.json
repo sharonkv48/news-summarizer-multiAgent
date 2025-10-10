@@ -1,0 +1,22 @@
+{
+  "key": "summary_6b64a29760b988be",
+  "category": "summaries",
+  "value": {
+    "article_id": "6b64a29760b988be",
+    "article_title": "Can I Take Batteries on a Plane? What to Know Before You Fly.",
+    "summary": "Is it OK to check your phone\u2019s power bank Can you charge your tablet in the overhead bin? What about a cordless hair dryer? The rules have changed this year....",
+    "summary_length": 160,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T18:18:44.008487",
+    "source": "Rss",
+    "content_analysis": {
+      "original_length": 178,
+      "compression_ratio": 0.899
+    },
+    "content_hash": "60825cc41a2d2fa0c153346eced6a4bc"
+  },
+  "created_at": "2025-10-10T18:18:44.504832",
+  "expires_at": "2025-10-11T18:18:44.504832",
+  "ttl_hours": 24
+}

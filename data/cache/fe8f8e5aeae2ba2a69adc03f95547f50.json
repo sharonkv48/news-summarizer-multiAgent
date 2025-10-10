@@ -1,0 +1,22 @@
+{
+  "key": "summary_8fc317c126eebdcd",
+  "category": "summaries",
+  "value": {
+    "article_id": "8fc317c126eebdcd",
+    "article_title": "UK and India Weigh Trade Gains Against Migration Politics",
+    "summary": "UK and India are considering the potential trade benefits post-Brexit, with a focus on unlocking markets. However, concerns over migration politics may hinder the full realization of these gains. Professor Patrick Diamond highlights this delicate balance between trade opportunities and political considerations in the UK-India relationship.",
+    "summary_length": 341,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:54:59.780153",
+    "source": "Al Jazeera English",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.601
+    },
+    "content_hash": "8f1c2e56fb1db66368b8a8fd1a0ce767"
+  },
+  "created_at": "2025-10-10T16:55:07.928486",
+  "expires_at": "2025-10-11T16:55:07.928486",
+  "ttl_hours": 24
+}

@@ -1,0 +1,22 @@
+{
+  "key": "summary_02c2ab7a2a71c21e",
+  "category": "summaries",
+  "value": {
+    "article_id": "02c2ab7a2a71c21e",
+    "article_title": "Shutdown Creates Jobs Data Blackout\u2014But Wall Street Says Employment Numbers Are Grim",
+    "summary": "The government shutdown has led to a lack of official jobs data, prompting Wall Street to rely on estimates from firms and economists. These estimates suggest grim prospects for the labor market. Despite the absence of the usual jobs report, alternative sources are being used to gauge employment trends during the shutdown.",
+    "summary_length": 324,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T19:09:36.905144",
+    "source": "Forbes",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.514
+    },
+    "content_hash": "23014649597d00a61cf0c5711079a720"
+  },
+  "created_at": "2025-10-10T19:09:54.786513",
+  "expires_at": "2025-10-11T19:09:54.786513",
+  "ttl_hours": 24
+}

@@ -1,0 +1,22 @@
+{
+  "key": "summary_5355aabbaf387cde",
+  "category": "summaries",
+  "value": {
+    "article_id": "5355aabbaf387cde",
+    "article_title": "Letitia James Has Marshaled States to Sue Trump",
+    "summary": "Letitia James, the Attorney General of New York, collaborated with counterparts from California, Illinois, and Minnesota to collectively sue President Trump. The joint effort involved lawsuits filed by Rob Bonta (California), Kwame Raoul (Illinois), and Keith Ellison (Minnesota) against the former president.",
+    "summary_length": 309,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:55:07.863763",
+    "source": "Rss",
+    "content_analysis": {
+      "original_length": 198,
+      "compression_ratio": 1.561
+    },
+    "content_hash": "ae74ffa7535d421bfbec1e6f169399f8"
+  },
+  "created_at": "2025-10-10T16:55:08.115356",
+  "expires_at": "2025-10-11T16:55:08.115356",
+  "ttl_hours": 24
+}

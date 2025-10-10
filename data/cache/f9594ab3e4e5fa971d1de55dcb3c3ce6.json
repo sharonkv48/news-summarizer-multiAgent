@@ -1,0 +1,22 @@
+{
+  "key": "summary_1d51db45abc6a81e",
+  "category": "summaries",
+  "value": {
+    "article_id": "1d51db45abc6a81e",
+    "article_title": "$51 Bn Orally Disintegrating Tablet Market Trends and Forecast to 2032",
+    "summary": "A recent report on the orally disintegrating tablet market forecasts trends up to 2032, estimating its value at $51 billion. The report covers various aspects such as product types, technologies, grades, applications, and regions. This analysis provides insights into the global industry, including factors influencing growth, market size, and key players. The report aims to guide stakeholders in making informed decisions based on the market's current status and future projections.",
+    "summary_length": 484,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T18:56:20.837533",
+    "source": "GlobeNewswire",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 2.262
+    },
+    "content_hash": "a59ccd030ff0d0ecb95b8b2515460730"
+  },
+  "created_at": "2025-10-10T18:56:38.211974",
+  "expires_at": "2025-10-11T18:56:38.211974",
+  "ttl_hours": 24
+}

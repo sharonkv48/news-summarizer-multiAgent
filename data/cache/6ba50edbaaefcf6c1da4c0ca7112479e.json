@@ -1,0 +1,22 @@
+{
+  "key": "summary_42b7b3c6a460357e",
+  "category": "summaries",
+  "value": {
+    "article_id": "42b7b3c6a460357e",
+    "article_title": "He Was Expected to Get Alzheimer\u2019s 25 Years Ago. Why Hasn\u2019t He?",
+    "summary": "Scientists are studying Doug Whitney, who was expected to develop Alzheimer's 25 years ago but has not, to uncover the biological factors that have shielded him from dementia. This research aims to identify potential treatments or preventive measures for Alzheimer's that could benefit a wider population.",
+    "summary_length": 305,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:52:09.889065",
+    "source": "Rss",
+    "content_analysis": {
+      "original_length": 187,
+      "compression_ratio": 1.631
+    },
+    "content_hash": "74deb305b5fabca2919f2ec88ddc85b8"
+  },
+  "created_at": "2025-10-10T16:52:13.163264",
+  "expires_at": "2025-10-11T16:52:13.163264",
+  "ttl_hours": 24
+}

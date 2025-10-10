@@ -1,0 +1,22 @@
+{
+  "key": "summary_b8160b926f247cbe",
+  "category": "summaries",
+  "value": {
+    "article_id": "b8160b926f247cbe",
+    "article_title": "I Wish People Would Stop Complaining About Starting To Watch Real Housewives Shows. Why Now Is The Perfect Time To Dive In",
+    "summary": "The article discusses the enduring popularity of the Real Housewives franchise over the past decade. It highlights that despite some people complaining about starting to watch the shows now, it is actually the perfect time to dive in. The Real Housewives series has become a massive success in the realm of reality TV, with some of the best reality shows currently airing on Bravo and available for streaming. The article emphasizes the appeal and relevance of the franchise, encouraging new viewers to explore the shows.",
+    "summary_length": 521,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:41:49.419323",
+    "source": "CinemaBlend",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 2.435
+    },
+    "content_hash": "8b033aa2e9e59e0393167606d9675b12"
+  },
+  "created_at": "2025-10-10T16:41:58.875205",
+  "expires_at": "2025-10-11T16:41:58.875205",
+  "ttl_hours": 24
+}

@@ -1,0 +1,22 @@
+{
+  "key": "summary_6401da2eb6290cf2",
+  "category": "summaries",
+  "value": {
+    "article_id": "6401da2eb6290cf2",
+    "article_title": "PSA: Pok\u00e9mon Legends: Z-A eShop Preloads Go Live Ahead Of Launch - Nintendo Life",
+    "summary": "Preloads for Pok\u00e9mon Legends: Z-A on the eShop have become available before its launch on October 16, 2025, for the Nintendo Switch and Switch 2. This highly anticipated release has generated excitement among fans.",
+    "summary_length": 214,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:09:39.298158",
+    "source": "Nintendo Life",
+    "content_analysis": {
+      "original_length": 211,
+      "compression_ratio": 1.014
+    },
+    "content_hash": "ce0de2c6de13b5269a7f6e2f8b71cd87"
+  },
+  "created_at": "2025-10-10T16:09:44.537936",
+  "expires_at": "2025-10-11T16:09:44.537936",
+  "ttl_hours": 24
+}

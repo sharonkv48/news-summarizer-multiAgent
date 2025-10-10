@@ -1,0 +1,22 @@
+{
+  "key": "summary_ca5228670761d41a",
+  "category": "summaries",
+  "value": {
+    "article_id": "ca5228670761d41a",
+    "article_title": "Ohio State vs. Illinois complete preview and prediction for Week 7 matchup",
+    "summary": "Ohio State will face off against Illinois in a Week 7 college football matchup. As the season reaches its halfway point, Ohio State has been performing impressively. The article likely includes a preview of the upcoming game and a prediction for the outcome. Ohio State's strong performance throughout the season may be a key focus in the preview. The prediction could offer insights into which team is favored to win based on their current form and previous matchups.",
+    "summary_length": 468,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:48:49.871087",
+    "source": "USA Today",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 2.187
+    },
+    "content_hash": "95d3abb13aba6a2baae82eebe307bfcf"
+  },
+  "created_at": "2025-10-10T16:48:57.001793",
+  "expires_at": "2025-10-11T16:48:57.001793",
+  "ttl_hours": 24
+}

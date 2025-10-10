@@ -1,0 +1,22 @@
+{
+  "key": "summary_e85d32e3979478a1",
+  "category": "summaries",
+  "value": {
+    "article_id": "e85d32e3979478a1",
+    "article_title": "AI models can acquire backdoors from surprisingly few malicious documents",
+    "summary": "Researchers have found that large language models like ChatGPT can develop backdoor vulnerabilities from as few as 250 corrupted documents in their training data. This could allow manipulation of the models' responses to prompts. The study involved training AI models with different parameters on appropriately scaled datasets, all of which exhibited the same backdoor behavior after encountering a small number of malicious examples. The findings highlight the potential risks associated with using AI models trained on data scraped from the open web.",
+    "summary_length": 552,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T18:56:33.038916",
+    "source": "Feeds",
+    "content_analysis": {
+      "original_length": 956,
+      "compression_ratio": 0.577
+    },
+    "content_hash": "0ea54d3a6751299ea6434792fbc6571e"
+  },
+  "created_at": "2025-10-10T18:56:38.593623",
+  "expires_at": "2025-10-11T18:56:38.593623",
+  "ttl_hours": 24
+}

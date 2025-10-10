@@ -1,0 +1,22 @@
+{
+  "key": "summary_5f6875e20206f926",
+  "category": "summaries",
+  "value": {
+    "article_id": "5f6875e20206f926",
+    "article_title": "Infantino: Need 'open mind' on World Cup scheduling",
+    "summary": "FIFA president Gianni Infantino has emphasized the importance of maintaining an open mind regarding the scheduling of all upcoming World Cup tournaments, not just the 2034 event in Saudi Arabia. Infantino's comments suggest a potential shift in the traditional scheduling of the prestigious football tournament. The statement encourages a broader perspective within the football community towards future World Cup schedules.",
+    "summary_length": 424,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:48:50.994970",
+    "source": "ESPN",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.991
+    },
+    "content_hash": "8c58bcdf8838da82be278f7ffb59cd67"
+  },
+  "created_at": "2025-10-10T16:48:57.042595",
+  "expires_at": "2025-10-11T16:48:57.042595",
+  "ttl_hours": 24
+}

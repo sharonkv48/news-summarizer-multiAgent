@@ -1,0 +1,22 @@
+{
+  "key": "summary_20b9c476706492ed",
+  "category": "summaries",
+  "value": {
+    "article_id": "20b9c476706492ed",
+    "article_title": "Washington Nationals begin sweeping organizational overhaul - The Washington Post",
+    "summary": "The Washington Nationals have initiated a significant organizational overhaul, marking the most extensive changes in team history. This process involves major adjustments to player development and scouting operations.",
+    "summary_length": 217,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:23:16.936171",
+    "source": "The Washington Post",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.019
+    },
+    "content_hash": "20662a6b875885db80b805eb622adcf0"
+  },
+  "created_at": "2025-10-10T16:23:18.120991",
+  "expires_at": "2025-10-11T16:23:18.120991",
+  "ttl_hours": 24
+}

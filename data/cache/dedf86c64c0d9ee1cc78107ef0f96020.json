@@ -1,0 +1,22 @@
+{
+  "key": "summary_2701e5eee2881d4c",
+  "category": "summaries",
+  "value": {
+    "article_id": "2701e5eee2881d4c",
+    "article_title": "Microsoft Partners With Harvard Medical School To Bolster AI Sources: Report",
+    "summary": "Microsoft Corporation has teamed up with Harvard Medical School to utilize its consumer health information on various diseases and wellness subjects. This collaboration aims to enhance Microsoft's AI capabilities in the healthcare sector.",
+    "summary_length": 238,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T18:56:26.656906",
+    "source": "Biztoc.com",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.117
+    },
+    "content_hash": "efb48a6d4e8f2126b5e3383b3f7df9ee"
+  },
+  "created_at": "2025-10-10T18:56:38.429648",
+  "expires_at": "2025-10-11T18:56:38.429648",
+  "ttl_hours": 24
+}

@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_83f6a6732f241931",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "83f6a6732f241931",
+    "article_title": "Kalshi, a Fast-Growing Prediction Market, Raises New Funds",
+    "analysis_text": "1. **Political Leaning Assessment with Confidence Level:**\n   - **Assessment:** Unknown\n   - **Confidence Level:** High\n   - **Rationale:** The content provided does not contain any explicit political references, endorsements, or criticisms. It focuses solely on the business aspect of Kalshi, a prediction market platform, without delving into political topics.\n\n2. **Sentiment Analysis with Specific Examples:**\n   - **Assessment:** Neutral\n   - **Rationale:** The text is factual and informative, primarily describing the expansion of Kalshi\u2019s services and its recent funding. There are no emotionally charged words or phrases that suggest a positive or negative tone. For example, phrases like \"known for election betting\" and \"secured new funding\" are purely descriptive.\n\n3. **Factuality Score and Evidence Quality Assessment:**\n   - **Assessment:** Medium\n   - **Rationale:** The article mentions that Kalshi has expanded its services and secured new funding, which are verifiable claims. However, it lacks specific details such as the amount of funding, the sources of the funding, or any quantitative data about its growth. This makes the claims somewhat general.\n\n4. **Specific Bias Indicators Found in the Text:**\n   - **Assessment:** None evident\n   - **Rationale:** The text does not exhibit common bias indicators such as emotional language, one-sided reporting, or selective omissions. It presents straightforward information about Kalshi\u2019s business activities without any apparent slant or manipulation.\n\n5. **Overall Objectivity Assessment:**\n   - **Assessment:** High\n   - **Rationale:** The content maintains a high level of objectivity by sticking to factual reporting without introducing subjective opinions or biased framing. The lack of emotional language and the straightforward presentation of the information about Kalshi contribute to its objectivity.\n\nIn summary, the news content about Kalshi is politically neutral, maintains a neutral sentiment, has a medium level of factuality due to some lack of detail, shows no significant bias indicators, and is highly objective in its presentation.",
+    "priority": "high",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-10T19:11:50.028848",
+    "political_leaning": "center",
+    "sentiment": "positive",
+    "factuality_score": 0.8,
+    "bias_confidence": "high",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "4d08f9b103c51cf57ef18a1cdcd11744"
+  },
+  "created_at": "2025-10-10T19:12:25.609537",
+  "expires_at": "2025-10-12T19:12:25.609537",
+  "ttl_hours": 48
+}

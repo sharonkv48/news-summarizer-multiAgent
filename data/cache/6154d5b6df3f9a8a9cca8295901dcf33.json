@@ -1,0 +1,22 @@
+{
+  "key": "summary_293f7593bf845d63",
+  "category": "summaries",
+  "value": {
+    "article_id": "293f7593bf845d63",
+    "article_title": "The W.N.B.A Gets More Attention Now. That\u2019s Not Always a Good Thing.",
+    "summary": "The Women's National Basketball Association (W.N.B.A) is receiving increased attention, but it comes with challenges. Player Brittney Griner has been a target of online misinformation.",
+    "summary_length": 184,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T19:09:51.144804",
+    "source": "Rss",
+    "content_analysis": {
+      "original_length": 100,
+      "compression_ratio": 1.84
+    },
+    "content_hash": "3041f2813082d56e5a516ef994dea929"
+  },
+  "created_at": "2025-10-10T19:09:55.278284",
+  "expires_at": "2025-10-11T19:09:55.278284",
+  "ttl_hours": 24
+}

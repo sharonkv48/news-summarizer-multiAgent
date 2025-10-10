@@ -1,0 +1,22 @@
+{
+  "key": "summary_5d24c6aca890bd44",
+  "category": "summaries",
+  "value": {
+    "article_id": "5d24c6aca890bd44",
+    "article_title": "Private credit: For HNIs seeking debt alternatives",
+    "summary": "The article discusses how high net worth individuals (HNIs) are turning to private credit as an alternative to traditional debt investments due to changes in taxation policies. Recent Budgets have made debt investments less attractive by removing indexation benefits from debt funds, impacting the gains for investors. This shift highlights a growing trend among HNIs seeking alternative investment options to navigate the evolving financial landscape.",
+    "summary_length": 452,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T19:09:39.050519",
+    "source": "BusinessLine",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 2.112
+    },
+    "content_hash": "a241289ef1dc6c50b066c541b6760d08"
+  },
+  "created_at": "2025-10-10T19:09:54.883698",
+  "expires_at": "2025-10-11T19:09:54.883698",
+  "ttl_hours": 24
+}

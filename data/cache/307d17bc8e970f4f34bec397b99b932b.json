@@ -1,0 +1,22 @@
+{
+  "key": "summary_a531e57d78059943",
+  "category": "summaries",
+  "value": {
+    "article_id": "a531e57d78059943",
+    "article_title": "Global and China High-Voltage Power Supply in New Energy Vehicle (BMS, BDU, Relay, Integrated Battery Box) Research Report 2025: The Shift of BMS from Centralized to Distributed Architectures",
+    "summary": "A new research report on high-voltage power supply in new energy vehicles, focusing on Battery Management Systems (BMS), Battery Disconnect Units (BDU), relays, and integrated battery boxes, highlights a shift from centralized to distributed BMS architectures. The report, released in October 2025, provides insights into the global and China markets for high-voltage power supply components in new energy vehicles. This shift in BMS architecture is a key trend shaping the industry's development.",
+    "summary_length": 497,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T17:02:17.629906",
+    "source": "GlobeNewswire",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 2.322
+    },
+    "content_hash": "a2413bcb295a10f32c5a73b85ff83424"
+  },
+  "created_at": "2025-10-10T17:02:31.205606",
+  "expires_at": "2025-10-11T17:02:31.205606",
+  "ttl_hours": 24
+}

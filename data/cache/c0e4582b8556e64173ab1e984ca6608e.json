@@ -1,0 +1,22 @@
+{
+  "key": "summary_f9caa4bd2ba82f77",
+  "category": "summaries",
+  "value": {
+    "article_id": "f9caa4bd2ba82f77",
+    "article_title": "Stock market today: Dow, S&P 500, Nasdaq steady after latest record-setting rally",
+    "summary": "The stock market remained stable after recent record highs, with the Dow Jones, S&P 500, and Nasdaq showing little change. Nvidia's stock rose by almost 2% following positive signals from Wall Street and the industry. Cantor analyst C.J. Muse increased Nvidia's price target to $300 per share.",
+    "summary_length": 293,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T19:09:40.289147",
+    "source": "Yahoo Entertainment",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.376
+    },
+    "content_hash": "4777c87ec11b1b1aae57745c9ee47018"
+  },
+  "created_at": "2025-10-10T19:09:54.915158",
+  "expires_at": "2025-10-11T19:09:54.915158",
+  "ttl_hours": 24
+}

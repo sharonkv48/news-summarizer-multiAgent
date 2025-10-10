@@ -1,0 +1,22 @@
+{
+  "key": "summary_8325ec1e4df918d5",
+  "category": "summaries",
+  "value": {
+    "article_id": "8325ec1e4df918d5",
+    "article_title": "A hidden \u201cbackup heater\u201d that helps burn fat and boost metabolism",
+    "summary": "Researchers have identified a hidden mechanism in brown fat tissue that aids in burning calories and boosting metabolism. This discovery reveals a backup \"heater\" system within brown fat that activates to help the body generate heat and expend energy, even in the absence of physical activity. The study, conducted on mice, sheds light on a novel way the body can utilize energy and regulate temperature.",
+    "summary_length": 404,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T17:02:22.372367",
+    "source": "Sciencedaily",
+    "content_analysis": {
+      "original_length": 334,
+      "compression_ratio": 1.21
+    },
+    "content_hash": "7bbccc77ea775fa8e1dab7b6e01c8f58"
+  },
+  "created_at": "2025-10-10T17:02:31.353913",
+  "expires_at": "2025-10-11T17:02:31.353913",
+  "ttl_hours": 24
+}

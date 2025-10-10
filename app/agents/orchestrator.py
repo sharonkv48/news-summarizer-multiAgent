@@ -256,8 +256,8 @@ class OrchestratorAgent:
                 state["current_step"] = "synthesis"  # Skip bias analysis
                 return state
             
-            # ✅ FIX: Create better prioritization logic
-            prioritization_result = await self._create_better_prioritization(valid_summaries)
+            # ✅ FIX: Use enhanced prioritization logic
+            prioritization_result = await self._prioritize_bias_analysis(valid_summaries)
             
             decision = {
                 "step": "route_to_bias_analyst",
@@ -421,6 +421,117 @@ class OrchestratorAgent:
                 "medium_priority": [],
                 "low_priority": [],
                 "total_articles": len(summaries)
+            }
+    
+    async def _prioritize_bias_analysis(self, summaries: List[Dict]) -> Dict[str, Any]:
+        """Prioritize articles for bias analysis across ALL categories"""
+        try:
+            high_priority = []
+            medium_priority = []
+            low_priority = []
+            
+            # 🚨 EXPANDED KEYWORD SETS FOR ALL CATEGORIES
+            
+            # Political/Government (existing)
+            political_keywords = [
+                "political", "government", "election", "policy", "controversial", 
+                "debate", "protest", "law", "bill", "regulation", "administration",
+                "congress", "senate", "white house", "supreme court", "voting",
+                "partisan", "democrat", "republican", "left-wing", "right-wing",
+                "immigration", "climate change", "healthcare", "tax", "budget"
+            ]
+            
+            # 🆕 BUSINESS BIAS INDICATORS
+            business_bias_keywords = [
+                "crash", "collapse", "doom", "disaster", "crisis", "panic", 
+                "skyrocket", "surge", "plummet", "plunge", "record high", "record low",
+                "bubble", "meltdown", "winning", "losing", "beat expectations",
+                "missed expectations", "layoff", "firing", "bankruptcy", "merger",
+                "acquisition", "monopoly", "antitrust", "regulation", "lawsuit"
+            ]
+            
+            # 🆕 TECHNOLOGY HYPE INDICATORS
+            tech_hype_keywords = [
+                "revolutionary", "breakthrough", "game-changing", "disruptive",
+                "will replace", "will destroy", "end of", "death of", "threat",
+                "danger", "warning", "ethical concerns", "privacy", "security",
+                "surveillance", "bias in ai", "job loss", "automation", "robot",
+                "singularity", "superintelligence", "unprecedented", "transform"
+            ]
+            
+            # 🆕 SCIENCE SENSATIONALISM
+            science_sensational_keywords = [
+                "breakthrough", "groundbreaking", "astonishing", "shocking",
+                "unprecedented", "miracle", "cure", "secret", "hidden",
+                "scientists stunned", "experts baffled", "mystery solved",
+                "revolutionize", "change everything", "what they don't want you to know"
+            ]
+            
+            # 🆕 HEALTH/FINANCE FEAR MONGERING
+            fear_keywords = [
+                "warning", "danger", "risk", "alarming", "concern", "fear",
+                "threat", "crisis", "emergency", "urgent", "must read", "shocking",
+                "you won't believe", "what they're not telling you", "secret"
+            ]
+            
+            # 🆕 LOADED/EMOTIONAL LANGUAGE
+            emotional_language = [
+                "slams", "blasts", "rages", "explodes", "destroys", "annihilates",
+                "humble", "crush", "dominate", "win", "lose", "beat", "destroy"
+            ]
+            
+            # COMBINE ALL KEYWORD SETS
+            all_bias_indicators = (
+                political_keywords + business_bias_keywords + tech_hype_keywords +
+                science_sensational_keywords + fear_keywords + emotional_language
+            )
+            
+            for i, summary in enumerate(summaries):
+                # Combine title and summary for analysis
+                content = f"{summary.get('article_title', '')} {summary.get('summary', '')}".lower()
+                
+                # Count bias indicators across ALL categories
+                bias_indicator_count = sum(1 for keyword in all_bias_indicators if keyword in content)
+                
+                # 🎯 ENHANCED PRIORITY LOGIC:
+                if bias_indicator_count >= 2:
+                    # HIGH PRIORITY: Multiple bias indicators = needs analysis
+                    high_priority.append(i)
+                    logger.debug(f"🔴 High priority: Article {i} has {bias_indicator_count} bias indicators")
+                    
+                elif bias_indicator_count == 1:
+                    # MEDIUM PRIORITY: One bias indicator = worth checking
+                    medium_priority.append(i)
+                    logger.debug(f"🟡 Medium priority: Article {i} has 1 bias indicator")
+                    
+                else:
+                    # LOW PRIORITY: No bias indicators = probably balanced
+                    low_priority.append(i)
+                    logger.debug(f"🟢 Low priority: Article {i} has no bias indicators")
+            
+            logger.info(f"🎯 Priority Analysis: {len(high_priority)} high, {len(medium_priority)} medium, {len(low_priority)} low")
+            
+            return {
+                "high_priority": high_priority,
+                "medium_priority": medium_priority,  
+                "low_priority": low_priority,
+                "total_articles": len(summaries),
+                "high_priority_count": len(high_priority),
+                "bias_indicators_found": bias_indicator_count if 'bias_indicator_count' in locals() else 0,
+                "reasoning": f"Found {len(high_priority)} high-priority articles across all categories"
+            }
+            
+        except Exception as e:
+            logger.error(f"Enhanced priority analysis failed: {str(e)}")
+            # Fallback: analyze first 2-3 articles
+            fallback_count = min(3, len(summaries))
+            return {
+                "high_priority": list(range(fallback_count)),
+                "medium_priority": [],
+                "low_priority": [],
+                "total_articles": len(summaries),
+                "fallback_used": True,
+                "error": str(e)
             }
     
     async def _calculate_workflow_duration(self, state: Dict[str, Any]) -> float:

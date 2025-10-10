@@ -1,0 +1,22 @@
+{
+  "key": "summary_bcd6a60585062ea6",
+  "category": "summaries",
+  "value": {
+    "article_id": "bcd6a60585062ea6",
+    "article_title": "Elon Musk's AI Game Plans Called Out By Larian Studios Lead",
+    "summary": "Elon Musk announced plans for his xAI game studio to release a high-quality AI-generated game by the end of 2026. This statement faced backlash from Larian Studios Lead, who criticized Musk's ambitious timeline. The billionaire's claim stirred controversy and skepticism within the gaming industry.",
+    "summary_length": 298,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T18:56:24.369788",
+    "source": "GameSpot",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.393
+    },
+    "content_hash": "62e6d17823a9edf67bdb2d82380cddbc"
+  },
+  "created_at": "2025-10-10T18:56:38.341999",
+  "expires_at": "2025-10-11T18:56:38.341999",
+  "ttl_hours": 24
+}

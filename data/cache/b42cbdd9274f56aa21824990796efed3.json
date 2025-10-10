@@ -1,0 +1,22 @@
+{
+  "key": "summary_3f43c8237121b514",
+  "category": "summaries",
+  "value": {
+    "article_id": "3f43c8237121b514",
+    "article_title": "TCS's muted Q2 results; chipmaker Graphcore's India bet",
+    "summary": "TCS reported subdued second-quarter results, marking the beginning of the earnings season. The article also mentions chipmaker Graphcore's interest in the Indian market. Other topics covered include Sam Altman's views on the AI bubble, Infosys responding to a DGGI notice, and updates on the Indian markets.",
+    "summary_length": 307,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T19:09:37.935538",
+    "source": "The Times of India",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.435
+    },
+    "content_hash": "a6619893913f618aed7a68d9b66b4dba"
+  },
+  "created_at": "2025-10-10T19:09:54.833329",
+  "expires_at": "2025-10-11T19:09:54.833329",
+  "ttl_hours": 24
+}

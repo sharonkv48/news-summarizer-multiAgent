@@ -1,0 +1,22 @@
+{
+  "key": "summary_a3794e44581a4368",
+  "category": "summaries",
+  "value": {
+    "article_id": "a3794e44581a4368",
+    "article_title": "Ferrari reveals features of first fully electric vehicle",
+    "summary": "Ferrari, the Italian luxury sports carmaker, announced its first fully electric vehicle and raised its 2025 guidance despite facing 15% tariffs on foreign car imports to the United States. The company's move towards electric vehicles aligns with the global shift towards sustainable transportation. Ferrari's decision to enter the electric vehicle market reflects a strategic response to evolving consumer preferences and environmental regulations.",
+    "summary_length": 448,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T19:09:43.054737",
+    "source": "ABC News",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 2.093
+    },
+    "content_hash": "4fffdf605725867c61f6266c64f76372"
+  },
+  "created_at": "2025-10-10T19:09:55.015155",
+  "expires_at": "2025-10-11T19:09:55.015155",
+  "ttl_hours": 24
+}

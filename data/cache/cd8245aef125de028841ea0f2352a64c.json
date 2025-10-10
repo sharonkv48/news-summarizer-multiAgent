@@ -1,0 +1,22 @@
+{
+  "key": "summary_ce180c24cd1d8f8a",
+  "category": "summaries",
+  "value": {
+    "article_id": "ce180c24cd1d8f8a",
+    "article_title": "Gold's incredible climb shows no signs of slowing down",
+    "summary": "The article discusses the continued rise in the price of gold, highlighting its ongoing upward trend without any signs of slowing down. It touches on the popularity of investments tied to AI companies but does not provide specific details or analysis on this trend.",
+    "summary_length": 265,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T18:56:21.866047",
+    "source": "Business Insider",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.244
+    },
+    "content_hash": "12c4a24958c0ee757f361d97eecc2599"
+  },
+  "created_at": "2025-10-10T18:56:38.258116",
+  "expires_at": "2025-10-11T18:56:38.258116",
+  "ttl_hours": 24
+}

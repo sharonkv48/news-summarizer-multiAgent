@@ -1,0 +1,22 @@
+{
+  "key": "summary_9e649f8b0f180a9e",
+  "category": "summaries",
+  "value": {
+    "article_id": "9e649f8b0f180a9e",
+    "article_title": "In This Economy, \u2018Job Hugging\u2019 Is in, Job Hopping Is Out",
+    "summary": "Workers, who were quitting at high rates a few years ago, are now \u201cjob hugging\u201d \u2014 or, as one consulting firm put it, \u201cholding on to their jobs for dear life....",
+    "summary_length": 160,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T18:18:38.366992",
+    "source": "Rss",
+    "content_analysis": {
+      "original_length": 158,
+      "compression_ratio": 1.013
+    },
+    "content_hash": "b5c54253097d94d1f9a0a097494b1108"
+  },
+  "created_at": "2025-10-10T18:18:44.463717",
+  "expires_at": "2025-10-11T18:18:44.463717",
+  "ttl_hours": 24
+}

@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_13150b9c2d5da893",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "13150b9c2d5da893",
+    "article_title": "What Is Conversion Therapy? A History of the Practice.",
+    "analysis_text": "### Political Leaning Assessment:\n- **Leaning: Left**\n- **Confidence Level: Medium**\n- **Rationale:** The content discusses the harmful effects of conversion therapy, a stance generally supported by progressive, liberal perspectives that advocate for LGBTQ+ rights. The mention of the practice being \"widely discredited by major medical and mental health organizations\" aligns with a left-leaning viewpoint that emphasizes social equality and the protection of minority groups.\n\n### Sentiment Analysis:\n- **Sentiment: Negative**\n- **Specific Examples:** The article describes conversion therapy as a \"controversial practice\" and notes it has been \"widely discredited by major medical and mental health organizations due to its harmful effects on individuals.\" This language conveys a critical tone towards conversion therapy.\n\n### Factuality Assessment:\n- **Score: Medium**\n- **Evidence Quality Assessment:** The article mentions that conversion therapy is discredited by \"major medical and mental health organizations,\" which is a verifiable fact supported by entities such as the American Psychological Association. However, the text does not cite specific organizations or studies, which would provide stronger evidence and higher factuality.\n\n### Bias Indicators:\n- **Indicators Detected:**\n  - **Emotional or Loaded Language:** Terms like \"controversial\" and \"harmful effects\" carry emotional weight and influence the reader's perception negatively towards conversion therapy.\n  - **Framing that Favors One Perspective:** The article frames conversion therapy negatively without presenting any counterarguments or perspectives that might support the practice, thus favoring an anti-conversion therapy viewpoint.\n\n### Overall Objectivity Assessment:\n- **Assessment: Moderately Objective**\n- **Rationale:** The article provides some factual information about the legal and social context of conversion therapy. However, the use of emotionally charged language and the lack of counterarguments slightly diminish its objectivity. The focus on the negative aspects of conversion therapy without exploring other viewpoints or the reasons why some might support it (even if controversial) suggests a slight bias in presentation.\n\nIn conclusion, while the article offers valuable information about the status and perception of conversion therapy, it leans towards a left perspective with a negative sentiment towards the practice. It achieves a medium level of factuality due to broad but unsupported claims, and its objectivity is moderate, primarily affected by the use of loaded language and a one-sided presentation.",
+    "priority": "high",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-10T16:52:33.350127",
+    "political_leaning": "left",
+    "sentiment": "negative",
+    "factuality_score": 0.9,
+    "bias_confidence": "high",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "31bd078263f7fcd0c3c8f197a1b1093f"
+  },
+  "created_at": "2025-10-10T16:52:57.801120",
+  "expires_at": "2025-10-12T16:52:57.801120",
+  "ttl_hours": 48
+}

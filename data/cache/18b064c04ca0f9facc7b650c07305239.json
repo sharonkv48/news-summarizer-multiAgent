@@ -1,0 +1,22 @@
+{
+  "key": "summary_176fb30a2d744648",
+  "category": "summaries",
+  "value": {
+    "article_id": "176fb30a2d744648",
+    "article_title": "Social Security COLA for 2026: How federal government shutdown may affect announcement",
+    "summary": "The federal government shutdown may impact the timing of the announcement regarding the Cost-of-Living Adjustment (COLA) for Social Security beneficiaries in 2026. The adjustment is expected to reflect inflation and affect millions of beneficiaries. The announcement's timing is uncertain due to the shutdown, potentially delaying crucial information for those reliant on Social Security benefits.",
+    "summary_length": 397,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:55:02.592388",
+    "source": "Biztoc.com",
+    "content_analysis": {
+      "original_length": 211,
+      "compression_ratio": 1.882
+    },
+    "content_hash": "482cd23a2b4a77f552c708b24ca9691a"
+  },
+  "created_at": "2025-10-10T16:55:07.960959",
+  "expires_at": "2025-10-11T16:55:07.960959",
+  "ttl_hours": 24
+}

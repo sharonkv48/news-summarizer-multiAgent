@@ -1,0 +1,22 @@
+{
+  "key": "summary_84d26ea24f4d9d2c",
+  "category": "summaries",
+  "value": {
+    "article_id": "84d26ea24f4d9d2c",
+    "article_title": "Cybercrime is afflicting big business. How to lessen the pain",
+    "summary": "Cybercrime is increasingly impacting large corporations, with companies like Jaguar Land Rover and Asahi falling victim to attacks. One proposed solution to mitigate this threat is to ban the payment of ransoms. This approach aims to reduce the financial incentives for cybercriminals and discourage further attacks on businesses. The article suggests that taking such preventive measures could help lessen the impact of cybercrime on big businesses.",
+    "summary_length": 450,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T19:09:49.379352",
+    "source": "Biztoc.com",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 2.113
+    },
+    "content_hash": "f790420fa1c18981d4aa8bba567d55cc"
+  },
+  "created_at": "2025-10-10T19:09:55.182662",
+  "expires_at": "2025-10-11T19:09:55.182662",
+  "ttl_hours": 24
+}

@@ -1,0 +1,22 @@
+{
+  "key": "summary_4dfd5e12337c7173",
+  "category": "summaries",
+  "value": {
+    "article_id": "4dfd5e12337c7173",
+    "article_title": "S&P Global\u2019s \u2018AA+\u2019 Rating Cements OpenEden\u2019s TBILL Fund as the Gold Standard for Tokenized Treasuries",
+    "summary": "S&P Global has awarded a 'AA+' rating to OpenEden's TBILL Fund, solidifying its position as a leading choice for tokenized treasuries. This recognition highlights the merging of traditional finance and blockchain technology. The rating signifies a high level of creditworthiness and stability for the fund. Investors are advised to conduct additional research before making any decisions.",
+    "summary_length": 388,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T17:02:21.263775",
+    "source": "CryptoSlate",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.822
+    },
+    "content_hash": "793b6d120344607609b7af9c3d131de5"
+  },
+  "created_at": "2025-10-10T17:02:31.326965",
+  "expires_at": "2025-10-11T17:02:31.326965",
+  "ttl_hours": 24
+}

@@ -1,0 +1,22 @@
+{
+  "key": "summary_a3856bec8477bcfc",
+  "category": "summaries",
+  "value": {
+    "article_id": "a3856bec8477bcfc",
+    "article_title": "China curbs rare earth exports, raising stakes before Trump-Xi talks",
+    "summary": "BEIJING China introduced new restrictions on exports of rare earths and related technology on Thursday, in what analysts say is an attempt to boost Beijing's leverage in trade talks with the United S\u2026...",
+    "summary_length": 203,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T18:17:47.393104",
+    "source": "NPR",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 0.949
+    },
+    "content_hash": "4f3b7cf9537dfe97d67368b5d9389eea"
+  },
+  "created_at": "2025-10-10T18:18:44.011503",
+  "expires_at": "2025-10-11T18:18:44.010508",
+  "ttl_hours": 24
+}

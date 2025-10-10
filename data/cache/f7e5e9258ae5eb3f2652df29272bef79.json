@@ -1,0 +1,22 @@
+{
+  "key": "summary_b9cc734ae8eb342e",
+  "category": "summaries",
+  "value": {
+    "article_id": "b9cc734ae8eb342e",
+    "article_title": "Martinelli admits he dreams of going home to Brazil",
+    "summary": "Martinelli, the 24-year-old forward playing for Arsenal and the Brazil national team, expressed his desire to return home to Brazil in an interview with Caz\u00e9TV. Despite enjoying success in Europe, he admitted that his heart remains in S\u00e3o Paulo.",
+    "summary_length": 245,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:48:53.047940",
+    "source": "Dailycannon.com",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.15
+    },
+    "content_hash": "f2901a3092fd0883c51c2dc043640091"
+  },
+  "created_at": "2025-10-10T16:48:57.099838",
+  "expires_at": "2025-10-11T16:48:57.099838",
+  "ttl_hours": 24
+}

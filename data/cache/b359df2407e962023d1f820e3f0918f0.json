@@ -1,0 +1,22 @@
+{
+  "key": "summary_15afa5d48b3f0118",
+  "category": "summaries",
+  "value": {
+    "article_id": "15afa5d48b3f0118",
+    "article_title": "Seven Seas Licenses 'Give Me a Hug, Mr. Frog!' Boys' Love Manga",
+    "summary": "Seven Seas Entertainment has acquired the license for the Boys Love manga \"Give Me a Hug, Mr. Frog!\" by Enhi. The manga tells a heartwarming story about two characters in a Boys Love relationship. This acquisition marks an addition to Seven Seas' collection of diverse manga titles.",
+    "summary_length": 282,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:41:54.366773",
+    "source": "Anime News Network",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.318
+    },
+    "content_hash": "9654d35110d61233e8a2fd74d0bdc5e7"
+  },
+  "created_at": "2025-10-10T16:41:59.034444",
+  "expires_at": "2025-10-11T16:41:59.034444",
+  "ttl_hours": 24
+}

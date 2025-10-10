@@ -1,0 +1,22 @@
+{
+  "key": "summary_5cacbd22241d4b3e",
+  "category": "summaries",
+  "value": {
+    "article_id": "5cacbd22241d4b3e",
+    "article_title": "The Uncanceling of Chris Brown",
+    "summary": "Chris Brown, a 36-year-old R&B superstar, performed at Toronto's Rogers Stadium in late August. The event marked a resurgence in his career despite past controversies. Brown's hit song \"Take You Down\" from his 2007 album was a highlight of the concert. The performance signaled a shift towards \"uncanceling\" Brown, indicating a renewed acceptance of the artist despite his troubled history.",
+    "summary_length": 390,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:41:50.750263",
+    "source": "Vulture",
+    "content_analysis": {
+      "original_length": 210,
+      "compression_ratio": 1.857
+    },
+    "content_hash": "eaa14c0dfe71b481082c6e0c3900bd52"
+  },
+  "created_at": "2025-10-10T16:41:58.920742",
+  "expires_at": "2025-10-11T16:41:58.920742",
+  "ttl_hours": 24
+}

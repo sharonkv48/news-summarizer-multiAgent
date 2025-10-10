@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_176fb30a2d744648",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "176fb30a2d744648",
+    "article_title": "Social Security COLA for 2026: How federal government shutdown may affect announcement",
+    "analysis_text": "### 1. Political Leaning Assessment:\n**Assessment:** Center\n**Confidence Level:** High\n\n**Justification:** The content provided does not explicitly favor any political ideology or perspective. It focuses on the potential impact of a federal government shutdown on the announcement of the Social Security COLA, which is a factual scenario affecting multiple demographics. There is no clear advocacy for progressive, liberal, conservative, or traditional viewpoints, making it neutral in terms of political leaning.\n\n### 2. Sentiment Analysis:\n**Assessment:** Neutral\n\n**Justification:** The text maintains a factual and informative tone, discussing the potential delay in the COLA announcement due to the government shutdown. There are no emotionally charged words or phrases that suggest a positive or negative sentiment. The content is straightforward, aiming to inform about a possible delay without expressing opinions or emotional reactions.\n\n### 3. Factuality Score and Evidence Quality Assessment:\n**Assessment:** Medium\n\n**Justification:** The article mentions a factual scenario\u2014the impact of a federal government shutdown on the Social Security COLA announcement. However, it lacks specific details such as dates, individual or expert opinions, or statistical data that could substantiate the claim more robustly. The source of the information is not mentioned, and while the scenario is plausible, more detailed evidence or references would enhance the credibility.\n\n### 4. Specific Bias Indicators Found in the Text:\n- **Emotional or Loaded Language:** None detected. The language used is straightforward and informational.\n- **One-sided Presentation:** Not applicable. The text does not present multiple sides as it is focused on a specific event's impact.\n- **Selective Reporting or Omissions:** There might be an implicit omission if there are known factors or additional details about the shutdown's impact on the COLA that are not mentioned.\n- **Framing that Favors One Perspective:** Not detected. The text does not frame the information in a way that clearly favors a particular perspective.\n- **Rhetorical Devices that Manipulate Perception:** None detected. The text does not use rhetorical questions, metaphors, or other devices that could lead to perception manipulation.\n\n### 5. Overall Objectivity Assessment:\n**Assessment:** High\n\n**Justification:** The content is presented in a straightforward and factual manner, focusing on the potential effects of a government shutdown on a federal program without inserting subjective opinions or emotional elements. The absence of biased framing, emotional language, and rhetorical manipulation supports the assessment of high objectivity. However, the medium factuality score indicates a need for more detailed evidence to fully support the claims made.",
+    "priority": "high",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-10T16:55:48.698907",
+    "political_leaning": "right",
+    "sentiment": "positive",
+    "factuality_score": 0.8,
+    "bias_confidence": "high",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "2c5631de63cd0b24fe83c423bd595212"
+  },
+  "created_at": "2025-10-10T16:56:31.961608",
+  "expires_at": "2025-10-12T16:56:31.961608",
+  "ttl_hours": 48
+}

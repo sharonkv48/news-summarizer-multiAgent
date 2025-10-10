@@ -1,0 +1,22 @@
+{
+  "key": "summary_8b745f349247c382",
+  "category": "summaries",
+  "value": {
+    "article_id": "8b745f349247c382",
+    "article_title": "Oasiz raises $2.5m for its TikTok-meets-Roblox UGC games service",
+    "summary": "Oasiz, a US-based startup, has secured $2.5 million in funding for its user-generated content (UGC) games service, described as a blend of TikTok and Roblox. The company aims to offer a unique platform that merges elements of both popular apps. The funding will likely support Oasiz in further developing and expanding its UGC games service.",
+    "summary_length": 341,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T18:56:23.307958",
+    "source": "Music Ally",
+    "content_analysis": {
+      "original_length": 210,
+      "compression_ratio": 1.624
+    },
+    "content_hash": "4efb4b2590e9fdaa86ebfa0737888f67"
+  },
+  "created_at": "2025-10-10T18:56:38.291561",
+  "expires_at": "2025-10-11T18:56:38.291561",
+  "ttl_hours": 24
+}

@@ -1,0 +1,22 @@
+{
+  "key": "summary_78e1bc59c5bf5175",
+  "category": "summaries",
+  "value": {
+    "article_id": "78e1bc59c5bf5175",
+    "article_title": "Nvidia CEO Jensen Huang Confirms A Major Investment In Elon Musk's XAI",
+    "summary": "This article first appeared on GuruFocus. Oct 9 - Nvidia (NASDAQ:NVDA) CEO Jensen Huang has confirmed the company's investment in Elon Musk's artificial intelligence startup, xAI, and says he wishes\u2026 [+1771 chars].",
+    "summary_length": 214,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T18:17:53.019030",
+    "source": "Yahoo Entertainment",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.005
+    },
+    "content_hash": "21b85ef45cc615ef6a46b8d9971c92c0"
+  },
+  "created_at": "2025-10-10T18:18:44.077717",
+  "expires_at": "2025-10-11T18:18:44.077717",
+  "ttl_hours": 24
+}

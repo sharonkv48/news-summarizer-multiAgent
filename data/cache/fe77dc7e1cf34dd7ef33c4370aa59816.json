@@ -1,0 +1,22 @@
+{
+  "key": "summary_0d32d532581d64d3",
+  "category": "summaries",
+  "value": {
+    "article_id": "0d32d532581d64d3",
+    "article_title": "Google's AI Search Lets You Try on Shoes Without Having to Stand, Wear Socks",
+    "summary": "Google has introduced a new AI search feature that allows users to virtually try on shoes without the need to stand or wear socks. This innovation aims to help buyers assess not only the fit but also the appearance and style of shoes before making a purchase. The feature enhances the online shopping experience by providing a more comprehensive understanding of how the shoes would look and suit the buyer's preferences.",
+    "summary_length": 421,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T18:48:40.767426",
+    "source": "International Business Times",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.967
+    },
+    "content_hash": "d2d38e29bf1fc4f9979bef01152e6e86"
+  },
+  "created_at": "2025-10-10T18:48:49.555914",
+  "expires_at": "2025-10-11T18:48:49.555914",
+  "ttl_hours": 24
+}

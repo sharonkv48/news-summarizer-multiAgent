@@ -1,0 +1,22 @@
+{
+  "key": "summary_2367088907f51c5e",
+  "category": "summaries",
+  "value": {
+    "article_id": "2367088907f51c5e",
+    "article_title": "Eloro Resources Ltd. Intersects the Longest Zinc Interval to Date at its Iska Iska Project, Potos\u00ed Department, Bolivia with 456 Metres Grading 1.72% Zn including 190.5m grading 2.35% Zn in Hole DSB-88",
+    "summary": "Eloro Resources Ltd. achieved a milestone at its Iska Iska Project in Bolivia by intersecting the longest zinc interval to date. The drilling revealed a 456-meter section grading at 1.72% zinc, with a notable portion of 190.5 meters grading at 2.35% zinc in Hole DSB-88. This discovery was made during underground diamond drilling that commenced in September 2020 from the Huayra Kasa underground workings. Eloro announced the significant breccia pipe discovery on November 18, 2020.",
+    "summary_length": 483,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T17:02:19.906371",
+    "source": "Financial Post",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 2.257
+    },
+    "content_hash": "0affa2bd8a37fc2c0b32a3cc91bc39b2"
+  },
+  "created_at": "2025-10-10T17:02:31.288519",
+  "expires_at": "2025-10-11T17:02:31.288519",
+  "ttl_hours": 24
+}

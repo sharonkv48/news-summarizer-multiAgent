@@ -1,0 +1,22 @@
+{
+  "key": "summary_3fe0834c7a434296",
+  "category": "summaries",
+  "value": {
+    "article_id": "3fe0834c7a434296",
+    "article_title": "Taking Too Much Tylenol Has Proven Risks. Trump Didn\u2019t Talk About Those.",
+    "summary": "Experts stress that Tylenol is safe when used correctly and that the risk of overdose among acetaminophen users is minimal. The article highlights the importance of following recommended dosage guidelines to avoid potential risks associated with taking too much Tylenol. It also points out that despite the proven risks of excessive Tylenol consumption, this topic was not addressed by Trump.",
+    "summary_length": 392,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:52:11.117007",
+    "source": "Rss",
+    "content_analysis": {
+      "original_length": 140,
+      "compression_ratio": 2.8
+    },
+    "content_hash": "5b111723d7cad3416459926632f4b632"
+  },
+  "created_at": "2025-10-10T16:52:13.215671",
+  "expires_at": "2025-10-11T16:52:13.215671",
+  "ttl_hours": 24
+}

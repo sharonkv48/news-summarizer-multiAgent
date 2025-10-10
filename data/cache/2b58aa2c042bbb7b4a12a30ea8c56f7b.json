@@ -1,0 +1,22 @@
+{
+  "key": "summary_d216c5f3e2dada82",
+  "category": "summaries",
+  "value": {
+    "article_id": "d216c5f3e2dada82",
+    "article_title": "Online event \"Transforming Medical Data Workflows with Agentic AI, n8n, RAG & Graphs\", 22 October",
+    "summary": "An online event titled \"Transforming Medical Data Workflows with Agentic AI, n8n, RAG & Graphs\" will take place on October 22. The event will focus on the role of intelligent automation in healthcare data management, showcasing how Agentic AI, n8n, Retrieval-Augmented Generation (RAG), and Knowledge Graphs can collaborate in this domain. The session aims to explore the potential of these technologies working together to enhance medical data workflows.",
+    "summary_length": 455,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T18:48:41.875722",
+    "source": "Dou.ua",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 2.136
+    },
+    "content_hash": "84eccd78d6e31888d567bf0bff58ad9a"
+  },
+  "created_at": "2025-10-10T18:48:49.609153",
+  "expires_at": "2025-10-11T18:48:49.609153",
+  "ttl_hours": 24
+}

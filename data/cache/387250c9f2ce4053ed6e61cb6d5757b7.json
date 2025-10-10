@@ -1,0 +1,22 @@
+{
+  "key": "summary_1ae609833fb4b5ee",
+  "category": "summaries",
+  "value": {
+    "article_id": "1ae609833fb4b5ee",
+    "article_title": "Global Military Drone Market Projected to Reach $30 Billion By 2035 Generating Rising Revenue Opportunity for Manufacturers",
+    "summary": "MarketNewsUpdatesNews Commentary NEW YORK, Oct. 09, 2025 (GLOBE NEWSWIRE) -- Due to a number of important factors, the global military drone market is expanding significantly....",
+    "summary_length": 178,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T18:18:15.948659",
+    "source": "GlobeNewswire",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 0.832
+    },
+    "content_hash": "e9b6cf45476fb46b6c76afe3ae2df2dd"
+  },
+  "created_at": "2025-10-10T18:18:44.281095",
+  "expires_at": "2025-10-11T18:18:44.281095",
+  "ttl_hours": 24
+}

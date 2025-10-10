@@ -1,0 +1,22 @@
+{
+  "key": "summary_504487ac68b4aa4d",
+  "category": "summaries",
+  "value": {
+    "article_id": "504487ac68b4aa4d",
+    "article_title": "A Hike to Crazy Horse Stirs Patriotism and Doubt",
+    "summary": "Thousands of people participated in a biannual hike to a South Dakota mountaintop where a sculpture of the Lakota chief Crazy Horse has been under construction for 77 years. The event stirred feelings of patriotism and doubt among attendees.",
+    "summary_length": 241,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:55:04.338227",
+    "source": "Rss",
+    "content_analysis": {
+      "original_length": 144,
+      "compression_ratio": 1.674
+    },
+    "content_hash": "a4fbf9e3abe4cd22f9cf13f908471373"
+  },
+  "created_at": "2025-10-10T16:55:08.016548",
+  "expires_at": "2025-10-11T16:55:08.016548",
+  "ttl_hours": 24
+}

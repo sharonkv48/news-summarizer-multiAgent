@@ -1,0 +1,22 @@
+{
+  "key": "summary_d0a821305817b4d6",
+  "category": "summaries",
+  "value": {
+    "article_id": "d0a821305817b4d6",
+    "article_title": "Blue Jays beat Yankees 5-2 in Game 4 to reach first ALCS since 2016 - AP News",
+    "summary": "The Toronto Blue Jays defeated the New York Yankees 5-2 in Game 4, advancing to the American League Championship Series for the first time since 2016. Toronto's manager, John Schneider, celebrated the victory at Yankee Stadium.",
+    "summary_length": 227,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:23:16.121704",
+    "source": "Associated Press",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.066
+    },
+    "content_hash": "18f95902a2f5610fbcbc601c377aae54"
+  },
+  "created_at": "2025-10-10T16:23:18.094496",
+  "expires_at": "2025-10-11T16:23:18.094496",
+  "ttl_hours": 24
+}

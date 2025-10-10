@@ -1,0 +1,22 @@
+{
+  "key": "summary_6ad706564582e5bc",
+  "category": "summaries",
+  "value": {
+    "article_id": "6ad706564582e5bc",
+    "article_title": "Riding the Wild Wave of Crypto Coverage",
+    "summary": "Sam Bankman-Fried, a prominent figure in the cryptocurrency world, was convicted in 2023 on seven counts of fraud and conspiracy. This comes after his active involvement in the industry and participation in cryptocurrency conferences in 2022.",
+    "summary_length": 242,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:55:05.955661",
+    "source": "Rss",
+    "content_analysis": {
+      "original_length": 130,
+      "compression_ratio": 1.862
+    },
+    "content_hash": "5bc2717ececb558392b0877db72308e2"
+  },
+  "created_at": "2025-10-10T16:55:08.051686",
+  "expires_at": "2025-10-11T16:55:08.051686",
+  "ttl_hours": 24
+}

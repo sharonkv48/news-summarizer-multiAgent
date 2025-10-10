@@ -1,0 +1,22 @@
+{
+  "key": "summary_c270c7541c1edc15",
+  "category": "summaries",
+  "value": {
+    "article_id": "c270c7541c1edc15",
+    "article_title": "60 Degrees Pharmaceuticals Unveils Name of Chronic Babesiosis Clinical Trial: B-FREE Chronic Babesiosis Study",
+    "summary": "60 Degrees Pharmaceuticals has revealed the name of its chronic babesiosis clinical trial as the B-FREE Chronic Babesiosis Study. The company involved patients with chronic babesiosis in a national naming contest through social media. As part of the initiative, a $5,000 donation from the company was divided between ILADEF and GLA organizations.",
+    "summary_length": 346,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T17:02:18.572930",
+    "source": "GlobeNewswire",
+    "content_analysis": {
+      "original_length": 215,
+      "compression_ratio": 1.609
+    },
+    "content_hash": "7e2e7d22a12579f74fe86d6bb50cfc0d"
+  },
+  "created_at": "2025-10-10T17:02:31.253751",
+  "expires_at": "2025-10-11T17:02:31.253751",
+  "ttl_hours": 24
+}

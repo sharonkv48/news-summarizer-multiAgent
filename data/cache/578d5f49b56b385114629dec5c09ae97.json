@@ -1,0 +1,22 @@
+{
+  "key": "summary_1ca3f6517e2be1e2",
+  "category": "summaries",
+  "value": {
+    "article_id": "1ca3f6517e2be1e2",
+    "article_title": "Kelly Lee Owens announces forthcoming EP, KELLY",
+    "summary": "Music artist Kelly Lee Owens has revealed details about her upcoming EP titled \"KELLY.\" She describes the EP as focusing on the physical experiences and sounds found in clubs and music events. Owens emphasizes the visceral nature of the music and her attraction to edgy sounds. The EP is expected to offer a unique and immersive sonic experience for listeners.",
+    "summary_length": 360,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:41:57.133340",
+    "source": "Thelineofbestfit.com",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.69
+    },
+    "content_hash": "328607c2df7b61766e1204c689e653f5"
+  },
+  "created_at": "2025-10-10T16:41:59.107599",
+  "expires_at": "2025-10-11T16:41:59.107599",
+  "ttl_hours": 24
+}

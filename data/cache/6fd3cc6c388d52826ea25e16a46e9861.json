@@ -1,0 +1,22 @@
+{
+  "key": "summary_f4853d1f8aa29f8d",
+  "category": "summaries",
+  "value": {
+    "article_id": "f4853d1f8aa29f8d",
+    "article_title": "Bittensor\u2019s Decentralized AI Studio, Yuma, Launches Asset Management Arm",
+    "summary": "Yuma, a decentralized AI (deAI) network accelerator by Barry Silbert, has launched Yuman Asset Management to enable institutional asset management within the Bittensor ecosystem.",
+    "summary_length": 178,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T18:56:25.546590",
+    "source": "Biztoc.com",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 0.836
+    },
+    "content_hash": "6d0a3bce3abf3a30b8898336c8bf656d"
+  },
+  "created_at": "2025-10-10T18:56:38.388176",
+  "expires_at": "2025-10-11T18:56:38.388176",
+  "ttl_hours": 24
+}

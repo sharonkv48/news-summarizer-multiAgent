@@ -1,0 +1,22 @@
+{
+  "key": "summary_770f3853e50f22c5",
+  "category": "summaries",
+  "value": {
+    "article_id": "770f3853e50f22c5",
+    "article_title": "Doctors Are Begging People To Take \"Menorexia\" Seriously, So Here's Everything You Need To Know About This Major Health Issue",
+    "summary": "Doctors are urging people to take \"menorexia\" seriously, as 28.8 million Americans are expected to be diagnosed with an eating disorder in their lifetime, with women being at higher risk. Menorexia refers to anorexia in men, a serious health issue that needs attention.",
+    "summary_length": 269,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T16:52:07.608505",
+    "source": "Buzzfeed",
+    "content_analysis": {
+      "original_length": 212,
+      "compression_ratio": 1.269
+    },
+    "content_hash": "35b2877bbde25c0f0534e25cef9cd9e2"
+  },
+  "created_at": "2025-10-10T16:52:13.100059",
+  "expires_at": "2025-10-11T16:52:13.100059",
+  "ttl_hours": 24
+}

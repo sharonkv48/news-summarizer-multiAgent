@@ -1,0 +1,22 @@
+{
+  "key": "summary_5e12579a3b48332d",
+  "category": "summaries",
+  "value": {
+    "article_id": "5e12579a3b48332d",
+    "article_title": "It\u2019s time for game developers to bring back the cheat code",
+    "summary": "Game developers are considering bringing back cheat codes to allow players to customize their gaming experience. Square Enix recently announced new \"streamlined progression\" features for Final Fantasy VII Remake Intergrade, including options for infinite health, magic, money, quicker leveling, and more. While some criticized this as a \"cheat mode,\" director Naoki Hamaguchi defended it, emphasizing player choice in interacting with content. The move reflects a trend towards giving players more control over their gameplay experiences, reminiscent of the era when cheat codes were popular.",
+    "summary_length": 592,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T18:56:38.163731",
+    "source": "Feeds",
+    "content_analysis": {
+      "original_length": 1667,
+      "compression_ratio": 0.355
+    },
+    "content_hash": "15cef5f2519b3e215973e9c5fe1626a2"
+  },
+  "created_at": "2025-10-10T18:56:38.695452",
+  "expires_at": "2025-10-11T18:56:38.695452",
+  "ttl_hours": 24
+}
