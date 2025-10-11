@@ -1,0 +1,23 @@
+{
+  "key": "summary_06b722e21301469e",
+  "category": "summaries",
+  "value": {
+    "article_id": "06b722e21301469e",
+    "article_title": "Shields Premiere New Single & Music Video \"Wolfskin\" From Upcoming New Album \"Death & Connection\"",
+    "summary": "British metalcore band Shields has announced the release of their new album, \"Death & Connection,\" set to debut on January 30th. The band has also premiered a new single and music video titled \"Wolfskin.\"",
+    "summary_length": 204,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T13:07:48.816261",
+    "source_url": "http://www.metalunderground.com/news/details.cfm?newsid=160215",
+    "original_source": "Metalunderground.com",
+    "content_analysis": {
+      "original_length": 202,
+      "compression_ratio": 1.00990099009901
+    },
+    "content_hash": "e0c80caeab52f84648921cc7af0bebce"
+  },
+  "created_at": "2025-10-11T13:07:49.006262",
+  "expires_at": "2025-10-12T13:07:49.006262",
+  "ttl_hours": 24
+}

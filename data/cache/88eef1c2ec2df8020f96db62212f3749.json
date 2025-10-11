@@ -1,0 +1,23 @@
+{
+  "key": "summary_75d41a5d44a4280b",
+  "category": "summaries",
+  "value": {
+    "article_id": "75d41a5d44a4280b",
+    "article_title": "Cough syrup deaths: SC rejects PIL seeking CBI probe, nationwide drug safety review",
+    "summary": "The Supreme Court of India has dismissed a Public Interest Litigation (PIL) requesting a Central Bureau of Investigation (CBI) probe and a nationwide review of drug safety following deaths linked to Coldrif cough syrup. The syrup has been associated with the deaths of 17 children. Nilesh Suryavanshi, a 32-year-old father whose child is hospitalized due to the syrup, was involved in the case.",
+    "summary_length": 394,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T15:06:24.219327",
+    "source_url": "https://www.thehindubusinessline.com/news/cough-syrup-deaths-sc-rejects-pil-seeking-cbi-probe-nationwide-drug-safety-review/article70147076.ece",
+    "original_source": "BusinessLine",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.841121495327103
+    },
+    "content_hash": "19193c6ef31c135682b9943937aed668"
+  },
+  "created_at": "2025-10-11T15:06:32.786524",
+  "expires_at": "2025-10-12T15:06:32.786524",
+  "ttl_hours": 24
+}

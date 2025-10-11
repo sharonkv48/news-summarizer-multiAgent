@@ -4,20 +4,20 @@
   "value": {
     "article_id": "ae00298fe543bfa6",
     "article_title": "PIX: England rout Wales; Denmark batter Belarus",
-    "summary": "England defeated Wales in a friendly match at Wembley on Thursday, with Morgan Rogers scoring England's first goal. The match ended with a significant victory for England.",
-    "summary_length": 171,
+    "summary": "England defeated Wales in a friendly match at Wembley with a significant victory. Morgan Rogers scored England's first goal in the match. The game showcased a dominant performance by England against a struggling Wales team.",
+    "summary_length": 223,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-11T10:12:09.682437",
+    "generated_at": "2025-10-11T14:16:12.995152",
     "source_url": "https://www.rediff.com/sports/report/football-friendlies-england-rout-wales-denmark-batter-belarus/20251010.htm",
     "original_source": "Rediff.com",
     "content_analysis": {
       "original_length": 213,
-      "compression_ratio": 0.8028169014084507
+      "compression_ratio": 1.0469483568075117
     },
     "content_hash": "fdf74ecaeb4ec0e4ec8c4a82024a3ee0"
   },
-  "created_at": "2025-10-11T10:12:09.865662",
-  "expires_at": "2025-10-12T10:12:09.865662",
+  "created_at": "2025-10-11T14:16:13.131369",
+  "expires_at": "2025-10-12T14:16:13.131369",
   "ttl_hours": 24
 }

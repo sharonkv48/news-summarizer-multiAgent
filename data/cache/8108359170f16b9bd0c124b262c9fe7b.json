@@ -1,0 +1,23 @@
+{
+  "key": "summary_c58523454b4bec2b",
+  "category": "summaries",
+  "value": {
+    "article_id": "c58523454b4bec2b",
+    "article_title": "Trump floats dropping Spain from NATO alliance",
+    "summary": "U.S. President Donald Trump proposed the idea of removing Spain from the NATO alliance due to concerns about the country's low military spending. The suggestion was made on Thursday, raising questions about Spain's commitment to NATO's defense goals. Trump's statement highlights ongoing tensions within the alliance regarding member countries meeting their defense spending obligations.",
+    "summary_length": 387,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T15:06:19.467153",
+    "source_url": "https://economictimes.indiatimes.com/news/defence/trump-floats-dropping-spain-from-nato-alliance/articleshow/124446599.cms",
+    "original_source": "The Times of India",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.808411214953271
+    },
+    "content_hash": "9509bd3ad28445e3bd71ac3d80be1f1f"
+  },
+  "created_at": "2025-10-11T15:06:32.695516",
+  "expires_at": "2025-10-12T15:06:32.695516",
+  "ttl_hours": 24
+}

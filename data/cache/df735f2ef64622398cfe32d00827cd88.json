@@ -1,0 +1,50 @@
+{
+  "key": "articles_health_20251011",
+  "category": "news_articles",
+  "value": [
+    {
+      "title": "Could ketamine help first responders with depression, PTSD? The largely unregulated treatment faces hurdles. - CBS News",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way.",
+      "source": "Slashdot.org",
+      "url": "https://slashdot.org/firehose.pl?op=view&amp;id=179741148",
+      "published_at": "2025-10-10T09:12:10Z",
+      "category": "health",
+      "author": "feedfeeder",
+      "image_url": null,
+      "language": "en"
+    },
+    {
+      "title": "Trump Cuts a Deal With AstraZeneca to Lower Drug Prices",
+      "content": "President Trump, with Pascal Soriot, the chief executive of AstraZeneca behind him, as he announced a drug pricing deal with the company.",
+      "source": "Rss",
+      "url": "https://www.nytimes.com/2025/10/10/health/trump-drug-prices-astrazeneca.html",
+      "published_at": "Sat, 11 Oct 2025 00:24:13 +0000",
+      "category": "health",
+      "author": "Rebecca Robbins and Margot Sanger-Katz",
+      "language": "en"
+    },
+    {
+      "title": "Chinese Surgeons Perform First Pig-to-Human Liver Transplant",
+      "content": "Chinese surgeons at Xijing Hospital of the Air Force Medical University transplanting a genetically modified pig kidney into a brain-dead recipient last year.",
+      "source": "Rss",
+      "url": "https://www.nytimes.com/2025/10/09/health/chinese-surgeons-first-pig-human-liver-transplant.html",
+      "published_at": "Thu, 09 Oct 2025 04:01:27 +0000",
+      "category": "health",
+      "author": "Roni Caryn Rabin",
+      "language": "en"
+    },
+    {
+      "title": "He Was Expected to Get Alzheimer\u2019s 25 Years Ago. Why Hasn\u2019t He?",
+      "content": "Scientists are searching for the secret in Doug Whitney\u2019s biology that has protected him from dementia, hoping it could lead to ways to treat or prevent Alzheimer\u2019s for many other people.",
+      "source": "Rss",
+      "url": "https://www.nytimes.com/2025/10/07/health/alzheimers-gene-mutation.html",
+      "published_at": "Tue, 07 Oct 2025 15:05:11 +0000",
+      "category": "health",
+      "author": "Pam Belluck and M. Scott Brauer",
+      "language": "en"
+    }
+  ],
+  "created_at": "2025-10-11T14:47:11.219720",
+  "expires_at": "2025-10-11T20:47:11.219720",
+  "ttl_hours": 6
+}

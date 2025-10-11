@@ -1,0 +1,23 @@
+{
+  "key": "summary_c35e3564ced2fee3",
+  "category": "summaries",
+  "value": {
+    "article_id": "c35e3564ced2fee3",
+    "article_title": "'People are very afraid,' says missionary after Syrian election sparks violence in Aleppo",
+    "summary": "Following Syria's first parliamentary election since Bashar al-Assad's fall, violence has surged in Aleppo, causing fear among the population. Father Hugo Alaniz, a missionary, expressed concerns about the situation. The election has sparked unrest and raised tensions in the region.",
+    "summary_length": 283,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T15:06:25.177851",
+    "source_url": "https://www.christiantoday.com/news/people-are-very-afraid-says-missionary-after-syrian-election-sparks-violence-in-aleppo",
+    "original_source": "Christiantoday.com",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.3286384976525822
+    },
+    "content_hash": "44d6553a8c3974bd0ee70f19d8c86a65"
+  },
+  "created_at": "2025-10-11T15:06:32.821546",
+  "expires_at": "2025-10-12T15:06:32.821546",
+  "ttl_hours": 24
+}

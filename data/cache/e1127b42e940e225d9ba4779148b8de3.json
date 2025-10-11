@@ -4,20 +4,20 @@
   "value": {
     "article_id": "e6cc47ed0721ab64",
     "article_title": "Putin OKs plan to turn Russian spacecraft into flying billboards",
-    "summary": "Russian President Vladimir Putin has approved a plan to use Russian spacecraft as flying billboards amidst challenges facing the country's civilian space program. Russia has reduced Soyuz crew missions to the International Space Station and struggles to replace the aging Soyuz spacecraft. The country's space partnerships have suffered due to the fallout from the invasion of Ukraine in February 2022. Russia's focus in space activities appears to be shifting towards military programs like anti-satellite weapons, as the United States and China increase their space missions while Russia's launch cadence declines.",
-    "summary_length": 616,
+    "summary": "Russian President Vladimir Putin has approved a plan to use Russian spacecraft as flying billboards amid challenges facing the country's civilian space program. Russia has reduced Soyuz crew missions to the International Space Station and struggles to replace the aging Soyuz spacecraft. The country's space partnerships have suffered due to the fallout from the invasion of Ukraine in February 2022. Russia's focus in space activities appears to be shifting towards military programs, such as anti-satellite weapons, as its global market access diminishes.",
+    "summary_length": 557,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-11T10:16:38.750642",
+    "generated_at": "2025-10-11T15:02:30.134065",
     "source_url": "https://arstechnica.com/space/2025/10/putin-oks-plan-to-turn-russian-spacecraft-into-flying-billboards/",
     "original_source": "Feeds",
     "content_analysis": {
       "original_length": 792,
-      "compression_ratio": 0.7777777777777778
+      "compression_ratio": 0.7032828282828283
     },
     "content_hash": "8af8d9d63a9f81b437e64e863f916de5"
   },
-  "created_at": "2025-10-11T10:16:40.125961",
-  "expires_at": "2025-10-12T10:16:40.125961",
+  "created_at": "2025-10-11T15:02:32.204261",
+  "expires_at": "2025-10-12T15:02:32.204261",
   "ttl_hours": 24
 }

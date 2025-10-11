@@ -1,0 +1,23 @@
+{
+  "key": "summary_7ac1ced3d9347d2a",
+  "category": "summaries",
+  "value": {
+    "article_id": "7ac1ced3d9347d2a",
+    "article_title": "Macron to meet with party leaders as deadline to name new PM nears",
+    "summary": "French President Macron is set to meet with party leaders as the deadline to appoint a new Prime Minister approaches. The crisis unfolded when Prime Minister Lecornu resigned only 14 hours after announcing his new government. Despite his resignation, Lecornu, a close ally of Macron, has agreed to continue serving as Prime Minister for the time being.",
+    "summary_length": 352,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T15:06:18.406396",
+    "source_url": "https://www.politico.eu/article/emmanuel-macron-invitation-party-leaders-last-minute-talks-new-french-pm-deadline/",
+    "original_source": "POLITICO.eu",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.6525821596244132
+    },
+    "content_hash": "bfec00f14dedf48d6fd66b92a1fcbac8"
+  },
+  "created_at": "2025-10-11T15:06:32.632569",
+  "expires_at": "2025-10-12T15:06:32.632569",
+  "ttl_hours": 24
+}

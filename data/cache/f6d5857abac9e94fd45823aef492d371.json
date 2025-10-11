@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_ae00298fe543bfa6",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "ae00298fe543bfa6",
+    "article_title": "PIX: England rout Wales; Denmark batter Belarus",
+    "analysis_text": "1. **Political Leaning Assessment**: \n   - **Assessment**: Unknown\n   - **Confidence Level**: High\n   - **Rationale**: The content provided focuses solely on sports results and does not touch upon any political issues, ideologies, or policies. Therefore, it is not possible to determine any political leaning from the text provided.\n\n2. **Sentiment Analysis**:\n   - **Assessment**: Positive\n   - **Examples**: The use of words like \"rout,\" \"batter,\" \"dominated,\" and \"impressive wins\" conveys a positive sentiment towards the performance of England and Denmark in their respective matches. These terms suggest a strong and favorable outcome for both teams.\n\n3. **Factuality Score and Evidence Quality Assessment**:\n   - **Assessment**: Medium\n   - **Rationale**: The text provides specific information about the events, such as the location of the match (Wembley), the name of a scorer (Morgan Rogers), and the outcomes of the games. However, it lacks detailed statistics, sources, or quotes that could provide a deeper verification of the claims.\n\n4. **Specific Bias Indicators Found in the Text**:\n   - **Emotional or Loaded Language**: Terms like \"rout\" and \"batter\" are emotionally charged and enhance the perception of a very one-sided match.\n   - **One-sided Presentation**: The report focuses only on the success of England and Denmark, without any mention of the performance or perspective of Wales or Belarus.\n   - **Selective Reporting or Omissions**: The text omits any negative aspects or challenges faced by the winning teams, focusing solely on their victories.\n   - **Framing that Favors One Perspective**: The framing of the report glorifies the victories of England and Denmark, potentially leading to a skewed perception of the matches.\n\n5. **Overall Objectivity Assessment**:\n   - **Assessment**: The report is somewhat subjective due to the use of positive, emotionally charged language and the one-sided presentation of the events. While it does provide factual information about the outcomes of the matches, the selective reporting and framing could influence the reader's perception, leaning more towards a celebratory narrative rather than a neutral, balanced report.",
+    "priority": "high",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-11T14:16:32.794889",
+    "political_leaning": "center",
+    "sentiment": "positive",
+    "factuality_score": 0.8,
+    "bias_confidence": "high",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "656713ad6038cbb64451b30c7913f5ca"
+  },
+  "created_at": "2025-10-11T14:17:37.449060",
+  "expires_at": "2025-10-13T14:17:37.449060",
+  "ttl_hours": 48
+}

@@ -4,20 +4,20 @@
   "value": {
     "article_id": "da583a1b9650863e",
     "article_title": "Trump admin fires more health employees amid government shutdown",
-    "summary": "The Trump administration has initiated a mass reduction in force, leading to termination notifications for an unknown number of federal health employees, which experts believe may be illegal. Since Trump took office, the Department of Health and Human Services has seen significant workforce reductions, with 10,000 employees pushed out through various means. The current government shutdown, centered on a dispute over Affordable Care Act tax credits, has resulted in over 32,000 HHS employees being furloughed. HHS Communications Director Andrew Nixon confirmed that employees from multiple divisions have received termination notices.",
-    "summary_length": 637,
+    "summary": "The Trump administration has initiated a mass reduction in force, leading to termination notifications for an unknown number of federal health employees, a move deemed likely illegal by senior officials and federal employment lawyers. Since Trump took office, the Department of Health and Human Services has seen significant workforce reductions, with 10,000 employees pushed out earlier in the year and an additional 10,000 laid off, decreasing the HHS workforce from 82,000 to 62,000. The current government shutdown, centered on a dispute over Affordable Care Act tax credits, has resulted in over 32,000 HHS employees being furloughed. HHS Communications Director Andrew Nixon confirmed that employees from various divisions have received termination notices.",
+    "summary_length": 763,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-11T10:16:37.520666",
+    "generated_at": "2025-10-11T15:02:28.873568",
     "source_url": "https://arstechnica.com/health/2025/10/more-federal-health-employees-axed-amid-shutdown-linked-terminations/",
     "original_source": "Feeds",
     "content_analysis": {
       "original_length": 945,
-      "compression_ratio": 0.674074074074074
+      "compression_ratio": 0.8074074074074075
     },
     "content_hash": "530454cbb49de05e30dd2ee3554e60a2"
   },
-  "created_at": "2025-10-11T10:16:40.108794",
-  "expires_at": "2025-10-12T10:16:40.108794",
+  "created_at": "2025-10-11T15:02:32.107865",
+  "expires_at": "2025-10-12T15:02:32.107865",
   "ttl_hours": 24
 }

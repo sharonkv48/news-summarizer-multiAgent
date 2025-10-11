@@ -4,20 +4,20 @@
   "value": {
     "article_id": "aa0117176a5c336a",
     "article_title": "AI adoption to drive next phase of growth for IT services: Ajay Bagga",
-    "summary": "Market strategist Ajay Bagga predicts a rebound for Indian IT services companies in FY26, attributing it to global macro trends and increased adoption of artificial intelligence (AI). Bagga shared his insights with ET Now, highlighting AI as a key driver for the industry's growth in the upcoming fiscal year.",
-    "summary_length": 309,
+    "summary": "Market strategist Ajay Bagga predicts a rebound for Indian IT services companies in FY26, attributing it to global macro trends and increasing adoption of artificial intelligence (AI). Bagga made these comments during an interview with ET Now.",
+    "summary_length": 243,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-11T10:16:31.163755",
+    "generated_at": "2025-10-11T15:02:23.347714",
     "source_url": "https://economictimes.indiatimes.com/markets/expert-view/ai-adoption-to-drive-next-phase-of-growth-for-it-services-ajay-bagga/articleshow/124444387.cms",
     "original_source": "The Times of India",
     "content_analysis": {
       "original_length": 214,
-      "compression_ratio": 1.4439252336448598
+      "compression_ratio": 1.1355140186915889
     },
     "content_hash": "b734f8fbe8a76fbebf10c0c4c94e87d9"
   },
-  "created_at": "2025-10-11T10:16:39.969951",
-  "expires_at": "2025-10-12T10:16:39.969951",
+  "created_at": "2025-10-11T15:02:31.996048",
+  "expires_at": "2025-10-12T15:02:31.996048",
   "ttl_hours": 24
 }

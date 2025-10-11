@@ -1,0 +1,23 @@
+{
+  "key": "summary_4a5cd49c098e05cc",
+  "category": "summaries",
+  "value": {
+    "article_id": "4a5cd49c098e05cc",
+    "article_title": "I'm a music major. Here's how it helped me land an internship at BCG",
+    "summary": "Grant Hill, a 22-year-old junior at Brigham Young University majoring in music and economics, secured an internship at BCG for the summer of 2026. Hill's unique combination of music and economics studies played a crucial role in helping him land the internship opportunity.",
+    "summary_length": 273,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T14:59:52.709578",
+    "source_url": "https://biztoc.com/x/2866f725cdafec2f",
+    "original_source": "Biztoc.com",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.2816901408450705
+    },
+    "content_hash": "726c4dd8fe616df183691be530c1abbe"
+  },
+  "created_at": "2025-10-11T14:59:54.987751",
+  "expires_at": "2025-10-12T14:59:54.987751",
+  "ttl_hours": 24
+}

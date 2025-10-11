@@ -1,0 +1,23 @@
+{
+  "key": "summary_9540dc1459cac73f",
+  "category": "summaries",
+  "value": {
+    "article_id": "9540dc1459cac73f",
+    "article_title": "Yu Menglong death case: Chinese actress Sun Lin demands \u2018justice\u2019 for Alan Yu in social media post, then deletes it; here\u2019s why and what she says in her post",
+    "summary": "Chinese actress Sun Lin demanded justice for Alan Yu, who died after falling from a building, in a social media post that she later deleted. The circumstances surrounding Yu Menglong's death remain unclear a month later. Authorities have not provided a definitive explanation. Sun Lin's post expressed frustration over the lack of transparency in the case. The actress did not elaborate on the reasons for deleting the post. The incident has sparked public interest and concern over the mysterious circumstances of Yu Menglong's death.",
+    "summary_length": 535,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T14:59:53.958435",
+    "source_url": "https://economictimes.indiatimes.com/news/international/us/yu-menglong-death-case-chinese-actress-sun-lin-demands-justice-for-alan-yu-in-social-media-post-then-deletes-it-heres-why-and-what-she-says-in-her-post/articleshow/124449161.cms",
+    "original_source": "The Times of India",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 2.5
+    },
+    "content_hash": "434d9dcd00a12f8401459af67123aab8"
+  },
+  "created_at": "2025-10-11T14:59:55.019534",
+  "expires_at": "2025-10-12T14:59:55.019534",
+  "ttl_hours": 24
+}

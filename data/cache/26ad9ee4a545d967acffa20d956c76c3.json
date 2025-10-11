@@ -1,0 +1,23 @@
+{
+  "key": "summary_47a1bcf299bf6f6d",
+  "category": "summaries",
+  "value": {
+    "article_id": "47a1bcf299bf6f6d",
+    "article_title": "Magic the Gathering x Teenage Mutant Ninja Turtles Coming in 2026",
+    "summary": "Magic the Gathering and Teenage Mutant Ninja Turtles will collaborate on a project set to launch in 2026. This partnership will bring together the iconic card game and beloved comic book characters. The collaboration is anticipated to excite fans of both franchises.",
+    "summary_length": 266,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T14:59:51.833280",
+    "source_url": "https://toynewsi.com/278-60223",
+    "original_source": "Toynewsi.com",
+    "content_analysis": {
+      "original_length": 212,
+      "compression_ratio": 1.2547169811320755
+    },
+    "content_hash": "f0d8fd6ad3b0e22fed38fc23257d8d7a"
+  },
+  "created_at": "2025-10-11T14:59:54.940179",
+  "expires_at": "2025-10-12T14:59:54.940179",
+  "ttl_hours": 24
+}

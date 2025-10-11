@@ -4,10 +4,10 @@
   "value": {
     "article_id": "89e715fc388fe75a",
     "article_title": "Chinese Surgeons Perform First Pig-to-Human Liver Transplant",
-    "analysis_text": "1. **Political Leaning Assessment**: \n   - **Assessment**: Unknown\n   - **Confidence Level**: High\n   - **Rationale**: The content focuses on a medical advancement and does not discuss political issues, ideologies, or policies. There are no indicators of a political agenda or bias towards any political spectrum.\n\n2. **Sentiment Analysis**:\n   - **Assessment**: Positive\n   - **Specific Examples**: The use of phrases like \"groundbreaking procedure\" and \"significant advancement\" contribute to a positive tone. The text highlights the potential benefits of the medical procedure, suggesting optimism about its impact on organ transplantation.\n\n3. **Factuality Score and Evidence Quality Assessment**:\n   - **Assessment**: Medium\n   - **Rationale**: The article mentions specific details such as the location (Xijing Hospital of the Air Force Medical University) and the type of medical procedure (pig-to-human liver transplant). However, it lacks direct sources, specific data about the procedure, or quotes from experts involved in the transplant. The mention of a \"previous successful transplant\" without specific details or references also limits the ability to verify all claims independently.\n\n4. **Specific Bias Indicators Found in the Text**:\n   - **Indicators**: \n     - **Selective Reporting**: The article focuses only on the positive outcomes and potential of the procedure without discussing any risks, ethical concerns, or failures related to xenotransplantation.\n     - **Framing**: The text frames the medical advancement solely in a positive light, potentially leading readers to have an overly optimistic view of the procedure\u2019s current success and future potential.\n\n5. **Overall Objectivity Assessment**:\n   - **Assessment**: Moderately Objective\n   - **Rationale**: The article provides factual information about a medical advancement but does so with a positive framing that lacks a balanced discussion of possible risks or challenges. The absence of direct sources or a broader range of perspectives on the topic slightly diminishes its objectivity. However, it does not employ emotionally charged language or overtly manipulative rhetoric, which helps maintain a degree of neutrality in the presentation.",
-    "priority": "high",
+    "analysis_text": "1. **Political Leaning Assessment:**\n   - **Assessment:** Unknown\n   - **Confidence Level:** High\n   - **Rationale:** The content provided focuses solely on a medical procedure and does not delve into any political issues, ideologies, or policies. It lacks any mention of political figures, institutions, or implications that could suggest a leaning towards any political spectrum.\n\n2. **Sentiment Analysis:**\n   - **Assessment:** Neutral\n   - **Examples:** The text is purely factual, stating that \"Chinese surgeons at Xijing Hospital of the Air Force Medical University transplanting a genetically modified pig kidney into a brain-dead recipient last year.\" There is no use of positive or negative language that conveys emotions or opinions about the event.\n\n3. **Factuality Score and Evidence Quality Assessment:**\n   - **Assessment:** Medium\n   - **Rationale:** The statement mentions a specific event (transplantation of a genetically modified pig kidney) and identifies the institution involved (Xijing Hospital of the Air Force Medical University). However, it lacks details such as the date of the event, the names of the surgeons, or outcomes of the transplant, which are necessary to verify the claim fully.\n\n4. **Specific Bias Indicators Found in the Text:**\n   - **Indicators:** None\n   - **Explanation:** The text does not exhibit emotional or loaded language, one-sided presentation, selective reporting, or framing that favors one perspective. It simply reports on a medical procedure without any evident bias.\n\n5. **Overall Objectivity Assessment:**\n   - **Assessment:** Objective\n   - **Rationale:** The content is straightforward and factual, providing information about a medical procedure without any subjective commentary or biased framing. It sticks to reporting an event without attempting to manipulate the reader\u2019s perception.\n\nIn conclusion, the news content provided is objective, with a neutral sentiment and a medium level of factuality due to some missing details for full verification. There is no discernible political leaning or bias in the text.",
+    "priority": "medium",
     "model_used": "gpt-4",
-    "analyzed_at": "2025-10-10T20:51:25.886996",
+    "analyzed_at": "2025-10-11T14:47:46.751096",
     "political_leaning": "center",
     "sentiment": "positive",
     "factuality_score": 0.8,
@@ -15,9 +15,9 @@
     "bias_indicators": [],
     "key_findings": [],
     "analysis_quality": "medium",
-    "content_hash": "ddaebc14676ea3d8b64348b83bab6472"
+    "content_hash": "b725d07700f50047fa1c674e93dc22f3"
   },
-  "created_at": "2025-10-10T20:53:01.690101",
-  "expires_at": "2025-10-12T20:53:01.690101",
+  "created_at": "2025-10-11T14:47:46.804159",
+  "expires_at": "2025-10-13T14:47:46.804159",
   "ttl_hours": 48
 }

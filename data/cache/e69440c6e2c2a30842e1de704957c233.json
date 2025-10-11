@@ -1,0 +1,23 @@
+{
+  "key": "summary_662d2a008c6d7193",
+  "category": "summaries",
+  "value": {
+    "article_id": "662d2a008c6d7193",
+    "article_title": "Could ketamine help first responders with depression, PTSD? The largely unregulated treatment faces hurdles. - CBS News",
+    "summary": "Ketamine is being explored as a potential treatment for depression and PTSD among first responders. However, the largely unregulated use of ketamine poses challenges. Studies suggest that ketamine may offer rapid relief for these mental health conditions, but concerns about its long-term effects and misuse remain. The drug is currently approved for anesthesia and pain relief, not for mental health disorders. Despite its promise, the use of ketamine for depression and PTSD faces regulatory and ethical hurdles that need to be addressed.",
+    "summary_length": 540,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T14:47:13.718965",
+    "source_url": "https://slashdot.org/firehose.pl?op=view&amp;id=179741148",
+    "original_source": "Slashdot.org",
+    "content_analysis": {
+      "original_length": 116,
+      "compression_ratio": 4.655172413793103
+    },
+    "content_hash": "4596a2aa3c764e224b0fc36310391a2c"
+  },
+  "created_at": "2025-10-11T14:47:16.953664",
+  "expires_at": "2025-10-12T14:47:16.953664",
+  "ttl_hours": 24
+}

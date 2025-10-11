@@ -5427,3 +5427,961 @@ AttributeError: 'NoneType' object has no attribute 'get'
 2025-10-11 10:18:48,634 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
 2025-10-11 10:51:34,868 - news_digest - INFO - 🛑 Shutting down News Digest API
 2025-10-11 10:51:34,892 - news_digest - INFO - [OK] Cache manager closed
+2025-10-11 10:51:39,546 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-11 10:51:40,035 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-11 10:51:40,040 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-11 10:51:40,088 - news_digest - INFO - [START] Starting News Digest API
+2025-10-11 10:51:40,088 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-11 10:51:40,090 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-11 10:51:40,090 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-11 10:55:18,569 - news_digest - INFO - Received digest request for categories: ['business']
+2025-10-11 10:55:18,569 - news_digest - INFO - [START] Starting LangGraph workflow for digest_20251011_105518...
+2025-10-11 10:55:18,569 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-11 10:55:18,653 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-11 10:55:18,653 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-11 10:55:18,671 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-11 10:55:18,671 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-11 10:55:19,934 - news_digest - WARNING - RSS feed has parsing issues: https://feeds.reuters.com/reuters/businessNews
+2025-10-11 10:55:22,758 - news_digest - INFO - [FETCH] RSS: Fetched 5 articles from https://rss.nytimes.com/services/xml/rss/nyt/Business.xml
+2025-10-11 10:55:24,422 - news_digest - WARNING - RSS feed has parsing issues: https://www.bloomberg.com/feeds/podcasts/etf-report.xml
+2025-10-11 10:55:24,833 - news_digest - INFO - [FETCH] NewsAPI: Fetched 5 articles for business
+2025-10-11 10:55:24,946 - news_digest - INFO - [METRICS] Category prioritization: 8 primary, 0 secondary -> 8 final
+2025-10-11 10:55:25,001 - news_digest - INFO - [CACHE] Cached articles for categories: ['business']
+2025-10-11 10:55:25,001 - news_digest - INFO - [OK] News Collector: Collected 8 articles (8 primary)
+2025-10-11 10:55:25,018 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-11 10:55:25,018 - news_digest - INFO - [OK] Orchestrator: Collection validated - 8 articles
+2025-10-11 10:55:25,026 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-11 10:55:25,046 - news_digest - INFO - [OK] Processed article with URL: https://www.bbc.com/news/articles/czdj9p96rvzo...
+2025-10-11 10:55:25,046 - news_digest - INFO - [OK] Processed article with URL: https://www.marketingweek.com/b2b-brand-building-n...
+2025-10-11 10:55:25,046 - news_digest - INFO - [OK] Processed article with URL: https://www.thehindubusinessline.com/markets/stock...
+2025-10-11 10:55:25,046 - news_digest - INFO - [OK] Processed article with URL: https://www.smashingapps.com/11-smartphone-apps-yo...
+2025-10-11 10:55:25,046 - news_digest - INFO - [OK] Processed article with URL: https://cryptonews.com/news/tokenized-assets-could...
+2025-10-11 10:55:25,046 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/11/business/china-...
+2025-10-11 10:55:25,046 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/10/business/stock-...
+2025-10-11 10:55:25,046 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/10/business/studen...
+2025-10-11 10:55:25,046 - news_digest - INFO - [OK] News Collector: Processed 8 articles
+2025-10-11 10:55:25,060 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-11 10:55:25,060 - news_digest - INFO - [OK] Orchestrator: Routing 8 articles to summarizer
+2025-10-11 10:55:25,060 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-11 10:55:25,073 - news_digest - INFO - [CACHE] Using 0 cached summaries, generating 8 new ones
+2025-10-11 10:55:27,410 - news_digest - INFO - [OK] Generated summary with URL: https://www.bbc.com/news/articles/czdj9p96rvzo...
+2025-10-11 10:55:28,310 - news_digest - INFO - [OK] Generated summary with URL: https://www.marketingweek.com/b2b-brand-building-n...
+2025-10-11 10:55:29,336 - news_digest - INFO - [OK] Generated summary with URL: https://www.thehindubusinessline.com/markets/stock...
+2025-10-11 10:55:30,773 - news_digest - INFO - [OK] Generated summary with URL: https://www.smashingapps.com/11-smartphone-apps-yo...
+2025-10-11 10:55:31,792 - news_digest - INFO - [OK] Generated summary with URL: https://cryptonews.com/news/tokenized-assets-could...
+2025-10-11 10:55:33,233 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/11/business/china-...
+2025-10-11 10:55:34,459 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/10/business/stock-...
+2025-10-11 10:55:35,250 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/10/business/studen...
+2025-10-11 10:55:35,256 - news_digest - INFO - [BATCH] Generated 8 summaries, 0 errors
+2025-10-11 10:55:35,544 - news_digest - INFO - [CACHE] Cached 8 summaries
+2025-10-11 10:55:35,544 - news_digest - INFO - [FILTER] Valid summaries: 0 cached + 8 new = 8 total
+2025-10-11 10:55:35,544 - news_digest - INFO - [OK] Summarizer: Generated 8 summaries (0 cached, 8 new)
+2025-10-11 10:55:35,550 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-11 10:55:35,550 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 8 summaries
+2025-10-11 10:55:35,557 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-11 10:55:35,557 - news_digest - INFO - [TARGET] Priority Analysis: 1 high, 2 medium, 5 low
+2025-10-11 10:55:35,557 - news_digest - INFO - [OK] Orchestrator: Routing 8 summaries to Bias Analyst
+2025-10-11 10:55:35,557 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-11 10:55:35,557 - news_digest - INFO - [METRICS] Using orchestrator priority: 3 articles
+2025-10-11 10:55:35,557 - news_digest - INFO - [CACHE] Using 0 cached analyses, generating 3 new ones
+2025-10-11 10:56:10,551 - news_digest - INFO - [CACHE] Cached 3 bias analyses
+2025-10-11 10:56:10,553 - news_digest - INFO - [OK] Bias Analyst: Generated 3 analyses (0 cached, 3 new)
+2025-10-11 10:56:10,557 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-11 10:56:10,557 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 3 analyses
+2025-10-11 10:56:10,562 - news_digest - INFO - 🎨 Newsletter Composer: Creating newsletter
+2025-10-11 10:56:10,562 - news_digest - INFO - 📋 Processing 8 valid summaries with URLs out of 8 total
+2025-10-11 10:56:10,562 - news_digest - INFO - 🔍 Created 2 clusters with 7 total articles
+2025-10-11 10:56:21,037 - news_digest - WARNING - Story summary generation failed: 'NoneType' object has no attribute 'get'
+2025-10-11 10:56:31,292 - news_digest - WARNING - Story summary generation failed: 'NoneType' object has no attribute 'get'
+2025-10-11 10:56:37,641 - news_digest - WARNING - Story summary generation failed: 'NoneType' object has no attribute 'get'
+2025-10-11 10:57:07,747 - news_digest - INFO - ✅ Newsletter Composer: Created newsletter for categories ['business']
+2025-10-11 10:57:07,773 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-11 10:57:07,775 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.00
+2025-10-11 10:57:07,779 - news_digest - INFO - [PROCESS] Added digest_id to final state: digest_20251011_105518
+2025-10-11 10:57:07,792 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_105518_newsletter.json
+2025-10-11 10:57:07,795 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 10:57:07,796 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 10:57:07,796 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-11 10:57:07,799 - news_digest - ERROR - Failed to create serializable state: Circular reference detected
+2025-10-11 10:57:07,944 - news_digest - WARNING - Failed to make object serializable: maximum recursion depth exceeded
+2025-10-11 10:57:11,941 - news_digest - INFO - [CACHE] Stored clean digest result: digest_20251011_105518
+2025-10-11 10:57:11,947 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_105518_newsletter.json
+2025-10-11 10:57:11,947 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 10:57:11,951 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 11:49:28,966 - news_digest - INFO - Received digest request for categories: ['technology', 'business']
+2025-10-11 11:49:28,982 - news_digest - INFO - [START] Starting LangGraph workflow for digest_20251011_114928...
+2025-10-11 11:49:28,982 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-11 11:49:29,119 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-11 11:49:29,119 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-11 11:49:29,133 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-11 11:49:29,134 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-11 11:49:29,243 - news_digest - INFO - [CACHE] Using 10 cached articles
+2025-10-11 11:49:29,253 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-11 11:49:29,257 - news_digest - INFO - [OK] Orchestrator: Collection validated - 10 articles
+2025-10-11 11:49:29,279 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-11 11:49:29,282 - news_digest - INFO - [OK] Processed article with URL: https://pypi.org/project/rapidfireai/0.10.2rc5/...
+2025-10-11 11:49:29,282 - news_digest - INFO - [OK] Processed article with URL: https://www.techmeme.com/251010/p1...
+2025-10-11 11:49:29,282 - news_digest - INFO - [OK] Processed article with URL: https://economictimes.indiatimes.com/markets/exper...
+2025-10-11 11:49:29,282 - news_digest - INFO - [OK] Processed article with URL: https://www.irishtimes.com/business/2025/10/10/ai-...
+2025-10-11 11:49:29,282 - news_digest - INFO - [OK] Processed article with URL: https://www.egscomics.com/comic/falsekings-058...
+2025-10-11 11:49:29,282 - news_digest - INFO - [OK] Processed article with URL: https://timesofindia.indiatimes.com/sports/nba/top...
+2025-10-11 11:49:29,282 - news_digest - INFO - [OK] Processed article with URL: https://arstechnica.com/health/2025/10/more-federa...
+2025-10-11 11:49:29,282 - news_digest - INFO - [OK] Processed article with URL: https://arstechnica.com/space/2025/10/putin-oks-pl...
+2025-10-11 11:49:29,282 - news_digest - INFO - [OK] Processed article with URL: https://arstechnica.com/gadgets/2025/10/people-reg...
+2025-10-11 11:49:29,290 - news_digest - INFO - [OK] Processed article with URL: https://www.bbc.com/news/articles/czdj9p96rvzo...
+2025-10-11 11:49:29,290 - news_digest - INFO - [OK] News Collector: Processed 10 articles
+2025-10-11 11:49:29,292 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-11 11:49:29,292 - news_digest - INFO - [OK] Orchestrator: Routing 10 articles to summarizer
+2025-10-11 11:49:29,292 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-11 11:49:29,484 - news_digest - INFO - [CACHE] Using 10 cached summaries, generating 10 new ones
+2025-10-11 11:49:31,957 - news_digest - INFO - [OK] Generated summary with URL: https://pypi.org/project/rapidfireai/0.10.2rc5/...
+2025-10-11 11:49:33,141 - news_digest - INFO - [OK] Generated summary with URL: https://www.techmeme.com/251010/p1...
+2025-10-11 11:49:34,285 - news_digest - INFO - [OK] Generated summary with URL: https://economictimes.indiatimes.com/markets/exper...
+2025-10-11 11:49:35,635 - news_digest - INFO - [OK] Generated summary with URL: https://www.irishtimes.com/business/2025/10/10/ai-...
+2025-10-11 11:49:36,954 - news_digest - INFO - [OK] Generated summary with URL: https://www.egscomics.com/comic/falsekings-058...
+2025-10-11 11:49:39,398 - news_digest - INFO - [OK] Generated summary with URL: https://timesofindia.indiatimes.com/sports/nba/top...
+2025-10-11 11:49:40,837 - news_digest - INFO - [OK] Generated summary with URL: https://arstechnica.com/health/2025/10/more-federa...
+2025-10-11 11:49:41,975 - news_digest - INFO - [OK] Generated summary with URL: https://arstechnica.com/space/2025/10/putin-oks-pl...
+2025-10-11 11:49:43,756 - news_digest - INFO - [OK] Generated summary with URL: https://arstechnica.com/gadgets/2025/10/people-reg...
+2025-10-11 11:49:44,831 - news_digest - INFO - [OK] Generated summary with URL: https://www.bbc.com/news/articles/czdj9p96rvzo...
+2025-10-11 11:49:44,831 - news_digest - INFO - [BATCH] Generated 10 summaries, 0 errors
+2025-10-11 11:49:45,076 - news_digest - INFO - [CACHE] Cached 10 summaries
+2025-10-11 11:49:45,076 - news_digest - INFO - [FILTER] Valid summaries: 10 cached + 10 new = 20 total
+2025-10-11 11:49:45,076 - news_digest - INFO - [OK] Summarizer: Generated 20 summaries (10 cached, 10 new)
+2025-10-11 11:49:45,080 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-11 11:49:45,080 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 20 summaries
+2025-10-11 11:49:45,091 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-11 11:49:45,093 - news_digest - INFO - [TARGET] Priority Analysis: 4 high, 8 medium, 8 low
+2025-10-11 11:49:45,095 - news_digest - INFO - [OK] Orchestrator: Routing 20 summaries to Bias Analyst
+2025-10-11 11:49:45,096 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-11 11:49:45,096 - news_digest - INFO - [METRICS] Using orchestrator priority: 8 articles
+2025-10-11 11:49:45,218 - news_digest - INFO - [CACHE] Using 5 cached analyses, generating 8 new ones
+2025-10-11 11:51:16,457 - news_digest - INFO - [CACHE] Cached 8 bias analyses
+2025-10-11 11:51:16,459 - news_digest - INFO - [OK] Bias Analyst: Generated 13 analyses (5 cached, 8 new)
+2025-10-11 11:51:16,468 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-11 11:51:16,468 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 13 analyses
+2025-10-11 11:51:16,481 - news_digest - INFO - 🎨 Newsletter Composer: Creating newsletter
+2025-10-11 11:51:16,486 - news_digest - INFO - 📋 Processing 20 valid summaries with URLs out of 20 total
+2025-10-11 11:51:16,493 - news_digest - INFO - 🔍 Created 3 clusters with 9 total articles
+2025-10-11 11:51:34,607 - news_digest - WARNING - Story summary generation failed: 'NoneType' object has no attribute 'get'
+2025-10-11 11:52:05,462 - news_digest - INFO - ✅ Newsletter Composer: Created newsletter for categories ['technology', 'business']
+2025-10-11 11:52:05,478 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-11 11:52:05,481 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.33
+2025-10-11 11:52:05,488 - news_digest - INFO - [PROCESS] Added digest_id to final state: digest_20251011_114928
+2025-10-11 11:52:05,505 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_114928_newsletter.json
+2025-10-11 11:52:05,505 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 11:52:05,505 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 11:52:05,505 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-11 11:52:05,520 - news_digest - ERROR - Failed to create serializable state: Circular reference detected
+2025-10-11 11:52:05,568 - news_digest - WARNING - Failed to make object serializable: maximum recursion depth exceeded
+2025-10-11 11:52:08,045 - news_digest - INFO - [CACHE] Stored clean digest result: digest_20251011_114928
+2025-10-11 11:52:08,045 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_114928_newsletter.json
+2025-10-11 11:52:08,045 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 11:52:08,045 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 11:52:08,159 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-11 11:52:08,159 - news_digest - INFO - [OK] Cache manager closed
+2025-10-11 11:52:11,703 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-11 11:52:12,043 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-11 11:52:12,059 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-11 11:52:12,061 - news_digest - INFO - [START] Starting News Digest API
+2025-10-11 11:52:12,061 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-11 11:52:12,075 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-11 11:52:12,075 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-11 11:57:09,262 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-11 11:57:09,262 - news_digest - INFO - [OK] Cache manager closed
+2025-10-11 11:57:12,056 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-11 11:57:12,569 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-11 11:57:12,587 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-11 11:57:12,628 - news_digest - INFO - [START] Starting News Digest API
+2025-10-11 11:57:12,629 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-11 11:57:12,630 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-11 11:57:12,630 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-11 12:03:02,799 - news_digest - INFO - Received digest request for categories: ['technology']
+2025-10-11 12:03:02,809 - news_digest - INFO - [START] Starting LangGraph workflow for digest_20251011_120302...
+2025-10-11 12:03:02,809 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-11 12:03:02,924 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-11 12:03:02,924 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-11 12:03:02,936 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-11 12:03:02,936 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-11 12:03:02,954 - news_digest - INFO - [CACHE] Using 9 cached articles
+2025-10-11 12:03:02,961 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-11 12:03:02,961 - news_digest - INFO - [OK] Orchestrator: Collection validated - 9 articles
+2025-10-11 12:03:02,988 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-11 12:03:02,988 - news_digest - INFO - [OK] Processed article with URL: https://pypi.org/project/rapidfireai/0.10.2rc5/...
+2025-10-11 12:03:02,998 - news_digest - INFO - [OK] Processed article with URL: https://www.techmeme.com/251010/p1...
+2025-10-11 12:03:02,998 - news_digest - INFO - [OK] Processed article with URL: https://economictimes.indiatimes.com/markets/exper...
+2025-10-11 12:03:02,998 - news_digest - INFO - [OK] Processed article with URL: https://www.irishtimes.com/business/2025/10/10/ai-...
+2025-10-11 12:03:02,998 - news_digest - INFO - [OK] Processed article with URL: https://www.egscomics.com/comic/falsekings-058...
+2025-10-11 12:03:02,998 - news_digest - INFO - [OK] Processed article with URL: https://timesofindia.indiatimes.com/sports/nba/top...
+2025-10-11 12:03:02,998 - news_digest - INFO - [OK] Processed article with URL: https://arstechnica.com/health/2025/10/more-federa...
+2025-10-11 12:03:02,998 - news_digest - INFO - [OK] Processed article with URL: https://arstechnica.com/space/2025/10/putin-oks-pl...
+2025-10-11 12:03:02,998 - news_digest - INFO - [OK] Processed article with URL: https://arstechnica.com/gadgets/2025/10/people-reg...
+2025-10-11 12:03:02,998 - news_digest - INFO - [OK] News Collector: Processed 9 articles
+2025-10-11 12:03:03,010 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-11 12:03:03,010 - news_digest - INFO - [OK] Orchestrator: Routing 9 articles to summarizer
+2025-10-11 12:03:03,010 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-11 12:03:03,163 - news_digest - INFO - [CACHE] Using 9 cached summaries, generating 9 new ones
+2025-10-11 12:03:05,561 - news_digest - INFO - [OK] Generated summary with URL: https://pypi.org/project/rapidfireai/0.10.2rc5/...
+2025-10-11 12:03:06,665 - news_digest - INFO - [OK] Generated summary with URL: https://www.techmeme.com/251010/p1...
+2025-10-11 12:03:07,533 - news_digest - INFO - [OK] Generated summary with URL: https://economictimes.indiatimes.com/markets/exper...
+2025-10-11 12:03:09,036 - news_digest - INFO - [OK] Generated summary with URL: https://www.irishtimes.com/business/2025/10/10/ai-...
+2025-10-11 12:03:10,587 - news_digest - INFO - [OK] Generated summary with URL: https://www.egscomics.com/comic/falsekings-058...
+2025-10-11 12:03:12,243 - news_digest - INFO - [OK] Generated summary with URL: https://timesofindia.indiatimes.com/sports/nba/top...
+2025-10-11 12:03:13,534 - news_digest - INFO - [OK] Generated summary with URL: https://arstechnica.com/health/2025/10/more-federa...
+2025-10-11 12:03:14,826 - news_digest - INFO - [OK] Generated summary with URL: https://arstechnica.com/space/2025/10/putin-oks-pl...
+2025-10-11 12:03:16,262 - news_digest - INFO - [OK] Generated summary with URL: https://arstechnica.com/gadgets/2025/10/people-reg...
+2025-10-11 12:03:16,262 - news_digest - INFO - [BATCH] Generated 9 summaries, 0 errors
+2025-10-11 12:03:16,452 - news_digest - INFO - [CACHE] Cached 9 summaries
+2025-10-11 12:03:16,452 - news_digest - INFO - [FILTER] Valid summaries: 9 cached + 9 new = 18 total
+2025-10-11 12:03:16,452 - news_digest - INFO - [OK] Summarizer: Generated 18 summaries (9 cached, 9 new)
+2025-10-11 12:03:16,452 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-11 12:03:16,452 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 18 summaries
+2025-10-11 12:03:16,470 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-11 12:03:16,471 - news_digest - INFO - [TARGET] Priority Analysis: 4 high, 7 medium, 7 low
+2025-10-11 12:03:16,472 - news_digest - INFO - [OK] Orchestrator: Routing 18 summaries to Bias Analyst
+2025-10-11 12:03:16,472 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-11 12:03:16,473 - news_digest - INFO - [METRICS] Using orchestrator priority: 8 articles
+2025-10-11 12:03:16,685 - news_digest - INFO - [CACHE] Using 2 cached analyses, generating 8 new ones
+2025-10-11 12:04:43,208 - news_digest - INFO - [CACHE] Cached 8 bias analyses
+2025-10-11 12:04:43,208 - news_digest - INFO - [OK] Bias Analyst: Generated 10 analyses (2 cached, 8 new)
+2025-10-11 12:04:43,217 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-11 12:04:43,217 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 10 analyses
+2025-10-11 12:04:43,232 - news_digest - INFO - 🎨 Newsletter Composer: Creating newsletter
+2025-10-11 12:04:43,232 - news_digest - INFO - 📋 Processing 18 valid summaries with URLs out of 18 total
+2025-10-11 12:04:43,232 - news_digest - INFO - 🔍 Created 2 clusters with 8 total articles
+2025-10-11 12:05:37,299 - news_digest - INFO - ✅ Newsletter Composer: Created newsletter for categories ['technology']
+2025-10-11 12:05:37,299 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-11 12:05:37,299 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.33
+2025-10-11 12:05:37,315 - news_digest - INFO - [PROCESS] Added digest_id to final state: digest_20251011_120302
+2025-10-11 12:05:37,315 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_120302_newsletter.json
+2025-10-11 12:05:37,315 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 12:05:37,315 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 12:05:37,315 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-11 12:05:37,315 - news_digest - ERROR - Failed to create serializable state: Circular reference detected
+2025-10-11 12:05:37,490 - news_digest - WARNING - Failed to make object serializable: maximum recursion depth exceeded
+2025-10-11 12:05:39,764 - news_digest - INFO - [CACHE] Stored clean digest result: digest_20251011_120302
+2025-10-11 12:05:39,764 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_120302_newsletter.json
+2025-10-11 12:05:39,764 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 12:05:39,764 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 12:05:39,890 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-11 12:05:39,890 - news_digest - INFO - [OK] Cache manager closed
+2025-10-11 12:05:42,696 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-11 12:05:42,965 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-11 12:05:42,969 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-11 12:05:42,981 - news_digest - INFO - [START] Starting News Digest API
+2025-10-11 12:05:42,981 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-11 12:05:42,981 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-11 12:05:42,983 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-11 12:08:17,305 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-11 12:08:17,312 - news_digest - INFO - [OK] Cache manager closed
+2025-10-11 12:08:20,228 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-11 12:08:20,662 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-11 12:08:20,662 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-11 12:08:20,672 - news_digest - INFO - [START] Starting News Digest API
+2025-10-11 12:08:20,672 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-11 12:08:20,672 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-11 12:08:20,672 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-11 12:08:57,534 - news_digest - INFO - Received digest request for categories: ['entertainment']
+2025-10-11 12:08:57,534 - news_digest - INFO - [START] Starting LangGraph workflow for digest_20251011_120857...
+2025-10-11 12:08:57,534 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-11 12:08:57,630 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-11 12:08:57,630 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-11 12:08:57,654 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-11 12:08:57,654 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-11 12:08:58,977 - news_digest - INFO - [FETCH] RSS: Fetched 5 articles from https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml
+2025-10-11 12:08:59,351 - news_digest - INFO - [FETCH] NewsAPI: Fetched 6 articles for entertainment
+2025-10-11 12:08:59,450 - news_digest - INFO - [METRICS] Category prioritization: 6 primary, 0 secondary -> 6 final
+2025-10-11 12:08:59,502 - news_digest - INFO - [CACHE] Cached articles for categories: ['entertainment']
+2025-10-11 12:08:59,502 - news_digest - INFO - [OK] News Collector: Collected 6 articles (6 primary)
+2025-10-11 12:08:59,510 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-11 12:08:59,510 - news_digest - INFO - [OK] Orchestrator: Collection validated - 6 articles
+2025-10-11 12:08:59,526 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-11 12:08:59,526 - news_digest - INFO - [OK] Processed article with URL: https://timesofindia.indiatimes.com/entertainment/...
+2025-10-11 12:08:59,532 - news_digest - INFO - [OK] Processed article with URL: https://timesofindia.indiatimes.com/tv/news/hindi/...
+2025-10-11 12:08:59,532 - news_digest - INFO - [OK] Processed article with URL: http://www.metalunderground.com/news/details.cfm?n...
+2025-10-11 12:08:59,532 - news_digest - INFO - [OK] Processed article with URL: https://www.rte.ie/entertainment/2025/1010/1537815...
+2025-10-11 12:08:59,532 - news_digest - INFO - [OK] Processed article with URL: https://toynewsi.com/488-60196...
+2025-10-11 12:08:59,532 - news_digest - INFO - [OK] Processed article with URL: http://www.metalunderground.com/news/details.cfm?n...
+2025-10-11 12:08:59,532 - news_digest - INFO - [OK] News Collector: Processed 6 articles
+2025-10-11 12:08:59,546 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-11 12:08:59,548 - news_digest - INFO - [OK] Orchestrator: Routing 6 articles to summarizer
+2025-10-11 12:08:59,548 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-11 12:08:59,548 - news_digest - INFO - [CACHE] Using 0 cached summaries, generating 6 new ones
+2025-10-11 12:09:01,488 - news_digest - INFO - [OK] Generated summary with URL: https://timesofindia.indiatimes.com/entertainment/...
+2025-10-11 12:09:02,278 - news_digest - INFO - [OK] Generated summary with URL: https://timesofindia.indiatimes.com/tv/news/hindi/...
+2025-10-11 12:09:03,596 - news_digest - INFO - [OK] Generated summary with URL: http://www.metalunderground.com/news/details.cfm?n...
+2025-10-11 12:09:04,353 - news_digest - INFO - [OK] Generated summary with URL: https://www.rte.ie/entertainment/2025/1010/1537815...
+2025-10-11 12:09:05,218 - news_digest - INFO - [OK] Generated summary with URL: https://toynewsi.com/488-60196...
+2025-10-11 12:09:06,673 - news_digest - INFO - [OK] Generated summary with URL: http://www.metalunderground.com/news/details.cfm?n...
+2025-10-11 12:09:06,673 - news_digest - INFO - [BATCH] Generated 6 summaries, 0 errors
+2025-10-11 12:09:06,876 - news_digest - INFO - [CACHE] Cached 6 summaries
+2025-10-11 12:09:06,876 - news_digest - INFO - [FILTER] Valid summaries: 0 cached + 6 new = 6 total
+2025-10-11 12:09:06,876 - news_digest - INFO - [OK] Summarizer: Generated 6 summaries (0 cached, 6 new)
+2025-10-11 12:09:06,876 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-11 12:09:06,876 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 6 summaries
+2025-10-11 12:09:06,876 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-11 12:09:06,876 - news_digest - INFO - [TARGET] Priority Analysis: 0 high, 0 medium, 6 low
+2025-10-11 12:09:06,876 - news_digest - INFO - [OK] Orchestrator: Routing 6 summaries to Bias Analyst
+2025-10-11 12:09:06,876 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-11 12:09:06,876 - news_digest - INFO - [METRICS] Using orchestrator priority: 0 articles
+2025-10-11 12:09:06,876 - news_digest - INFO - [METRICS] Added 0 additional articles for analysis
+2025-10-11 12:09:06,889 - news_digest - INFO - [CACHE] Using 0 cached analyses, generating 2 new ones
+2025-10-11 12:09:24,305 - news_digest - INFO - [CACHE] Cached 2 bias analyses
+2025-10-11 12:09:24,305 - news_digest - INFO - [OK] Bias Analyst: Generated 2 analyses (0 cached, 2 new)
+2025-10-11 12:09:24,316 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-11 12:09:24,320 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 2 analyses
+2025-10-11 12:09:24,320 - news_digest - INFO - 🎨 Newsletter Composer: Creating newsletter
+2025-10-11 12:09:24,320 - news_digest - INFO - 📋 Processing 6 valid summaries with URLs out of 6 total
+2025-10-11 12:09:24,320 - news_digest - INFO - 🔍 Created 1 clusters with 3 total articles
+2025-10-11 12:09:31,643 - news_digest - WARNING - Story summary generation failed: 'NoneType' object has no attribute 'get'
+2025-10-11 12:09:54,608 - news_digest - INFO - ✅ Newsletter Composer: Created newsletter for categories ['entertainment']
+2025-10-11 12:09:54,627 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-11 12:09:54,627 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.00
+2025-10-11 12:09:54,633 - news_digest - INFO - [PROCESS] Added digest_id to final state: digest_20251011_120857
+2025-10-11 12:09:54,636 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_120857_newsletter.json
+2025-10-11 12:09:54,637 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 12:09:54,637 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 12:09:54,637 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-11 12:09:54,639 - news_digest - ERROR - Failed to create serializable state: Circular reference detected
+2025-10-11 12:09:54,712 - news_digest - WARNING - Failed to make object serializable: maximum recursion depth exceeded
+2025-10-11 12:09:55,901 - news_digest - INFO - [CACHE] Stored clean digest result: digest_20251011_120857
+2025-10-11 12:09:55,910 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_120857_newsletter.json
+2025-10-11 12:09:55,910 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 12:09:55,910 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 12:16:17,244 - news_digest - INFO - Received digest request for categories: ['politics']
+2025-10-11 12:16:17,260 - news_digest - INFO - [START] Starting LangGraph workflow for digest_20251011_121617...
+2025-10-11 12:16:17,260 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-11 12:16:17,291 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-11 12:16:17,291 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-11 12:16:17,307 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-11 12:16:17,307 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-11 12:16:18,361 - news_digest - WARNING - RSS feed has parsing issues: https://feeds.reuters.com/Reuters/PoliticsNews
+2025-10-11 12:16:18,622 - news_digest - INFO - [FETCH] RSS: Fetched 5 articles from https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml
+2025-10-11 12:16:18,973 - news_digest - WARNING - RSS feed has parsing issues: https://www.politico.com/rss/politics08.xml
+2025-10-11 12:16:21,154 - news_digest - INFO - [FETCH] NewsAPI: Fetched 8 articles for politics
+2025-10-11 12:16:21,279 - news_digest - INFO - [METRICS] Category prioritization: 13 primary, 0 secondary -> 13 final
+2025-10-11 12:16:21,342 - news_digest - INFO - [CACHE] Cached articles for categories: ['politics']
+2025-10-11 12:16:21,343 - news_digest - INFO - [OK] News Collector: Collected 13 articles (13 primary)
+2025-10-11 12:16:21,348 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-11 12:16:21,348 - news_digest - INFO - [OK] Orchestrator: Collection validated - 13 articles
+2025-10-11 12:16:21,362 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-11 12:16:21,362 - news_digest - INFO - [OK] Processed article with URL: https://www.politico.eu/article/emmanuel-macron-in...
+2025-10-11 12:16:21,362 - news_digest - INFO - [OK] Processed article with URL: https://economictimes.indiatimes.com/news/defence/...
+2025-10-11 12:16:21,362 - news_digest - INFO - [OK] Processed article with URL: https://english.khabarhub.com/2025/10/500718/...
+2025-10-11 12:16:21,362 - news_digest - INFO - [OK] Processed article with URL: https://mypeoplesreview.com/2025/10/10/govt-withdr...
+2025-10-11 12:16:21,362 - news_digest - INFO - [OK] Processed article with URL: https://economictimes.indiatimes.com/news/india/us...
+2025-10-11 12:16:21,369 - news_digest - INFO - [OK] Processed article with URL: https://www.thehindubusinessline.com/news/cough-sy...
+2025-10-11 12:16:21,369 - news_digest - INFO - [OK] Processed article with URL: https://www.christiantoday.com/news/people-are-ver...
+2025-10-11 12:16:21,369 - news_digest - INFO - [OK] Processed article with URL: https://www.yahoo.com/news/articles/macron-summons...
+2025-10-11 12:16:21,371 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/11/us/politics/tru...
+2025-10-11 12:16:21,371 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/10/us/politics/abr...
+2025-10-11 12:16:21,371 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/10/us/politics/tru...
+2025-10-11 12:16:21,371 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/10/us/politics/bos...
+2025-10-11 12:16:21,375 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/10/us/politics/car...
+2025-10-11 12:16:21,375 - news_digest - INFO - [OK] News Collector: Processed 13 articles
+2025-10-11 12:16:21,380 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-11 12:16:21,381 - news_digest - INFO - [OK] Orchestrator: Routing 13 articles to summarizer
+2025-10-11 12:16:21,381 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-11 12:16:21,382 - news_digest - INFO - [CACHE] Using 0 cached summaries, generating 13 new ones
+2025-10-11 12:16:23,274 - news_digest - INFO - [OK] Generated summary with URL: https://www.politico.eu/article/emmanuel-macron-in...
+2025-10-11 12:16:24,278 - news_digest - INFO - [OK] Generated summary with URL: https://economictimes.indiatimes.com/news/defence/...
+2025-10-11 12:16:25,375 - news_digest - INFO - [OK] Generated summary with URL: https://english.khabarhub.com/2025/10/500718/...
+2025-10-11 12:16:26,211 - news_digest - INFO - [OK] Generated summary with URL: https://mypeoplesreview.com/2025/10/10/govt-withdr...
+2025-10-11 12:16:27,349 - news_digest - INFO - [OK] Generated summary with URL: https://economictimes.indiatimes.com/news/india/us...
+2025-10-11 12:16:29,458 - news_digest - INFO - [OK] Generated summary with URL: https://www.thehindubusinessline.com/news/cough-sy...
+2025-10-11 12:16:30,632 - news_digest - INFO - [OK] Generated summary with URL: https://www.christiantoday.com/news/people-are-ver...
+2025-10-11 12:16:31,765 - news_digest - INFO - [OK] Generated summary with URL: https://www.yahoo.com/news/articles/macron-summons...
+2025-10-11 12:16:32,538 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/11/us/politics/tru...
+2025-10-11 12:16:33,532 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/10/us/politics/abr...
+2025-10-11 12:16:35,955 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/10/us/politics/tru...
+2025-10-11 12:16:37,148 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/10/us/politics/bos...
+2025-10-11 12:16:38,708 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/10/us/politics/car...
+2025-10-11 12:16:38,708 - news_digest - INFO - [BATCH] Generated 13 summaries, 0 errors
+2025-10-11 12:16:39,008 - news_digest - INFO - [CACHE] Cached 13 summaries
+2025-10-11 12:16:39,008 - news_digest - INFO - [FILTER] Valid summaries: 0 cached + 13 new = 13 total
+2025-10-11 12:16:39,008 - news_digest - INFO - [OK] Summarizer: Generated 13 summaries (0 cached, 13 new)
+2025-10-11 12:16:39,019 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-11 12:16:39,021 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 13 summaries
+2025-10-11 12:16:39,028 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-11 12:16:39,030 - news_digest - INFO - [TARGET] Priority Analysis: 9 high, 2 medium, 2 low
+2025-10-11 12:16:39,030 - news_digest - INFO - [OK] Orchestrator: Routing 13 summaries to Bias Analyst
+2025-10-11 12:16:39,030 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-11 12:16:39,030 - news_digest - INFO - [METRICS] Using orchestrator priority: 11 articles
+2025-10-11 12:16:39,031 - news_digest - INFO - [CACHE] Using 0 cached analyses, generating 11 new ones
+2025-10-11 12:18:30,634 - news_digest - INFO - [CACHE] Cached 11 bias analyses
+2025-10-11 12:18:30,634 - news_digest - INFO - [OK] Bias Analyst: Generated 11 analyses (0 cached, 11 new)
+2025-10-11 12:18:30,634 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-11 12:18:30,634 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 11 analyses
+2025-10-11 12:18:30,642 - news_digest - INFO - 🎨 Newsletter Composer: Creating newsletter
+2025-10-11 12:18:30,642 - news_digest - INFO - 📋 Processing 13 valid summaries with URLs out of 13 total
+2025-10-11 12:18:30,642 - news_digest - INFO - 🔍 Created 2 clusters with 11 total articles
+2025-10-11 12:19:16,177 - news_digest - INFO - ✅ Newsletter Composer: Created newsletter for categories ['politics']
+2025-10-11 12:19:16,177 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-11 12:19:16,177 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 0.95
+2025-10-11 12:19:16,184 - news_digest - INFO - [PROCESS] Added digest_id to final state: digest_20251011_121617
+2025-10-11 12:19:16,189 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_121617_newsletter.json
+2025-10-11 12:19:16,189 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 12:19:16,189 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 12:19:16,189 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-11 12:19:16,195 - news_digest - ERROR - Failed to create serializable state: Circular reference detected
+2025-10-11 12:19:16,210 - news_digest - WARNING - Failed to make object serializable: maximum recursion depth exceeded
+2025-10-11 12:19:17,366 - news_digest - INFO - [CACHE] Stored clean digest result: digest_20251011_121617
+2025-10-11 12:19:17,381 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_121617_newsletter.json
+2025-10-11 12:19:17,381 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 12:19:17,381 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 12:33:59,219 - news_digest - INFO - Received digest request for categories: ['sports']
+2025-10-11 12:33:59,228 - news_digest - INFO - [START] Starting LangGraph workflow for digest_20251011_123359...
+2025-10-11 12:33:59,231 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-11 12:33:59,274 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-11 12:33:59,274 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-11 12:33:59,274 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-11 12:33:59,274 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-11 12:33:59,324 - news_digest - INFO - [CACHE] Using 6 cached articles
+2025-10-11 12:33:59,329 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-11 12:33:59,329 - news_digest - INFO - [OK] Orchestrator: Collection validated - 6 articles
+2025-10-11 12:33:59,350 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-11 12:33:59,350 - news_digest - INFO - [OK] Processed article with URL: https://timesofindia.indiatimes.com/sports/footbal...
+2025-10-11 12:33:59,350 - news_digest - INFO - [OK] Processed article with URL: https://nypost.com/2025/10/10/sports/sister-jean-l...
+2025-10-11 12:33:59,350 - news_digest - INFO - [OK] Processed article with URL: https://www.foxsports.com/stories/mlb/matthew-boyd...
+2025-10-11 12:33:59,357 - news_digest - INFO - [OK] Processed article with URL: https://timesofindia.indiatimes.com/sports/nba/top...
+2025-10-11 12:33:59,357 - news_digest - INFO - [OK] Processed article with URL: https://slashdot.org/firehose.pl?op=view&amp;id=17...
+2025-10-11 12:33:59,362 - news_digest - INFO - [OK] Processed article with URL: https://www.rediff.com/sports/report/football-frie...
+2025-10-11 12:33:59,364 - news_digest - INFO - [OK] News Collector: Processed 6 articles
+2025-10-11 12:33:59,384 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-11 12:33:59,386 - news_digest - INFO - [OK] Orchestrator: Routing 6 articles to summarizer
+2025-10-11 12:33:59,386 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-11 12:33:59,493 - news_digest - INFO - [CACHE] Using 6 cached summaries, generating 6 new ones
+2025-10-11 12:34:01,518 - news_digest - INFO - [OK] Generated summary with URL: https://timesofindia.indiatimes.com/sports/footbal...
+2025-10-11 12:34:02,484 - news_digest - INFO - [OK] Generated summary with URL: https://nypost.com/2025/10/10/sports/sister-jean-l...
+2025-10-11 12:34:03,511 - news_digest - INFO - [OK] Generated summary with URL: https://www.foxsports.com/stories/mlb/matthew-boyd...
+2025-10-11 12:34:05,069 - news_digest - INFO - [OK] Generated summary with URL: https://timesofindia.indiatimes.com/sports/nba/top...
+2025-10-11 12:34:06,092 - news_digest - INFO - [OK] Generated summary with URL: https://slashdot.org/firehose.pl?op=view&amp;id=17...
+2025-10-11 12:34:07,772 - news_digest - INFO - [OK] Generated summary with URL: https://www.rediff.com/sports/report/football-frie...
+2025-10-11 12:34:07,772 - news_digest - INFO - [BATCH] Generated 6 summaries, 0 errors
+2025-10-11 12:34:08,018 - news_digest - INFO - [CACHE] Cached 6 summaries
+2025-10-11 12:34:08,018 - news_digest - INFO - [FILTER] Valid summaries: 6 cached + 6 new = 12 total
+2025-10-11 12:34:08,018 - news_digest - INFO - [OK] Summarizer: Generated 12 summaries (6 cached, 6 new)
+2025-10-11 12:34:08,027 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-11 12:34:08,027 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 12 summaries
+2025-10-11 12:34:08,032 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-11 12:34:08,034 - news_digest - INFO - [TARGET] Priority Analysis: 5 high, 4 medium, 3 low
+2025-10-11 12:34:08,035 - news_digest - INFO - [OK] Orchestrator: Routing 12 summaries to Bias Analyst
+2025-10-11 12:34:08,035 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-11 12:34:08,035 - news_digest - INFO - [METRICS] Using orchestrator priority: 9 articles
+2025-10-11 12:34:08,198 - news_digest - INFO - [CACHE] Using 4 cached analyses, generating 9 new ones
+2025-10-11 12:36:03,024 - news_digest - INFO - [CACHE] Cached 9 bias analyses
+2025-10-11 12:36:03,024 - news_digest - INFO - [OK] Bias Analyst: Generated 13 analyses (4 cached, 9 new)
+2025-10-11 12:36:03,024 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-11 12:36:03,024 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 13 analyses
+2025-10-11 12:36:03,024 - news_digest - INFO - 🎨 Newsletter Composer: Creating newsletter
+2025-10-11 12:36:03,024 - news_digest - INFO - 📋 Processing 12 valid summaries with URLs out of 12 total
+2025-10-11 12:36:03,039 - news_digest - INFO - 🔍 Created 1 clusters with 3 total articles
+2025-10-11 12:36:38,355 - news_digest - INFO - ✅ Newsletter Composer: Created newsletter for categories ['sports']
+2025-10-11 12:36:38,386 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-11 12:36:38,388 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.33
+2025-10-11 12:36:38,392 - news_digest - INFO - [PROCESS] Added digest_id to final state: digest_20251011_123359
+2025-10-11 12:36:38,398 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_123359_newsletter.json
+2025-10-11 12:36:38,398 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 12:36:38,398 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 12:36:38,400 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-11 12:36:38,401 - news_digest - ERROR - Failed to create serializable state: Circular reference detected
+2025-10-11 12:36:38,423 - news_digest - WARNING - Failed to make object serializable: maximum recursion depth exceeded
+2025-10-11 12:36:39,634 - news_digest - INFO - [CACHE] Stored clean digest result: digest_20251011_123359
+2025-10-11 12:36:39,634 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_123359_newsletter.json
+2025-10-11 12:36:39,634 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 12:36:39,634 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 12:36:39,668 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-11 12:36:39,672 - news_digest - INFO - [OK] Cache manager closed
+2025-10-11 12:36:42,737 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-11 12:36:43,047 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-11 12:36:43,047 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-11 12:36:43,063 - news_digest - INFO - [START] Starting News Digest API
+2025-10-11 12:36:43,075 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-11 12:36:43,077 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-11 12:36:43,077 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-11 13:03:35,225 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-11 13:03:35,244 - news_digest - INFO - [OK] Cache manager closed
+2025-10-11 13:03:37,942 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-11 13:03:38,217 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-11 13:03:38,217 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-11 13:03:38,243 - news_digest - INFO - [START] Starting News Digest API
+2025-10-11 13:03:38,243 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-11 13:03:38,245 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-11 13:03:38,245 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-11 13:03:56,766 - news_digest - INFO - Received digest request for categories: ['health']
+2025-10-11 13:03:56,766 - news_digest - INFO - [START] Starting LangGraph workflow for digest_20251011_130356...
+2025-10-11 13:03:56,766 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-11 13:03:56,836 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-11 13:03:56,836 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-11 13:03:56,836 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-11 13:03:56,836 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-11 13:03:59,176 - news_digest - INFO - [FETCH] RSS: Fetched 5 articles from https://rss.nytimes.com/services/xml/rss/nyt/Health.xml
+2025-10-11 13:03:59,545 - news_digest - INFO - [FETCH] NewsAPI: Fetched 1 articles for health
+2025-10-11 13:03:59,657 - news_digest - INFO - [METRICS] Category prioritization: 3 primary, 0 secondary -> 3 final
+2025-10-11 13:03:59,707 - news_digest - INFO - [CACHE] Cached articles for categories: ['health']
+2025-10-11 13:03:59,707 - news_digest - INFO - [OK] News Collector: Collected 3 articles (3 primary)
+2025-10-11 13:03:59,721 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-11 13:03:59,721 - news_digest - INFO - [OK] Orchestrator: Collection validated - 3 articles
+2025-10-11 13:03:59,744 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-11 13:03:59,744 - news_digest - INFO - [OK] Processed article with URL: https://timesofindia.indiatimes.com/tv/news/hindi/...
+2025-10-11 13:03:59,754 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/10/health/trump-dr...
+2025-10-11 13:03:59,757 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/09/health/chinese-...
+2025-10-11 13:03:59,757 - news_digest - INFO - [OK] News Collector: Processed 3 articles
+2025-10-11 13:03:59,770 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-11 13:03:59,770 - news_digest - INFO - [OK] Orchestrator: Routing 3 articles to summarizer
+2025-10-11 13:03:59,772 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-11 13:03:59,785 - news_digest - INFO - [CACHE] Using 1 cached summaries, generating 3 new ones
+2025-10-11 13:04:01,702 - news_digest - INFO - [OK] Generated summary with URL: https://timesofindia.indiatimes.com/tv/news/hindi/...
+2025-10-11 13:04:02,684 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/10/health/trump-dr...
+2025-10-11 13:04:04,717 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/09/health/chinese-...
+2025-10-11 13:04:04,717 - news_digest - INFO - [BATCH] Generated 3 summaries, 0 errors
+2025-10-11 13:04:04,815 - news_digest - INFO - [CACHE] Cached 3 summaries
+2025-10-11 13:04:04,815 - news_digest - INFO - [FILTER] Valid summaries: 1 cached + 3 new = 4 total
+2025-10-11 13:04:04,815 - news_digest - INFO - [OK] Summarizer: Generated 4 summaries (1 cached, 3 new)
+2025-10-11 13:04:04,817 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-11 13:04:04,817 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 4 summaries
+2025-10-11 13:04:04,828 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-11 13:04:04,828 - news_digest - INFO - [TARGET] Priority Analysis: 2 high, 1 medium, 1 low
+2025-10-11 13:04:04,828 - news_digest - INFO - [OK] Orchestrator: Routing 4 summaries to Bias Analyst
+2025-10-11 13:04:04,828 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-11 13:04:04,828 - news_digest - INFO - [METRICS] Using orchestrator priority: 3 articles
+2025-10-11 13:04:04,876 - news_digest - INFO - [CACHE] Using 1 cached analyses, generating 3 new ones
+2025-10-11 13:04:35,939 - news_digest - INFO - [CACHE] Cached 3 bias analyses
+2025-10-11 13:04:35,939 - news_digest - INFO - [OK] Bias Analyst: Generated 4 analyses (1 cached, 3 new)
+2025-10-11 13:04:35,948 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-11 13:04:35,948 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 4 analyses
+2025-10-11 13:04:35,948 - news_digest - INFO - 🎨 Newsletter Composer: Creating newsletter
+2025-10-11 13:04:35,948 - news_digest - INFO - 📋 Processing 4 valid summaries with URLs out of 4 total
+2025-10-11 13:04:35,948 - news_digest - INFO - 🔍 Created 1 clusters with 3 total articles
+2025-10-11 13:05:08,943 - news_digest - INFO - ✅ Newsletter Composer: Created newsletter for categories ['health']
+2025-10-11 13:05:08,972 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-11 13:05:08,972 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.11
+2025-10-11 13:05:08,976 - news_digest - INFO - [PROCESS] Added digest_id to final state: digest_20251011_130356
+2025-10-11 13:05:08,987 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_130356_newsletter.json
+2025-10-11 13:05:08,987 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 13:05:08,988 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 13:05:08,988 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-11 13:05:08,988 - news_digest - ERROR - Failed to create serializable state: Circular reference detected
+2025-10-11 13:05:09,068 - news_digest - WARNING - Failed to make object serializable: maximum recursion depth exceeded
+2025-10-11 13:05:11,062 - news_digest - INFO - [CACHE] Stored clean digest result: digest_20251011_130356
+2025-10-11 13:05:11,062 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_130356_newsletter.json
+2025-10-11 13:05:11,062 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 13:05:11,062 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 13:07:41,501 - news_digest - INFO - Received digest request for categories: ['entertainment']
+2025-10-11 13:07:41,502 - news_digest - INFO - [START] Starting LangGraph workflow for digest_20251011_130741...
+2025-10-11 13:07:41,502 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-11 13:07:41,515 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-11 13:07:41,515 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-11 13:07:41,521 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-11 13:07:41,521 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-11 13:07:41,543 - news_digest - INFO - [CACHE] Using 6 cached articles
+2025-10-11 13:07:41,543 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-11 13:07:41,543 - news_digest - INFO - [OK] Orchestrator: Collection validated - 6 articles
+2025-10-11 13:07:41,561 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-11 13:07:41,561 - news_digest - INFO - [OK] Processed article with URL: https://timesofindia.indiatimes.com/entertainment/...
+2025-10-11 13:07:41,561 - news_digest - INFO - [OK] Processed article with URL: https://timesofindia.indiatimes.com/tv/news/hindi/...
+2025-10-11 13:07:41,561 - news_digest - INFO - [OK] Processed article with URL: http://www.metalunderground.com/news/details.cfm?n...
+2025-10-11 13:07:41,561 - news_digest - INFO - [OK] Processed article with URL: https://www.rte.ie/entertainment/2025/1010/1537815...
+2025-10-11 13:07:41,561 - news_digest - INFO - [OK] Processed article with URL: https://toynewsi.com/488-60196...
+2025-10-11 13:07:41,561 - news_digest - INFO - [OK] Processed article with URL: http://www.metalunderground.com/news/details.cfm?n...
+2025-10-11 13:07:41,561 - news_digest - INFO - [OK] News Collector: Processed 6 articles
+2025-10-11 13:07:41,561 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-11 13:07:41,561 - news_digest - INFO - [OK] Orchestrator: Routing 6 articles to summarizer
+2025-10-11 13:07:41,561 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-11 13:07:41,654 - news_digest - INFO - [CACHE] Using 6 cached summaries, generating 6 new ones
+2025-10-11 13:07:43,450 - news_digest - INFO - [OK] Generated summary with URL: https://timesofindia.indiatimes.com/entertainment/...
+2025-10-11 13:07:44,289 - news_digest - INFO - [OK] Generated summary with URL: https://timesofindia.indiatimes.com/tv/news/hindi/...
+2025-10-11 13:07:45,536 - news_digest - INFO - [OK] Generated summary with URL: http://www.metalunderground.com/news/details.cfm?n...
+2025-10-11 13:07:46,426 - news_digest - INFO - [OK] Generated summary with URL: https://www.rte.ie/entertainment/2025/1010/1537815...
+2025-10-11 13:07:47,287 - news_digest - INFO - [OK] Generated summary with URL: https://toynewsi.com/488-60196...
+2025-10-11 13:07:48,816 - news_digest - INFO - [OK] Generated summary with URL: http://www.metalunderground.com/news/details.cfm?n...
+2025-10-11 13:07:48,816 - news_digest - INFO - [BATCH] Generated 6 summaries, 0 errors
+2025-10-11 13:07:49,038 - news_digest - INFO - [CACHE] Cached 6 summaries
+2025-10-11 13:07:49,038 - news_digest - INFO - [FILTER] Valid summaries: 6 cached + 6 new = 12 total
+2025-10-11 13:07:49,038 - news_digest - INFO - [OK] Summarizer: Generated 12 summaries (6 cached, 6 new)
+2025-10-11 13:07:49,047 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-11 13:07:49,047 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 12 summaries
+2025-10-11 13:07:49,053 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-11 13:07:49,053 - news_digest - INFO - [TARGET] Priority Analysis: 0 high, 0 medium, 12 low
+2025-10-11 13:07:49,053 - news_digest - INFO - [OK] Orchestrator: Routing 12 summaries to Bias Analyst
+2025-10-11 13:07:49,053 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-11 13:07:49,053 - news_digest - INFO - [METRICS] Using orchestrator priority: 0 articles
+2025-10-11 13:07:49,053 - news_digest - INFO - [METRICS] Added 0 additional articles for analysis
+2025-10-11 13:07:49,101 - news_digest - INFO - [CACHE] Using 2 cached analyses, generating 2 new ones
+2025-10-11 13:08:07,482 - news_digest - INFO - [CACHE] Cached 2 bias analyses
+2025-10-11 13:08:07,482 - news_digest - INFO - [OK] Bias Analyst: Generated 4 analyses (2 cached, 2 new)
+2025-10-11 13:08:07,498 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-11 13:08:07,498 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 4 analyses
+2025-10-11 13:08:07,504 - news_digest - INFO - 🎨 Newsletter Composer: Creating newsletter
+2025-10-11 13:08:07,504 - news_digest - INFO - 📋 Processing 12 valid summaries with URLs out of 12 total
+2025-10-11 13:08:07,504 - news_digest - INFO - 🔍 Created 1 clusters with 3 total articles
+2025-10-11 13:08:16,061 - news_digest - WARNING - Story summary generation failed: 'NoneType' object has no attribute 'get'
+2025-10-11 13:08:39,908 - news_digest - INFO - ✅ Newsletter Composer: Created newsletter for categories ['entertainment']
+2025-10-11 13:08:39,924 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-11 13:08:39,924 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.33
+2025-10-11 13:08:39,931 - news_digest - INFO - [PROCESS] Added digest_id to final state: digest_20251011_130741
+2025-10-11 13:08:39,938 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_130741_newsletter.json
+2025-10-11 13:08:39,940 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 13:08:39,940 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 13:08:39,940 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-11 13:08:39,940 - news_digest - ERROR - Failed to create serializable state: Circular reference detected
+2025-10-11 13:08:39,958 - news_digest - WARNING - Failed to make object serializable: maximum recursion depth exceeded
+2025-10-11 13:08:41,955 - news_digest - INFO - [CACHE] Stored clean digest result: digest_20251011_130741
+2025-10-11 13:08:41,956 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_130741_newsletter.json
+2025-10-11 13:08:41,956 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 13:08:41,956 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 14:16:03,714 - news_digest - INFO - Received digest request for categories: ['sports']
+2025-10-11 14:16:03,730 - news_digest - INFO - [START] Starting LangGraph workflow for digest_20251011_141603...
+2025-10-11 14:16:03,730 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-11 14:16:03,798 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-11 14:16:03,798 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-11 14:16:03,816 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-11 14:16:03,820 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-11 14:16:03,831 - news_digest - INFO - [CACHE] Using 6 cached articles
+2025-10-11 14:16:03,850 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-11 14:16:03,854 - news_digest - INFO - [OK] Orchestrator: Collection validated - 6 articles
+2025-10-11 14:16:03,882 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-11 14:16:03,882 - news_digest - INFO - [OK] Processed article with URL: https://timesofindia.indiatimes.com/sports/footbal...
+2025-10-11 14:16:03,882 - news_digest - INFO - [OK] Processed article with URL: https://nypost.com/2025/10/10/sports/sister-jean-l...
+2025-10-11 14:16:03,882 - news_digest - INFO - [OK] Processed article with URL: https://www.foxsports.com/stories/mlb/matthew-boyd...
+2025-10-11 14:16:03,888 - news_digest - INFO - [OK] Processed article with URL: https://timesofindia.indiatimes.com/sports/nba/top...
+2025-10-11 14:16:03,888 - news_digest - INFO - [OK] Processed article with URL: https://slashdot.org/firehose.pl?op=view&amp;id=17...
+2025-10-11 14:16:03,888 - news_digest - INFO - [OK] Processed article with URL: https://www.rediff.com/sports/report/football-frie...
+2025-10-11 14:16:03,888 - news_digest - INFO - [OK] News Collector: Processed 6 articles
+2025-10-11 14:16:03,897 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-11 14:16:03,897 - news_digest - INFO - [OK] Orchestrator: Routing 6 articles to summarizer
+2025-10-11 14:16:03,900 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-11 14:16:03,985 - news_digest - INFO - [CACHE] Using 6 cached summaries, generating 6 new ones
+2025-10-11 14:16:06,424 - news_digest - INFO - [OK] Generated summary with URL: https://timesofindia.indiatimes.com/sports/footbal...
+2025-10-11 14:16:08,102 - news_digest - INFO - [OK] Generated summary with URL: https://nypost.com/2025/10/10/sports/sister-jean-l...
+2025-10-11 14:16:09,100 - news_digest - INFO - [OK] Generated summary with URL: https://www.foxsports.com/stories/mlb/matthew-boyd...
+2025-10-11 14:16:10,534 - news_digest - INFO - [OK] Generated summary with URL: https://timesofindia.indiatimes.com/sports/nba/top...
+2025-10-11 14:16:11,681 - news_digest - INFO - [OK] Generated summary with URL: https://slashdot.org/firehose.pl?op=view&amp;id=17...
+2025-10-11 14:16:12,995 - news_digest - INFO - [OK] Generated summary with URL: https://www.rediff.com/sports/report/football-frie...
+2025-10-11 14:16:12,995 - news_digest - INFO - [BATCH] Generated 6 summaries, 0 errors
+2025-10-11 14:16:13,147 - news_digest - INFO - [CACHE] Cached 6 summaries
+2025-10-11 14:16:13,147 - news_digest - INFO - [FILTER] Valid summaries: 6 cached + 6 new = 12 total
+2025-10-11 14:16:13,147 - news_digest - INFO - [OK] Summarizer: Generated 12 summaries (6 cached, 6 new)
+2025-10-11 14:16:13,163 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-11 14:16:13,164 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 12 summaries
+2025-10-11 14:16:13,164 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-11 14:16:13,164 - news_digest - INFO - [TARGET] Priority Analysis: 4 high, 4 medium, 4 low
+2025-10-11 14:16:13,164 - news_digest - INFO - [OK] Orchestrator: Routing 12 summaries to Bias Analyst
+2025-10-11 14:16:13,164 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-11 14:16:13,164 - news_digest - INFO - [METRICS] Using orchestrator priority: 8 articles
+2025-10-11 14:16:13,304 - news_digest - INFO - [CACHE] Using 4 cached analyses, generating 8 new ones
+2025-10-11 14:17:37,610 - news_digest - INFO - [CACHE] Cached 8 bias analyses
+2025-10-11 14:17:37,610 - news_digest - INFO - [OK] Bias Analyst: Generated 12 analyses (4 cached, 8 new)
+2025-10-11 14:17:37,610 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-11 14:17:37,610 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 12 analyses
+2025-10-11 14:17:37,610 - news_digest - INFO - 🎨 Newsletter Composer: Creating newsletter
+2025-10-11 14:17:37,610 - news_digest - INFO - 📋 Processing 12 valid summaries with URLs out of 12 total
+2025-10-11 14:17:37,610 - news_digest - INFO - 🔍 Created 1 clusters with 4 total articles
+2025-10-11 14:18:11,517 - news_digest - INFO - ✅ Newsletter Composer: Created newsletter for categories ['sports']
+2025-10-11 14:18:11,517 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-11 14:18:11,517 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.33
+2025-10-11 14:18:11,526 - news_digest - INFO - [PROCESS] Added digest_id to final state: digest_20251011_141603
+2025-10-11 14:18:11,531 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_141603_newsletter.json
+2025-10-11 14:18:11,531 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 14:18:11,531 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 14:18:11,532 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-11 14:18:11,533 - news_digest - ERROR - Failed to create serializable state: Circular reference detected
+2025-10-11 14:18:11,552 - news_digest - WARNING - Failed to make object serializable: maximum recursion depth exceeded
+2025-10-11 14:18:12,678 - news_digest - INFO - [CACHE] Stored clean digest result: digest_20251011_141603
+2025-10-11 14:18:12,690 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_141603_newsletter.json
+2025-10-11 14:18:12,692 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 14:18:12,692 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 14:18:12,738 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-11 14:18:12,741 - news_digest - INFO - [OK] Cache manager closed
+2025-10-11 14:18:16,002 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-11 14:18:16,470 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-11 14:18:16,470 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-11 14:18:16,490 - news_digest - INFO - [START] Starting News Digest API
+2025-10-11 14:18:16,490 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-11 14:18:16,499 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-11 14:18:16,499 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-11 14:46:31,126 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-11 14:46:31,147 - news_digest - INFO - [OK] Cache manager closed
+2025-10-11 14:46:34,389 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-11 14:46:34,677 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-11 14:46:34,677 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-11 14:46:34,701 - news_digest - INFO - [START] Starting News Digest API
+2025-10-11 14:46:34,701 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-11 14:46:34,702 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-11 14:46:34,702 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-11 14:47:08,370 - news_digest - INFO - Received digest request for categories: ['health']
+2025-10-11 14:47:08,370 - news_digest - INFO - [START] Starting LangGraph workflow for digest_20251011_144708...
+2025-10-11 14:47:08,370 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-11 14:47:08,452 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-11 14:47:08,452 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-11 14:47:08,454 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-11 14:47:08,454 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-11 14:47:10,722 - news_digest - INFO - [FETCH] RSS: Fetched 5 articles from https://rss.nytimes.com/services/xml/rss/nyt/Health.xml
+2025-10-11 14:47:11,109 - news_digest - INFO - [FETCH] NewsAPI: Fetched 1 articles for health
+2025-10-11 14:47:11,219 - news_digest - INFO - [METRICS] Category prioritization: 4 primary, 0 secondary -> 4 final
+2025-10-11 14:47:11,270 - news_digest - INFO - [CACHE] Cached articles for categories: ['health']
+2025-10-11 14:47:11,270 - news_digest - INFO - [OK] News Collector: Collected 4 articles (4 primary)
+2025-10-11 14:47:11,270 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-11 14:47:11,286 - news_digest - INFO - [OK] Orchestrator: Collection validated - 4 articles
+2025-10-11 14:47:11,301 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-11 14:47:11,309 - news_digest - INFO - [OK] Processed article with URL: https://slashdot.org/firehose.pl?op=view&amp;id=17...
+2025-10-11 14:47:11,318 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/10/health/trump-dr...
+2025-10-11 14:47:11,318 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/09/health/chinese-...
+2025-10-11 14:47:11,318 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/07/health/alzheime...
+2025-10-11 14:47:11,318 - news_digest - INFO - [OK] News Collector: Processed 4 articles
+2025-10-11 14:47:11,318 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-11 14:47:11,318 - news_digest - INFO - [OK] Orchestrator: Routing 4 articles to summarizer
+2025-10-11 14:47:11,318 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-11 14:47:11,395 - news_digest - INFO - [CACHE] Using 3 cached summaries, generating 4 new ones
+2025-10-11 14:47:13,718 - news_digest - INFO - [OK] Generated summary with URL: https://slashdot.org/firehose.pl?op=view&amp;id=17...
+2025-10-11 14:47:14,843 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/10/health/trump-dr...
+2025-10-11 14:47:15,984 - app.core.clients - WARNING - Empty response content from gpt35
+2025-10-11 14:47:15,984 - news_digest - WARNING - [FALLBACK] Article 89e715fc388fe75a: Invalid response type <class 'NoneType'>
+2025-10-11 14:47:15,984 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/09/health/chinese-...
+2025-10-11 14:47:16,953 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/07/health/alzheime...
+2025-10-11 14:47:16,953 - news_digest - INFO - [BATCH] Generated 4 summaries, 0 errors
+2025-10-11 14:47:17,117 - news_digest - INFO - [CACHE] Cached 4 summaries
+2025-10-11 14:47:17,117 - news_digest - INFO - [FILTER] Valid summaries: 3 cached + 4 new = 7 total
+2025-10-11 14:47:17,117 - news_digest - INFO - [OK] Summarizer: Generated 7 summaries (3 cached, 4 new)
+2025-10-11 14:47:17,124 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-11 14:47:17,124 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 7 summaries
+2025-10-11 14:47:17,139 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-11 14:47:17,139 - news_digest - INFO - [TARGET] Priority Analysis: 0 high, 3 medium, 4 low
+2025-10-11 14:47:17,139 - news_digest - INFO - [OK] Orchestrator: Routing 7 summaries to Bias Analyst
+2025-10-11 14:47:17,139 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-11 14:47:17,142 - news_digest - INFO - [METRICS] Using orchestrator priority: 3 articles
+2025-10-11 14:47:17,204 - news_digest - INFO - [CACHE] Using 1 cached analyses, generating 3 new ones
+2025-10-11 14:47:46,827 - news_digest - INFO - [CACHE] Cached 3 bias analyses
+2025-10-11 14:47:46,827 - news_digest - INFO - [OK] Bias Analyst: Generated 4 analyses (1 cached, 3 new)
+2025-10-11 14:47:46,828 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-11 14:47:46,828 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 4 analyses
+2025-10-11 14:47:46,828 - news_digest - INFO - 🎨 Newsletter Composer: Creating newsletter
+2025-10-11 14:47:46,828 - news_digest - INFO - 📋 Processing 7 valid summaries with URLs out of 7 total
+2025-10-11 14:47:46,828 - news_digest - INFO - 🔍 Created 1 clusters with 4 total articles
+2025-10-11 14:48:18,061 - news_digest - INFO - ✅ Newsletter Composer: Created newsletter for categories ['health']
+2025-10-11 14:48:18,061 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-11 14:48:18,061 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.25
+2025-10-11 14:48:18,061 - news_digest - INFO - [PROCESS] Added digest_id to final state: digest_20251011_144708
+2025-10-11 14:48:18,061 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_144708_newsletter.json
+2025-10-11 14:48:18,076 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 14:48:18,076 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 14:48:18,076 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-11 14:48:18,078 - news_digest - ERROR - Failed to create serializable state: Circular reference detected
+2025-10-11 14:48:18,134 - news_digest - WARNING - Failed to make object serializable: maximum recursion depth exceeded
+2025-10-11 14:48:19,634 - news_digest - INFO - [CACHE] Stored clean digest result: digest_20251011_144708
+2025-10-11 14:48:19,634 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_144708_newsletter.json
+2025-10-11 14:48:19,634 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 14:48:19,634 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 14:59:46,823 - news_digest - INFO - Received digest request for categories: ['entertainment']
+2025-10-11 14:59:46,839 - news_digest - INFO - [START] Starting LangGraph workflow for digest_20251011_145946...
+2025-10-11 14:59:46,839 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-11 14:59:46,948 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-11 14:59:46,948 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-11 14:59:46,948 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-11 14:59:46,948 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-11 14:59:49,098 - news_digest - INFO - [FETCH] RSS: Fetched 5 articles from https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml
+2025-10-11 14:59:49,719 - news_digest - INFO - [FETCH] NewsAPI: Fetched 5 articles for entertainment
+2025-10-11 14:59:49,830 - news_digest - INFO - [METRICS] Category prioritization: 4 primary, 0 secondary -> 4 final
+2025-10-11 14:59:49,882 - news_digest - INFO - [CACHE] Cached articles for categories: ['entertainment']
+2025-10-11 14:59:49,882 - news_digest - INFO - [OK] News Collector: Collected 4 articles (4 primary)
+2025-10-11 14:59:49,890 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-11 14:59:49,890 - news_digest - INFO - [OK] Orchestrator: Collection validated - 4 articles
+2025-10-11 14:59:49,913 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-11 14:59:49,913 - news_digest - INFO - [OK] Processed article with URL: https://toynewsi.com/278-60223...
+2025-10-11 14:59:49,913 - news_digest - INFO - [OK] Processed article with URL: https://biztoc.com/x/2866f725cdafec2f...
+2025-10-11 14:59:49,913 - news_digest - INFO - [OK] Processed article with URL: https://economictimes.indiatimes.com/news/internat...
+2025-10-11 14:59:49,922 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/09/movies/house-of...
+2025-10-11 14:59:49,922 - news_digest - INFO - [OK] News Collector: Processed 4 articles
+2025-10-11 14:59:49,922 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-11 14:59:49,922 - news_digest - INFO - [OK] Orchestrator: Routing 4 articles to summarizer
+2025-10-11 14:59:49,922 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-11 14:59:49,939 - news_digest - INFO - [CACHE] Using 1 cached summaries, generating 4 new ones
+2025-10-11 14:59:51,833 - news_digest - INFO - [OK] Generated summary with URL: https://toynewsi.com/278-60223...
+2025-10-11 14:59:52,709 - news_digest - INFO - [OK] Generated summary with URL: https://biztoc.com/x/2866f725cdafec2f...
+2025-10-11 14:59:53,958 - news_digest - INFO - [OK] Generated summary with URL: https://economictimes.indiatimes.com/news/internat...
+2025-10-11 14:59:54,940 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/09/movies/house-of...
+2025-10-11 14:59:54,940 - news_digest - INFO - [BATCH] Generated 4 summaries, 0 errors
+2025-10-11 14:59:55,067 - news_digest - INFO - [CACHE] Cached 4 summaries
+2025-10-11 14:59:55,067 - news_digest - INFO - [FILTER] Valid summaries: 1 cached + 4 new = 5 total
+2025-10-11 14:59:55,067 - news_digest - INFO - [OK] Summarizer: Generated 5 summaries (1 cached, 4 new)
+2025-10-11 14:59:55,067 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-11 14:59:55,067 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 5 summaries
+2025-10-11 14:59:55,083 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-11 14:59:55,083 - news_digest - INFO - [TARGET] Priority Analysis: 0 high, 4 medium, 1 low
+2025-10-11 14:59:55,083 - news_digest - INFO - [OK] Orchestrator: Routing 5 summaries to Bias Analyst
+2025-10-11 14:59:55,083 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-11 14:59:55,083 - news_digest - INFO - [METRICS] Using orchestrator priority: 3 articles
+2025-10-11 14:59:55,083 - news_digest - INFO - [CACHE] Using 0 cached analyses, generating 3 new ones
+2025-10-11 15:00:30,864 - news_digest - INFO - [CACHE] Cached 3 bias analyses
+2025-10-11 15:00:30,864 - news_digest - INFO - [OK] Bias Analyst: Generated 3 analyses (0 cached, 3 new)
+2025-10-11 15:00:30,864 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-11 15:00:30,864 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 3 analyses
+2025-10-11 15:00:30,864 - news_digest - INFO - 🎨 Newsletter Composer: Creating newsletter
+2025-10-11 15:00:30,864 - news_digest - WARNING - Skipping summary without URL: ‘A House of Dynamite’ Review: Kathryn Bigelow’s Alarming Command and Control
+2025-10-11 15:00:30,864 - news_digest - INFO - 📋 Processing 4 valid summaries with URLs out of 5 total
+2025-10-11 15:00:30,878 - news_digest - INFO - 🔍 Created 2 clusters with 2 total articles
+2025-10-11 15:01:05,281 - news_digest - INFO - ✅ Newsletter Composer: Created newsletter for categories ['entertainment']
+2025-10-11 15:01:05,281 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-11 15:01:05,281 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.08
+2025-10-11 15:01:05,292 - news_digest - INFO - [PROCESS] Added digest_id to final state: digest_20251011_145946
+2025-10-11 15:01:05,296 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_145946_newsletter.json
+2025-10-11 15:01:05,297 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 15:01:05,297 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 15:01:05,302 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-11 15:01:05,303 - news_digest - ERROR - Failed to create serializable state: Circular reference detected
+2025-10-11 15:01:05,323 - news_digest - WARNING - Failed to make object serializable: maximum recursion depth exceeded
+2025-10-11 15:01:06,427 - news_digest - INFO - [CACHE] Stored clean digest result: digest_20251011_145946
+2025-10-11 15:01:06,427 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_145946_newsletter.json
+2025-10-11 15:01:06,427 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 15:01:06,427 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 15:01:06,455 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-11 15:01:06,456 - news_digest - INFO - [OK] Cache manager closed
+2025-10-11 15:01:09,269 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-11 15:01:09,734 - news_digest - INFO - [GRAPH] Building LangGraph workflow
+2025-10-11 15:01:09,734 - news_digest - INFO - [OK] LangGraph workflow built successfully
+2025-10-11 15:01:09,761 - news_digest - INFO - [START] Starting News Digest API
+2025-10-11 15:01:09,762 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-11 15:01:09,762 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-11 15:01:09,763 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-11 15:02:18,878 - news_digest - INFO - Received digest request for categories: ['technology']
+2025-10-11 15:02:18,878 - news_digest - INFO - [START] Starting LangGraph workflow for digest_20251011_150218...
+2025-10-11 15:02:18,878 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-11 15:02:18,960 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-11 15:02:18,961 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-11 15:02:18,963 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-11 15:02:18,963 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-11 15:02:18,974 - news_digest - INFO - [CACHE] Using 9 cached articles
+2025-10-11 15:02:18,980 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-11 15:02:18,988 - news_digest - INFO - [OK] Orchestrator: Collection validated - 9 articles
+2025-10-11 15:02:19,007 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-11 15:02:19,018 - news_digest - INFO - [OK] Processed article with URL: https://pypi.org/project/rapidfireai/0.10.2rc5/...
+2025-10-11 15:02:19,018 - news_digest - INFO - [OK] Processed article with URL: https://www.techmeme.com/251010/p1...
+2025-10-11 15:02:19,019 - news_digest - INFO - [OK] Processed article with URL: https://economictimes.indiatimes.com/markets/exper...
+2025-10-11 15:02:19,019 - news_digest - INFO - [OK] Processed article with URL: https://www.irishtimes.com/business/2025/10/10/ai-...
+2025-10-11 15:02:19,021 - news_digest - INFO - [OK] Processed article with URL: https://www.egscomics.com/comic/falsekings-058...
+2025-10-11 15:02:19,022 - news_digest - INFO - [OK] Processed article with URL: https://timesofindia.indiatimes.com/sports/nba/top...
+2025-10-11 15:02:19,029 - news_digest - INFO - [OK] Processed article with URL: https://arstechnica.com/health/2025/10/more-federa...
+2025-10-11 15:02:19,030 - news_digest - INFO - [OK] Processed article with URL: https://arstechnica.com/space/2025/10/putin-oks-pl...
+2025-10-11 15:02:19,032 - news_digest - INFO - [OK] Processed article with URL: https://arstechnica.com/gadgets/2025/10/people-reg...
+2025-10-11 15:02:19,033 - news_digest - INFO - [OK] News Collector: Processed 9 articles
+2025-10-11 15:02:19,046 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-11 15:02:19,047 - news_digest - INFO - [OK] Orchestrator: Routing 9 articles to summarizer
+2025-10-11 15:02:19,050 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-11 15:02:19,224 - news_digest - INFO - [CACHE] Using 9 cached summaries, generating 9 new ones
+2025-10-11 15:02:21,287 - news_digest - INFO - [OK] Generated summary with URL: https://pypi.org/project/rapidfireai/0.10.2rc5/...
+2025-10-11 15:02:22,412 - news_digest - INFO - [OK] Generated summary with URL: https://www.techmeme.com/251010/p1...
+2025-10-11 15:02:23,347 - news_digest - INFO - [OK] Generated summary with URL: https://economictimes.indiatimes.com/markets/exper...
+2025-10-11 15:02:24,462 - news_digest - INFO - [OK] Generated summary with URL: https://www.irishtimes.com/business/2025/10/10/ai-...
+2025-10-11 15:02:25,783 - news_digest - INFO - [OK] Generated summary with URL: https://www.egscomics.com/comic/falsekings-058...
+2025-10-11 15:02:27,476 - news_digest - INFO - [OK] Generated summary with URL: https://timesofindia.indiatimes.com/sports/nba/top...
+2025-10-11 15:02:28,873 - news_digest - INFO - [OK] Generated summary with URL: https://arstechnica.com/health/2025/10/more-federa...
+2025-10-11 15:02:30,134 - news_digest - INFO - [OK] Generated summary with URL: https://arstechnica.com/space/2025/10/putin-oks-pl...
+2025-10-11 15:02:31,902 - news_digest - INFO - [OK] Generated summary with URL: https://arstechnica.com/gadgets/2025/10/people-reg...
+2025-10-11 15:02:31,902 - news_digest - INFO - [BATCH] Generated 9 summaries, 0 errors
+2025-10-11 15:02:32,255 - news_digest - INFO - [CACHE] Cached 9 summaries
+2025-10-11 15:02:32,255 - news_digest - INFO - [FILTER] Valid summaries: 9 cached + 9 new = 18 total
+2025-10-11 15:02:32,255 - news_digest - INFO - [OK] Summarizer: Generated 18 summaries (9 cached, 9 new)
+2025-10-11 15:02:32,267 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-11 15:02:32,267 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 18 summaries
+2025-10-11 15:02:32,296 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-11 15:02:32,296 - news_digest - INFO - [TARGET] Priority Analysis: 5 high, 4 medium, 9 low
+2025-10-11 15:02:32,296 - news_digest - INFO - [OK] Orchestrator: Routing 18 summaries to Bias Analyst
+2025-10-11 15:02:32,296 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-11 15:02:32,296 - news_digest - INFO - [METRICS] Using orchestrator priority: 9 articles
+2025-10-11 15:02:32,516 - news_digest - INFO - [CACHE] Using 2 cached analyses, generating 9 new ones
+2025-10-11 15:04:14,915 - news_digest - INFO - [CACHE] Cached 9 bias analyses
+2025-10-11 15:04:14,915 - news_digest - INFO - [OK] Bias Analyst: Generated 11 analyses (2 cached, 9 new)
+2025-10-11 15:04:14,915 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-11 15:04:14,915 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 11 analyses
+2025-10-11 15:04:14,931 - news_digest - INFO - 🎨 Newsletter Composer: Creating newsletter
+2025-10-11 15:04:14,931 - news_digest - INFO - 📋 Processing 18 valid summaries with URLs out of 18 total
+2025-10-11 15:04:14,931 - news_digest - INFO - 🔍 Created 1 clusters with 8 total articles
+2025-10-11 15:04:58,857 - news_digest - INFO - ✅ Newsletter Composer: Created newsletter for categories ['technology']
+2025-10-11 15:04:58,865 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-11 15:04:58,865 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.33
+2025-10-11 15:04:58,865 - news_digest - INFO - [PROCESS] Added digest_id to final state: digest_20251011_150218
+2025-10-11 15:04:58,881 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_150218_newsletter.json
+2025-10-11 15:04:58,881 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 15:04:58,881 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 15:04:58,882 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-11 15:04:58,886 - news_digest - ERROR - Failed to create serializable state: Circular reference detected
+2025-10-11 15:04:58,902 - news_digest - WARNING - Failed to make object serializable: maximum recursion depth exceeded
+2025-10-11 15:05:01,405 - news_digest - INFO - [CACHE] Stored clean digest result: digest_20251011_150218
+2025-10-11 15:05:01,405 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_150218_newsletter.json
+2025-10-11 15:05:01,405 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 15:05:01,405 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 15:06:15,922 - news_digest - INFO - Received digest request for categories: ['politics']
+2025-10-11 15:06:15,922 - news_digest - INFO - [START] Starting LangGraph workflow for digest_20251011_150615...
+2025-10-11 15:06:15,922 - news_digest - INFO - [START] Starting news digest workflow
+2025-10-11 15:06:15,931 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-11 15:06:15,931 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-11 15:06:15,938 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-11 15:06:15,938 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-11 15:06:15,990 - news_digest - INFO - [CACHE] Using 13 cached articles
+2025-10-11 15:06:15,994 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-11 15:06:15,995 - news_digest - INFO - [OK] Orchestrator: Collection validated - 13 articles
+2025-10-11 15:06:16,000 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-11 15:06:16,000 - news_digest - INFO - [OK] Processed article with URL: https://www.politico.eu/article/emmanuel-macron-in...
+2025-10-11 15:06:16,000 - news_digest - INFO - [OK] Processed article with URL: https://economictimes.indiatimes.com/news/defence/...
+2025-10-11 15:06:16,000 - news_digest - INFO - [OK] Processed article with URL: https://english.khabarhub.com/2025/10/500718/...
+2025-10-11 15:06:16,000 - news_digest - INFO - [OK] Processed article with URL: https://mypeoplesreview.com/2025/10/10/govt-withdr...
+2025-10-11 15:06:16,000 - news_digest - INFO - [OK] Processed article with URL: https://economictimes.indiatimes.com/news/india/us...
+2025-10-11 15:06:16,000 - news_digest - INFO - [OK] Processed article with URL: https://www.thehindubusinessline.com/news/cough-sy...
+2025-10-11 15:06:16,000 - news_digest - INFO - [OK] Processed article with URL: https://www.christiantoday.com/news/people-are-ver...
+2025-10-11 15:06:16,005 - news_digest - INFO - [OK] Processed article with URL: https://www.yahoo.com/news/articles/macron-summons...
+2025-10-11 15:06:16,005 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/11/us/politics/tru...
+2025-10-11 15:06:16,005 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/10/us/politics/abr...
+2025-10-11 15:06:16,005 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/10/us/politics/tru...
+2025-10-11 15:06:16,013 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/10/us/politics/bos...
+2025-10-11 15:06:16,015 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/10/us/politics/car...
+2025-10-11 15:06:16,018 - news_digest - INFO - [OK] News Collector: Processed 13 articles
+2025-10-11 15:06:16,030 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-11 15:06:16,031 - news_digest - INFO - [OK] Orchestrator: Routing 13 articles to summarizer
+2025-10-11 15:06:16,031 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-11 15:06:16,299 - news_digest - INFO - [CACHE] Using 13 cached summaries, generating 13 new ones
+2025-10-11 15:06:18,406 - news_digest - INFO - [OK] Generated summary with URL: https://www.politico.eu/article/emmanuel-macron-in...
+2025-10-11 15:06:19,467 - news_digest - INFO - [OK] Generated summary with URL: https://economictimes.indiatimes.com/news/defence/...
+2025-10-11 15:06:20,507 - news_digest - INFO - [OK] Generated summary with URL: https://english.khabarhub.com/2025/10/500718/...
+2025-10-11 15:06:21,430 - news_digest - INFO - [OK] Generated summary with URL: https://mypeoplesreview.com/2025/10/10/govt-withdr...
+2025-10-11 15:06:22,363 - news_digest - INFO - [OK] Generated summary with URL: https://economictimes.indiatimes.com/news/india/us...
+2025-10-11 15:06:24,219 - news_digest - INFO - [OK] Generated summary with URL: https://www.thehindubusinessline.com/news/cough-sy...
+2025-10-11 15:06:25,177 - news_digest - INFO - [OK] Generated summary with URL: https://www.christiantoday.com/news/people-are-ver...
+2025-10-11 15:06:26,417 - news_digest - INFO - [OK] Generated summary with URL: https://www.yahoo.com/news/articles/macron-summons...
+2025-10-11 15:06:27,091 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/11/us/politics/tru...
+2025-10-11 15:06:28,195 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/10/us/politics/abr...
+2025-10-11 15:06:29,650 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/10/us/politics/tru...
+2025-10-11 15:06:31,200 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/10/us/politics/bos...
+2025-10-11 15:06:32,632 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/10/us/politics/car...
+2025-10-11 15:06:32,632 - news_digest - INFO - [BATCH] Generated 13 summaries, 0 errors
+2025-10-11 15:06:33,049 - news_digest - INFO - [CACHE] Cached 13 summaries
+2025-10-11 15:06:33,049 - news_digest - INFO - [FILTER] Valid summaries: 13 cached + 13 new = 26 total
+2025-10-11 15:06:33,049 - news_digest - INFO - [OK] Summarizer: Generated 26 summaries (13 cached, 13 new)
+2025-10-11 15:06:33,065 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-11 15:06:33,065 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 26 summaries
+2025-10-11 15:06:33,085 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-11 15:06:33,086 - news_digest - INFO - [TARGET] Priority Analysis: 19 high, 4 medium, 3 low
+2025-10-11 15:06:33,088 - news_digest - INFO - [OK] Orchestrator: Routing 26 summaries to Bias Analyst
+2025-10-11 15:06:33,088 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-11 15:06:33,088 - news_digest - INFO - [METRICS] Using orchestrator priority: 23 articles
+2025-10-11 15:06:33,603 - news_digest - INFO - [CACHE] Using 10 cached analyses, generating 23 new ones
+2025-10-11 15:10:17,607 - news_digest - INFO - [CACHE] Cached 23 bias analyses
+2025-10-11 15:10:17,607 - news_digest - INFO - [OK] Bias Analyst: Generated 33 analyses (10 cached, 23 new)
+2025-10-11 15:10:17,615 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-11 15:10:17,615 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 33 analyses
+2025-10-11 15:10:17,620 - news_digest - INFO - 🎨 Newsletter Composer: Creating newsletter
+2025-10-11 15:10:17,621 - news_digest - INFO - 📋 Processing 26 valid summaries with URLs out of 26 total
+2025-10-11 15:10:17,621 - news_digest - INFO - 🔍 Created 2 clusters with 11 total articles
+2025-10-11 15:11:02,295 - news_digest - INFO - ✅ Newsletter Composer: Created newsletter for categories ['politics']
+2025-10-11 15:11:02,296 - news_digest - INFO - [SUCCESS] Orchestrator: Finalizing workflow
+2025-10-11 15:11:02,296 - news_digest - INFO - [SUCCESS] Orchestrator: Workflow completed - Quality: 1.28
+2025-10-11 15:11:02,306 - news_digest - INFO - [PROCESS] Added digest_id to final state: digest_20251011_150615
+2025-10-11 15:11:02,309 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_150615_newsletter.json
+2025-10-11 15:11:02,310 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 15:11:02,310 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-11 15:11:02,310 - news_digest - INFO - [SUCCESS] News digest workflow completed successfully
+2025-10-11 15:11:02,315 - news_digest - ERROR - Failed to create serializable state: Circular reference detected
+2025-10-11 15:11:02,325 - news_digest - WARNING - Failed to make object serializable: maximum recursion depth exceeded
+2025-10-11 15:11:03,648 - news_digest - INFO - [CACHE] Stored clean digest result: digest_20251011_150615
+2025-10-11 15:11:03,651 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251011_150615_newsletter.json
+2025-10-11 15:11:03,653 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-11 15:11:03,653 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'

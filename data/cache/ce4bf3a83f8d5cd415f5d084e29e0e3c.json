@@ -1,0 +1,23 @@
+{
+  "key": "summary_eccc118fd168305f",
+  "category": "summaries",
+  "value": {
+    "article_id": "eccc118fd168305f",
+    "article_title": "Crystal Lake Premiere New Single & Music Video \"The Weight Of Sound\" From Upcoming New Album",
+    "summary": "Crystal Lake has released a new single titled \"The Weight Of Sound\" along with a music video. The band premiered the video for the single, which is part of their upcoming new album. The announcement was made on October 10, 2025, by LugalKiEn.",
+    "summary_length": 242,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T13:07:45.536134",
+    "source_url": "http://www.metalunderground.com/news/details.cfm?newsid=160216",
+    "original_source": "Metalunderground.com",
+    "content_analysis": {
+      "original_length": 205,
+      "compression_ratio": 1.1804878048780487
+    },
+    "content_hash": "f7d27173345f1d670362d537881d7144"
+  },
+  "created_at": "2025-10-11T13:07:48.894136",
+  "expires_at": "2025-10-12T13:07:48.894136",
+  "ttl_hours": 24
+}

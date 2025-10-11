@@ -1,0 +1,23 @@
+{
+  "key": "summary_b97e67a96c7b1dcd",
+  "category": "summaries",
+  "value": {
+    "article_id": "b97e67a96c7b1dcd",
+    "article_title": "Judge Signals She Is Likely to Order Abrego Garcia\u2019s Release Soon",
+    "summary": "A judge is indicating that Kilmar Armando Abrego Garcia is likely to be released soon, which would be his first time out of custody since August.",
+    "summary_length": 145,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T15:06:28.195667",
+    "source_url": "https://www.nytimes.com/2025/10/10/us/politics/abrego-garcia-hearing.html",
+    "original_source": "Rss",
+    "content_analysis": {
+      "original_length": 98,
+      "compression_ratio": 1.4795918367346939
+    },
+    "content_hash": "009d029018c47f735bf4c362d08928cd"
+  },
+  "created_at": "2025-10-11T15:06:32.939105",
+  "expires_at": "2025-10-12T15:06:32.939105",
+  "ttl_hours": 24
+}

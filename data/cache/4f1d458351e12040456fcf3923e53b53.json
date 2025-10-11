@@ -4,20 +4,20 @@
   "value": {
     "article_id": "5209df6bd6893822",
     "article_title": "Sister Jean, Loyola Chicago icon and basketball chaplain, dead at 106",
-    "summary": "Sister Jean, the iconic chaplain for Loyola Chicago's men's basketball team, passed away at the age of 106. Known for her role as a spiritual leader and supporter of the team, Sister Jean became a beloved figure in college basketball. Her death was confirmed by the school, marking the end of an era for the university and the sports community. Sister Jean's impact and influence extended beyond the basketball court, making her a revered and cherished individual among fans and players alike.",
-    "summary_length": 493,
+    "summary": "Sister Jean, the iconic Loyola Chicago men's basketball chaplain, whose real name was Jean Dolores Schmidt, has passed away at the age of 106. The school confirmed her death on Thursday. Sister Jean gained widespread recognition as a national sports figure for her role with the basketball team. She was known for her unwavering support and positive influence on the players and the community. Sister Jean's impact extended beyond the basketball court, making her a beloved and respected figure at Loyola Chicago.",
+    "summary_length": 513,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-11T10:12:04.983182",
+    "generated_at": "2025-10-11T14:16:08.102844",
     "source_url": "https://nypost.com/2025/10/10/sports/sister-jean-loyola-chicago-icon-and-basketball-chaplain-dead-at-106/",
     "original_source": "New York Post",
     "content_analysis": {
       "original_length": 211,
-      "compression_ratio": 2.3364928909952605
+      "compression_ratio": 2.4312796208530805
     },
     "content_hash": "7abbdcb24bace85f09384b6437e6ae17"
   },
-  "created_at": "2025-10-11T10:12:09.719309",
-  "expires_at": "2025-10-12T10:12:09.719309",
+  "created_at": "2025-10-11T14:16:13.035472",
+  "expires_at": "2025-10-12T14:16:13.035472",
   "ttl_hours": 24
 }

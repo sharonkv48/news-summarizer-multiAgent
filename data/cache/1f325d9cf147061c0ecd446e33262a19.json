@@ -1,0 +1,23 @@
+{
+  "key": "summary_632c660db6bddc2d",
+  "category": "summaries",
+  "value": {
+    "article_id": "632c660db6bddc2d",
+    "article_title": "First celebrity murdered on The Celebrity Traitors",
+    "summary": "Singer Paloma Faith became the first contestant to be murdered on the reality TV show \"The Celebrity Traitors.\" The killing occurred in plain sight during an hour-long episode of the show.",
+    "summary_length": 188,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T13:07:46.426552",
+    "source_url": "https://www.rte.ie/entertainment/2025/1010/1537815-the-celebrity-traitors/",
+    "original_source": "RTE",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 0.8826291079812206
+    },
+    "content_hash": "a96bd1ec564136a83e9b573ec538e081"
+  },
+  "created_at": "2025-10-11T13:07:48.926296",
+  "expires_at": "2025-10-12T13:07:48.926296",
+  "ttl_hours": 24
+}

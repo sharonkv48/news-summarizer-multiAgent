@@ -1,0 +1,23 @@
+{
+  "key": "summary_36b6cebdf9601bc5",
+  "category": "summaries",
+  "value": {
+    "article_id": "36b6cebdf9601bc5",
+    "article_title": "Bigg Boss 19: Actor Johnny Lever\u2019s daughter and comedian Jamie Lever to grace the show",
+    "summary": "Comedian Jamie Lever, daughter of actor Johnny Lever, will be appearing on Bigg Boss 19 for a special weekend episode. Viewers can look forward to her entertaining presence on the show.",
+    "summary_length": 185,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T13:07:44.289018",
+    "source_url": "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-19-actor-johnny-levers-daughter-and-comedian-jamie-lever-to-grace-the-show/articleshow/124446446.cms",
+    "original_source": "The Times of India",
+    "content_analysis": {
+      "original_length": 211,
+      "compression_ratio": 0.8767772511848341
+    },
+    "content_hash": "fd6fe57c74d523cf99ecf21c87903f4a"
+  },
+  "created_at": "2025-10-11T13:07:48.865095",
+  "expires_at": "2025-10-12T13:07:48.865095",
+  "ttl_hours": 24
+}

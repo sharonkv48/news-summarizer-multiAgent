@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_c35e3564ced2fee3",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "c35e3564ced2fee3",
+    "article_title": "'People are very afraid,' says missionary after Syrian election sparks violence in Aleppo",
+    "analysis_text": "1. **Political Leaning Assessment**: \n   - **Assessment**: Unknown\n   - **Confidence Level**: High\n   - **Rationale**: The content provided does not explicitly align with any specific political ideology or perspective. It merely reports on an event (elections and subsequent violence) without delving into policy implications or ideological debates.\n\n2. **Sentiment Analysis**:\n   - **Assessment**: Negative\n   - **Examples**: The use of phrases like \"violence has surged\" and \"people are very afraid\" contributes to a negative tone. The focus on unrest and fear among the population following the election underscores a pessimistic view of the situation.\n\n3. **Factuality Score and Evidence Quality**:\n   - **Assessment**: Medium\n   - **Rationale**: The article mentions specific events such as \"Syria's first parliamentary election since Bashar al-Assad's fall\" and the resulting \"violence in Aleppo.\" However, it lacks detailed evidence or sources to verify these claims, such as specific incidents of violence, statistical data, or quotes from multiple perspectives.\n\n4. **Specific Bias Indicators Found**:\n   - **Emotional or Loaded Language**: Terms like \"very afraid\" and \"surged\" evoke strong emotional responses, which can influence the reader's perception.\n   - **One-sided Presentation**: The article primarily presents the negative consequences of the election without discussing any positive outcomes or broader context.\n   - **Selective Reporting or Omissions**: There is no mention of what led to the elections, the parties involved, or the government's response to the violence, which could provide a more balanced view.\n\n5. **Overall Objectivity Assessment**:\n   - **Assessment**: The article leans towards being less objective due to its use of emotionally charged language and lack of comprehensive coverage of the event. While it reports on specific occurrences, the absence of a broader context and multiple viewpoints limits its objectivity.\n\nIn summary, the news content provided has an unknown political leaning with a high confidence level, a negative sentiment, a medium factuality score, and shows signs of bias through emotional language and selective reporting. The overall objectivity is compromised by these factors.",
+    "priority": "high",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-11T15:08:54.415777",
+    "political_leaning": "center",
+    "sentiment": "positive",
+    "factuality_score": 0.8,
+    "bias_confidence": "high",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "faebcdad1a8bacb67f10f840dbefc188"
+  },
+  "created_at": "2025-10-11T15:10:17.379157",
+  "expires_at": "2025-10-13T15:10:17.379157",
+  "ttl_hours": 48
+}

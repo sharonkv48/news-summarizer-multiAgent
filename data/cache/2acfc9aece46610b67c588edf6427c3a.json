@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_54ad7567430e6d4b",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "54ad7567430e6d4b",
+    "article_title": "Music turns Macabre in supernatural thriller Nishir Daak",
+    "analysis_text": "### 1. Political Leaning Assessment:\n- **Political Leaning:** Unknown\n- **Confidence Level:** High\n\n**Explanation:** The content provided does not contain any political references, ideologies, or language that could be associated with a specific political leaning. It focuses solely on the description of a film, which is a non-political subject.\n\n### 2. Sentiment Analysis:\n- **Sentiment:** Neutral\n\n**Explanation:** The text simply states facts about the release of a new film by Director Joydeep Mukherjee, describing it as a horror thriller with a supernatural storyline and music that adds a macabre element. There are no positive or negative judgments or emotionally charged language used to describe the film, its content, or its creators.\n\n### 3. Factuality Score and Evidence Quality Assessment:\n- **Factuality Assessment:** High\n\n**Explanation:** The information provided is straightforward and factual, mentioning the release of a film, its director, and a brief description of its setting and thematic elements. There are no claims that require external verification or appear to be speculative.\n\n### 4. Specific Bias Indicators Found in the Text:\n- **Bias Indicators:** None\n\n**Explanation:** The text does not exhibit emotional or loaded language, one-sided presentation, selective reporting, framing, or rhetorical devices. It maintains a neutral and informative tone throughout, focusing solely on the details of the film without any apparent bias.\n\n### 5. Overall Objectivity Assessment:\n- **Objectivity:** High\n\n**Explanation:** The content is objective, providing essential information about a new film without any subjective commentary, biased framing, or manipulation. The language is straightforward and factual, suitable for an audience seeking information about the film's release and thematic elements.\n\nIn conclusion, the analysis of the provided text shows that it is politically neutral, factually accurate, and free from bias, maintaining a high level of objectivity.",
+    "priority": "medium",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-11T13:07:58.892932",
+    "political_leaning": "center",
+    "sentiment": "positive",
+    "factuality_score": 0.7,
+    "bias_confidence": "high",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "087b29a47bced7e3efcc677b15eb155e"
+  },
+  "created_at": "2025-10-11T13:08:07.402682",
+  "expires_at": "2025-10-13T13:08:07.402682",
+  "ttl_hours": 48
+}
