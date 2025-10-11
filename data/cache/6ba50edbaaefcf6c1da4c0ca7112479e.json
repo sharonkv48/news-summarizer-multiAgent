@@ -4,20 +4,20 @@
   "value": {
     "article_id": "42b7b3c6a460357e",
     "article_title": "He Was Expected to Get Alzheimer\u2019s 25 Years Ago. Why Hasn\u2019t He?",
-    "summary": "Scientists are studying Doug Whitney, who was predicted to develop Alzheimer's 25 years ago but has not shown signs of the disease. They are investigating his biology to uncover potential protective factors against dementia. This research aims to identify new strategies for treating or preventing Alzheimer's in the future.",
-    "summary_length": 324,
+    "summary": "Scientists are studying Doug Whitney, who was expected to develop Alzheimer's 25 years ago but has not, to understand the biological factors protecting him from dementia. This research aims to uncover insights that could potentially lead to new treatments or preventive measures for Alzheimer's disease in the future.",
+    "summary_length": 317,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-11T14:47:16.953664",
+    "generated_at": "2025-10-11T20:09:40.540705",
     "source_url": "https://www.nytimes.com/2025/10/07/health/alzheimers-gene-mutation.html",
     "original_source": "Rss",
     "content_analysis": {
       "original_length": 187,
-      "compression_ratio": 1.732620320855615
+      "compression_ratio": 1.695187165775401
     },
     "content_hash": "74deb305b5fabca2919f2ec88ddc85b8"
   },
-  "created_at": "2025-10-11T14:47:17.091578",
-  "expires_at": "2025-10-12T14:47:17.091578",
+  "created_at": "2025-10-11T20:09:40.710268",
+  "expires_at": "2025-10-12T20:09:40.710268",
   "ttl_hours": 24
 }

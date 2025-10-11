@@ -4,20 +4,20 @@
   "value": {
     "article_id": "89e715fc388fe75a",
     "article_title": "Chinese Surgeons Perform First Pig-to-Human Liver Transplant",
-    "analysis_text": "1. **Political Leaning Assessment:**\n   - **Assessment:** Unknown\n   - **Confidence Level:** High\n   - **Rationale:** The content provided focuses solely on a medical procedure and does not delve into any political issues, ideologies, or policies. It lacks any mention of political figures, institutions, or implications that could suggest a leaning towards any political spectrum.\n\n2. **Sentiment Analysis:**\n   - **Assessment:** Neutral\n   - **Examples:** The text is purely factual, stating that \"Chinese surgeons at Xijing Hospital of the Air Force Medical University transplanting a genetically modified pig kidney into a brain-dead recipient last year.\" There is no use of positive or negative language that conveys emotions or opinions about the event.\n\n3. **Factuality Score and Evidence Quality Assessment:**\n   - **Assessment:** Medium\n   - **Rationale:** The statement mentions a specific event (transplantation of a genetically modified pig kidney) and identifies the institution involved (Xijing Hospital of the Air Force Medical University). However, it lacks details such as the date of the event, the names of the surgeons, or outcomes of the transplant, which are necessary to verify the claim fully.\n\n4. **Specific Bias Indicators Found in the Text:**\n   - **Indicators:** None\n   - **Explanation:** The text does not exhibit emotional or loaded language, one-sided presentation, selective reporting, or framing that favors one perspective. It simply reports on a medical procedure without any evident bias.\n\n5. **Overall Objectivity Assessment:**\n   - **Assessment:** Objective\n   - **Rationale:** The content is straightforward and factual, providing information about a medical procedure without any subjective commentary or biased framing. It sticks to reporting an event without attempting to manipulate the reader\u2019s perception.\n\nIn conclusion, the news content provided is objective, with a neutral sentiment and a medium level of factuality due to some missing details for full verification. There is no discernible political leaning or bias in the text.",
+    "analysis_text": "**1. Political Leaning Assessment:**\n   - **Assessment:** Unknown\n   - **Confidence Level:** High\n   - **Rationale:** The content provided does not engage with political topics or ideologies. It strictly discusses a medical procedure, which is not inherently political.\n\n**2. Sentiment Analysis:**\n   - **Assessment:** Neutral\n   - **Examples:** The text simply states a fact about a medical procedure (\"Chinese surgeons at Xijing Hospital of the Air Force Medical University transplanting a genetically modified pig kidney into a brain-dead recipient last year.\") without expressing any opinions or emotional language.\n\n**3. Factuality Score and Evidence Quality Assessment:**\n   - **Assessment:** Medium\n   - **Rationale:** The statement mentions a specific event (transplantation of a genetically modified pig kidney) and identifies the location and institution involved (Xijing Hospital of the Air Force Medical University). However, it lacks details such as the date of the event, the names of the surgeons, or outcomes of the transplant, which would help verify the claim.\n\n**4. Specific Bias Indicators Found in the Text:**\n   - **Indicators:** None\n   - **Explanation:** The text is straightforward and lacks emotional language, rhetorical devices, or framing that could indicate bias. It does not present the information in a way that clearly favors one perspective over another.\n\n**5. Overall Objectivity Assessment:**\n   - **Assessment:** High\n   - **Rationale:** The content is factual and presents information without bias. It lacks depth and detail but does not manipulate information or present it in a biased manner.\n\nIn summary, the news content provided is politically neutral, factually medium due to some missing details, and objectively presented without any discernible bias. The sentiment of the text is neutral, focusing solely on reporting a medical event without any additional commentary or emotional expression.",
     "priority": "medium",
     "model_used": "gpt-4",
-    "analyzed_at": "2025-10-11T14:47:46.751096",
+    "analyzed_at": "2025-10-11T20:09:58.382985",
     "political_leaning": "center",
-    "sentiment": "positive",
+    "sentiment": "neutral",
     "factuality_score": 0.8,
-    "bias_confidence": "high",
+    "bias_confidence": "low",
     "bias_indicators": [],
     "key_findings": [],
     "analysis_quality": "medium",
     "content_hash": "b725d07700f50047fa1c674e93dc22f3"
   },
-  "created_at": "2025-10-11T14:47:46.804159",
-  "expires_at": "2025-10-13T14:47:46.804159",
+  "created_at": "2025-10-11T20:10:19.451901",
+  "expires_at": "2025-10-13T20:10:19.451901",
   "ttl_hours": 48
 }

@@ -4,7 +4,7 @@ from langgraph.graph.message import add_messages
 import operator
 
 class NewsState(TypedDict):
-    """Main state for news processing workflow"""
+    """Enhanced state for news processing workflow with new agents"""
     
     # Input parameters
     categories: List[str]
@@ -27,9 +27,22 @@ class NewsState(TypedDict):
     bias_analyses: List[Dict[str, Any]]
     bias_analysis_errors: List[str]
     
+    # NEW: Pattern analysis phase
+    pattern_analyses: List[Dict[str, Any]]
+    pattern_analysis_errors: List[str]
+    
+    # NEW: Context interpretation phase
+    context_analyses: Dict[str, Any]
+    context_errors: List[str]
+    
+    # NEW: Voice application phase
+    voiced_content: Dict[str, Any]
+    voice_errors: List[str]
+    
     # Synthesis phase
     clusters: List[Dict[str, Any]]
     newsletter_content: Optional[Dict[str, Any]]
+    enhanced_newsletter_content: Optional[Dict[str, Any]]  # NEW
     synthesis_errors: List[str]
     
     # Output phase
@@ -45,12 +58,13 @@ class NewsState(TypedDict):
     validation_passed: Dict[str, bool]
     quality_scores: Dict[str, float]
     
-    # Additional metadata for tracking
+    # Enhanced metadata
     orchestrator_decisions: List[Dict[str, Any]]
     workflow_started_at: str
+    digest_id: str
 
 def create_initial_state(categories: List[str], max_articles: int, user_preferences: Dict = None) -> NewsState:
-    """Create a properly initialized state with all required fields"""
+    """Create a properly initialized state with all enhanced fields"""
     return NewsState(
         categories=categories,
         max_articles=max_articles,
@@ -65,8 +79,15 @@ def create_initial_state(categories: List[str], max_articles: int, user_preferen
         summarization_errors=[],
         bias_analyses=[],
         bias_analysis_errors=[],
+        pattern_analyses=[],  # NEW
+        pattern_analysis_errors=[],  # NEW
+        context_analyses={},  # NEW
+        context_errors=[],  # NEW
+        voiced_content={},  # NEW
+        voice_errors=[],  # NEW
         clusters=[],
         newsletter_content=None,
+        enhanced_newsletter_content=None,  # NEW
         synthesis_errors=[],
         final_output=None,
         output_errors=[],
@@ -77,6 +98,7 @@ def create_initial_state(categories: List[str], max_articles: int, user_preferen
         retry_count={},
         validation_passed={},
         quality_scores={},
-        orchestrator_decisions=[],  # ← ADD THIS LINE
-        workflow_started_at=datetime.now().isoformat()  # ← ADD THIS LINE
+        orchestrator_decisions=[],
+        workflow_started_at=datetime.now().isoformat(),
+        digest_id=""
     )

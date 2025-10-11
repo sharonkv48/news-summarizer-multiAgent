@@ -1,0 +1,23 @@
+{
+  "key": "summary_f998733a1e4b0593",
+  "category": "summaries",
+  "value": {
+    "article_id": "f998733a1e4b0593",
+    "article_title": "Searching for Meaning in the Gold Rally",
+    "summary": "Ray Dalio, founder of Bridgewater Associates, stated at a conference that gold is a safer investment than the U.S. dollar. This comment comes amid a rally in the price of gold, prompting investors to seek meaning and understanding in the precious metal's value compared to traditional currencies like the dollar. Dalio's perspective adds to the ongoing debate about the role of gold as a safe-haven asset and its attractiveness in times of economic uncertainty.",
+    "summary_length": 461,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T22:28:53.272396",
+    "source_url": "https://www.nytimes.com/2025/10/11/business/dealbook/gold-prices-paradox.html",
+    "original_source": "Rss",
+    "content_analysis": {
+      "original_length": 122,
+      "compression_ratio": 3.778688524590164
+    },
+    "content_hash": "9270831e11655dfec30890ac3575de38"
+  },
+  "created_at": "2025-10-11T22:28:57.109479",
+  "expires_at": "2025-10-12T22:28:57.109479",
+  "ttl_hours": 24
+}

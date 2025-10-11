@@ -1,0 +1,23 @@
+{
+  "key": "summary_9a81b0a11928c04b",
+  "category": "summaries",
+  "value": {
+    "article_id": "9a81b0a11928c04b",
+    "article_title": "The N.B.A. Returns to China After Six Years",
+    "summary": "The N.B.A. has made a return to China after a six-year absence following a tweet controversy in 2019. The league's comeback was orchestrated by various stakeholders behind the scenes. The return took place in Macau, as reported by Tania Ganguli, a business reporter for the New York Times.",
+    "summary_length": 289,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T22:28:55.644121",
+    "source_url": "https://www.nytimes.com/video/business/100000010432919/the-nba-returns-to-china-after-six-years.html",
+    "original_source": "Rss",
+    "content_analysis": {
+      "original_length": 230,
+      "compression_ratio": 1.2565217391304349
+    },
+    "content_hash": "6f1f9afc0e366f74a605d0a4d9051b47"
+  },
+  "created_at": "2025-10-11T22:28:57.224735",
+  "expires_at": "2025-10-12T22:28:57.224735",
+  "ttl_hours": 24
+}

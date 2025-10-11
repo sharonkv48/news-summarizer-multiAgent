@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_b230b30faa94a48a",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "b230b30faa94a48a",
+    "article_title": "Preeminent SOL Treasury Vehicle, Solana Company (NASDAQ:HSDT), Adds Coinbase, BitGo, and Anchorage Digital as Custodians",
+    "analysis_text": "### Political Leaning Assessment:\n- **Leaning: Unknown**\n- **Confidence Level: High**\n- **Rationale:** The content provided focuses solely on a business development involving Solana Company and does not touch upon any political issues, ideologies, or policies. It strictly discusses a corporate partnership, which does not inherently align with any specific political leaning.\n\n### Sentiment Analysis:\n- **Sentiment: Neutral**\n- **Examples:** The text reports on a business agreement between Solana Company and three custodians. It mentions the aim to \"enhance the security and management of Solana's assets,\" which is a straightforward statement of intent rather than a sentiment-laden comment. There are no overtly positive or negative tones; it simply informs the reader of a corporate action.\n\n### Factuality Score and Evidence Quality Assessment:\n- **Factuality: High**\n- **Evidence Quality: High**\n- **Rationale:** The article provides specific details about the partnership, including the names of the companies involved (Coinbase, BitGo, and Anchorage Digital) and the date of the announcement (October 10, 2025). These are verifiable pieces of information that can be checked for accuracy, assuming the date is in the future relative to the current date.\n\n### Specific Bias Indicators Found in the Text:\n- **Bias Indicators: None Detected**\n- **Rationale:** The text does not use emotional or loaded language, nor does it present information in a one-sided manner. It does not omit key facts that would be necessary to understand the news fully, nor does it frame the information in a way that favors one perspective over another.\n\n### Overall Objectivity Assessment:\n- **Objectivity: High**\n- **Rationale:** The content is presented in a straightforward, factual manner without any apparent bias. It sticks to reporting the specifics of a business development without editorializing or presenting the information in a skewed manner.\n\nIn conclusion, the news content analyzed is politically neutral, maintains a neutral sentiment, and exhibits high factuality and objectivity. There are no significant bias indicators present in the text.",
+    "priority": "medium",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-11T22:29:55.538037",
+    "political_leaning": "center",
+    "sentiment": "positive",
+    "factuality_score": 0.8,
+    "bias_confidence": "high",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "7ada9732a945e3e69f53c783f8e5f573"
+  },
+  "created_at": "2025-10-11T22:30:09.907789",
+  "expires_at": "2025-10-13T22:30:09.907789",
+  "ttl_hours": 48
+}

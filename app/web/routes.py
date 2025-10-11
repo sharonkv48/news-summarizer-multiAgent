@@ -20,6 +20,16 @@ class DigestRequest(BaseModel):
     max_articles: int = Field(default=20, ge=1, le=100, description="Maximum articles to process")
     user_preferences: Optional[dict] = Field(default={}, description="User preferences for personalization")
 
+# Add enhanced options to user_preferences examples:
+"""
+Enhanced User Preferences Example:
+{
+  "newsletter_template": "analytical",  // analytical, narrative, comprehensive
+  "collection_strategy": "balanced",
+  "voice_profile": "informed_analyst"   // informed_analyst, witty_observer, skeptical_investigator, concise_reporter
+}
+"""
+
 class DigestResponse(BaseModel):
     digest_id: str
     status: str
@@ -57,9 +67,13 @@ def _create_serializable_state(state: Dict[str, Any]) -> Dict[str, Any]:
         return {
             "digest_id": state.get("digest_id"),
             "newsletter_content": state.get("newsletter_content"),
+            "enhanced_newsletter_content": state.get("enhanced_newsletter_content"),
             "final_output": state.get("final_output"),
             "summaries_count": len(state.get("summaries", [])),
             "bias_analyses_count": len(state.get("bias_analyses", [])),
+            "pattern_analyses_count": len(state.get("pattern_analyses", [])),
+            "context_analyses_count": len(state.get("context_analyses", {}).get("articles", [])),
+            "voiced_content_count": len(state.get("voiced_content", {}).get("summaries", [])),
             "processed_articles_count": len(state.get("processed_articles", []))
         }
 
@@ -77,9 +91,9 @@ def _json_serializer(obj):
 
 @router.post("/digest", response_model=DigestResponse)
 async def generate_digest(request: DigestRequest):
-    """Generate a news digest with the specified parameters"""
+    """Generate a news digest with enhanced analytical layers"""
     try:
-        logger.info(f"Received digest request for categories: {request.categories}")
+        logger.info(f"Received enhanced digest request for categories: {request.categories}")
         
         # Validate categories
         valid_categories = ["technology", "business", "politics", "science", "health", "sports", "entertainment"]
@@ -91,12 +105,22 @@ async def generate_digest(request: DigestRequest):
                 detail=f"Invalid categories: {invalid_categories}. Valid categories: {valid_categories}"
             )
         
+        # Validate voice profile if provided
+        if request.user_preferences and "voice_profile" in request.user_preferences:
+            valid_voices = ["informed_analyst", "witty_observer", "skeptical_investigator", "concise_reporter"]
+            if request.user_preferences["voice_profile"] not in valid_voices:
+                raise HTTPException(
+                    status_code=400,
+                    detail=f"Invalid voice profile. Valid options: {valid_voices}"
+                )
+        
         # [OK] FIX: Create digest_id first
         digest_id = f"digest_{datetime.now().strftime('%Y%m%d_%H%M%S')}"
         
-        # Create properly initialized state
+        # Use proper state initialization
         from app.core.state import create_initial_state
         
+        # Create properly initialized state
         initial_state = create_initial_state(
             categories=request.categories,
             max_articles=request.max_articles,
@@ -106,13 +130,13 @@ async def generate_digest(request: DigestRequest):
         # [OK] FIX: Set digest_id in initial state
         initial_state["digest_id"] = digest_id
         
-        logger.info(f"[START] Starting LangGraph workflow for {digest_id}...")
+        logger.info("🚀 Starting Enhanced LangGraph workflow...")
         
-        # Run the workflow
+        # Run the enhanced workflow
         try:
             final_state = await news_digest_graph.run(initial_state)
         except Exception as e:
-            logger.error(f"[ERROR] LangGraph workflow failed: {str(e)}", exc_info=True)
+            logger.error(f"❌ Enhanced workflow failed: {str(e)}", exc_info=True)
             raise HTTPException(status_code=500, detail=f"Workflow execution failed: {str(e)}")
         
         # [OK] FIX: Ensure digest_id is preserved in final_state
@@ -123,8 +147,8 @@ async def generate_digest(request: DigestRequest):
         # Store the result
         await _store_digest_result(final_state)
         
-        # Export to files
-        newsletter_content = final_state.get("newsletter_content")
+        # Export to files - check both newsletter_content and enhanced_newsletter_content
+        newsletter_content = final_state.get("enhanced_newsletter_content") or final_state.get("newsletter_content")
         if newsletter_content:
             from app.services.storage import newsletter_exporter
             try:
@@ -135,13 +159,13 @@ async def generate_digest(request: DigestRequest):
             except Exception as export_error:
                 logger.error(f"Newsletter export failed: {export_error}")
         
-        # Calculate estimated time
+        # Calculate estimated time (rounded)
         estimated_time = final_state.get("final_output", {}).get("workflow_duration", 0)
         
         return DigestResponse(
-            digest_id=digest_id,  # [OK] Use the known digest_id
+            digest_id=final_state.get("digest_id", digest_id),
             status="completed",
-            message="Digest generation completed successfully",
+            message="Enhanced digest generation completed successfully",
             estimated_time=round(estimated_time),
             websocket_url=f"/api/v1/ws/digest-progress/{digest_id}"
         )
@@ -149,7 +173,7 @@ async def generate_digest(request: DigestRequest):
     except HTTPException:
         raise
     except Exception as e:
-        logger.error(f"Error generating digest: {str(e)}", exc_info=True)
+        logger.error(f"Error generating enhanced digest: {str(e)}", exc_info=True)
         raise HTTPException(status_code=500, detail=f"Failed to generate digest: {str(e)}")
 
 @router.get("/sources")
@@ -186,11 +210,14 @@ async def websocket_digest_progress(websocket: WebSocket, digest_id: str):
         })
         
         # TODO: Integrate with actual workflow progress
-        # For now, simulate progress updates
+        # For now, simulate enhanced progress updates
         progress_steps = [
-            {"step": "collecting_news", "progress": 25, "message": "Fetching news articles..."},
-            {"step": "summarizing", "progress": 50, "message": "Generating summaries..."},
-            {"step": "analyzing_bias", "progress": 75, "message": "Analyzing perspectives..."},
+            {"step": "collecting_news", "progress": 15, "message": "Fetching news articles..."},
+            {"step": "summarizing", "progress": 30, "message": "Generating summaries..."},
+            {"step": "analyzing_bias", "progress": 45, "message": "Analyzing perspectives..."},
+            {"step": "analyzing_patterns", "progress": 60, "message": "Identifying patterns..."},
+            {"step": "adding_context", "progress": 75, "message": "Adding context..."},
+            {"step": "applying_voice", "progress": 90, "message": "Applying editorial voice..."},
             {"step": "synthesizing", "progress": 100, "message": "Creating final digest..."},
         ]
         
@@ -208,7 +235,7 @@ async def websocket_digest_progress(websocket: WebSocket, digest_id: str):
         await websocket.send_json({
             "type": "completed",
             "digest_id": digest_id,
-            "message": "Digest generation completed successfully"
+            "message": "Enhanced digest generation completed successfully"
         })
         
     except WebSocketDisconnect:
@@ -258,7 +285,8 @@ async def export_digest(
         if not digest_data:
             raise HTTPException(status_code=404, detail=f"Digest not found: {digest_id}")
         
-        newsletter = digest_data.get("newsletter_content", {})
+        # Check both newsletter_content and enhanced_newsletter_content
+        newsletter = digest_data.get("enhanced_newsletter_content") or digest_data.get("newsletter_content", {})
         
         if not newsletter:
             raise HTTPException(status_code=404, detail=f"No newsletter content found for: {digest_id}")
@@ -316,17 +344,21 @@ async def get_digest(digest_id: str):
             
             raise HTTPException(status_code=404, detail=f"Digest not found: {digest_id}")
         
-        # Return real data
+        # Return real data with enhanced content
         return {
             "digest_id": digest_id,
             "status": "completed",
-            "newsletter": digest_data.get("newsletter_content", {}),
+            "newsletter": digest_data.get("enhanced_newsletter_content") or digest_data.get("newsletter_content", {}),
             "metadata": digest_data.get("final_output", {}),
             "workflow_data": {
                 "articles_processed": len(digest_data.get("processed_articles", [])),
                 "summaries_generated": len(digest_data.get("summaries", [])),
-                "analyses_completed": len(digest_data.get("bias_analyses", [])),
-                "workflow_duration": digest_data.get("final_output", {}).get("workflow_duration", 0)
+                "bias_analyses_completed": len(digest_data.get("bias_analyses", [])),
+                "patterns_identified": len(digest_data.get("pattern_analyses", [])),
+                "context_analyses_completed": len(digest_data.get("context_analyses", {}).get("articles", [])),
+                "content_voiced": len(digest_data.get("voiced_content", {}).get("summaries", [])),
+                "workflow_duration": digest_data.get("final_output", {}).get("workflow_duration", 0),
+                "enhancements_applied": bool(digest_data.get("enhanced_newsletter_content"))
             }
         }
         
@@ -335,3 +367,73 @@ async def get_digest(digest_id: str):
     except Exception as e:
         logger.error(f"Failed to retrieve digest {digest_id}: {str(e)}")
         raise HTTPException(status_code=500, detail=f"Failed to retrieve digest: {str(e)}")
+
+# Add endpoint to get available voice profiles
+@router.get("/voice-profiles")
+async def get_voice_profiles():
+    """Get available editorial voice profiles"""
+    try:
+        from app.agents.voice_agent import voice_agent
+        return voice_agent.get_available_voices()
+    except Exception as e:
+        logger.error(f"Failed to get voice profiles: {str(e)}")
+        # Fallback response
+        return {
+            "voice_profiles": [
+                {
+                    "id": "informed_analyst",
+                    "name": "Informed Analyst",
+                    "description": "Balanced, analytical perspective with deep insights"
+                },
+                {
+                    "id": "witty_observer", 
+                    "name": "Witty Observer",
+                    "description": "Engaging, conversational tone with clever observations"
+                },
+                {
+                    "id": "skeptical_investigator",
+                    "name": "Skeptical Investigator", 
+                    "description": "Critical, questioning approach that challenges assumptions"
+                },
+                {
+                    "id": "concise_reporter",
+                    "name": "Concise Reporter",
+                    "description": "Direct, factual reporting without embellishment"
+                }
+            ]
+        }
+
+# Add endpoint to get enhanced newsletter templates
+@router.get("/newsletter-templates")
+async def get_newsletter_templates():
+    """Get available newsletter templates"""
+    try:
+        from app.agents.enhanced_newsletter_composer import enhanced_newsletter_composer
+        return enhanced_newsletter_composer.newsletter_templates
+    except Exception as e:
+        logger.error(f"Failed to get newsletter templates: {str(e)}")
+        # Fallback response
+        return {
+            "templates": [
+                {
+                    "id": "analytical",
+                    "name": "Analytical Digest",
+                    "description": "In-depth analysis with pattern recognition and contextual insights"
+                },
+                {
+                    "id": "narrative", 
+                    "name": "Narrative Story",
+                    "description": "Story-driven format that connects related news developments"
+                },
+                {
+                    "id": "comprehensive",
+                    "name": "Comprehensive Overview",
+                    "description": "Complete coverage with multiple perspectives and deep dives"
+                },
+                {
+                    "id": "executive",
+                    "name": "Executive Briefing", 
+                    "description": "Concise, action-oriented summary for busy professionals"
+                }
+            ]
+        }

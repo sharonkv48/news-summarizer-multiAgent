@@ -1,0 +1,23 @@
+{
+  "key": "summary_e9045ab69b60b8a7",
+  "category": "summaries",
+  "value": {
+    "article_id": "e9045ab69b60b8a7",
+    "article_title": "Creator Economy to Reach $600B by 2030: ThriveCart Creator Report Highlights AI and Specialization will Fuel Growth",
+    "summary": "ThriveCart's 2025 Creator Economy Industry Report predicts the creator economy will grow to $600 billion by 2030. The report emphasizes the importance of niche expertise, measurable ROI, and AI in reshaping the future of work for creators. It suggests that utilizing the right tools can help creators scale their businesses. The growth of the creator economy is expected to be driven by AI technology and specialization.",
+    "summary_length": 420,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T22:28:50.010671",
+    "source_url": "https://financialpost.com/globe-newswire/creator-economy-to-reach-600b-by-2030-thrivecart-creator-report-highlights-ai-and-specialization-will-fuel-growth",
+    "original_source": "Financial Post",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.971830985915493
+    },
+    "content_hash": "ec1ffe23d9710997dcfc6c6436d25572"
+  },
+  "created_at": "2025-10-11T22:28:56.997560",
+  "expires_at": "2025-10-12T22:28:56.997560",
+  "ttl_hours": 24
+}

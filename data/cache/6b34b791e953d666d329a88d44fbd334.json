@@ -1,0 +1,23 @@
+{
+  "key": "summary_6d6d3a93259f0cb7",
+  "category": "summaries",
+  "value": {
+    "article_id": "6d6d3a93259f0cb7",
+    "article_title": "Turn-Based Tactical Warfare Wargroove 2 Drops a Pocket Edition Globally",
+    "summary": "Chucklefish has released Wargroove 2: Pocket Edition globally for Android devices, marking their third major title on mobile platforms. The turn-based tactical warfare game is now available for players to enjoy on the go.",
+    "summary_length": 221,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T18:39:00.355888",
+    "source_url": "https://www.droidgamers.com/news/wargroove-2-pocket-edition/",
+    "original_source": "DroidGamers",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.0327102803738317
+    },
+    "content_hash": "a6fe3c1cf0aadbd76c075cc5e25198b2"
+  },
+  "created_at": "2025-10-11T18:39:04.401759",
+  "expires_at": "2025-10-12T18:39:04.401759",
+  "ttl_hours": 24
+}

@@ -480,6 +480,51 @@ def extract_clean_title(title_text):
     
     return main_title
 
+def display_newsletter(newsletter_data):
+    """Display newsletter with progressive disclosure - basic sections first, enhanced analysis collapsible"""
+    sections = newsletter_data.get('sections', {})
+    
+    # Always show basic sections
+    if 'header' in sections:
+        st.header(sections['header'].get('title', 'News Digest'))
+        st.write(sections['header'].get('overview', ''))
+    
+    # Top Stories (Summaries)
+    if 'top_stories' in sections:
+        st.subheader("📰 Top Stories")
+        for story in sections['top_stories'].get('stories', []):
+            st.write(f"**{story.get('headline', '')}**")
+            st.write(story.get('summary', ''))
+            st.write("---")
+    
+    # Quick Briefs
+    if 'quick_briefs' in sections:
+        st.subheader("📋 Quick Briefs") 
+        for brief in sections['quick_briefs'].get('briefs', []):
+            st.write(f"• **{brief.get('headline', '')}**: {brief.get('brief', '')}")
+    
+    # Analysis & Insights (Existing)
+    if 'analysis_insights' in sections:
+        st.subheader("🔍 Analysis & Insights")
+        st.write(sections['analysis_insights'].get('content', ''))
+    
+    # Enhanced Analysis (Collapsible)
+    if 'enhanced_analysis' in sections:
+        enhanced_section = sections['enhanced_analysis']
+        
+        # Create expandable section
+        with st.expander(f"🚀 Enhanced Analysis ({enhanced_section.get('summary', 'Deep Insights')})", expanded=False):
+            st.markdown(enhanced_section.get('content', ''))
+            
+            # Show what's included
+            sections_included = enhanced_section.get('sections_included', {})
+            if any(sections_included.values()):
+                st.caption("Includes: " + ", ".join(
+                    [key.replace('_', ' ').title() 
+                     for key, included in sections_included.items() 
+                     if included]
+                ))
+
 def render_sidebar(api_client):
     """Render the control panel sidebar"""
     with st.sidebar:
@@ -697,6 +742,24 @@ def render_analysis(analysis_data):
             clean_takeaway = clean_markdown_formatting(takeaway)
             st.markdown(f"• {clean_takeaway}")
 
+def render_enhanced_analysis(enhanced_section):
+    """Render enhanced analysis section as collapsible content"""
+    if not enhanced_section:
+        return
+    
+    # Create expandable section
+    with st.expander(f"🚀 Enhanced Analysis ({enhanced_section.get('summary', 'Deep Insights')})", expanded=False):
+        st.markdown(enhanced_section.get('content', ''))
+        
+        # Show what's included
+        sections_included = enhanced_section.get('sections_included', {})
+        if any(sections_included.values()):
+            st.caption("Includes: " + ", ".join(
+                [key.replace('_', ' ').title() 
+                 for key, included in sections_included.items() 
+                 if included]
+            ))
+
 def render_analytics(bias_analyses, newsletter_data):
     """Render analytics dashboard"""
     if not bias_analyses:
@@ -876,24 +939,33 @@ def main():
             if digest_data and 'newsletter' in digest_data:
                 newsletter = digest_data['newsletter']
                 
-                sections = newsletter.get('sections', {})
-                
-                render_newsletter_header(sections.get('header', {}))
-                render_top_stories(sections.get('top_stories', {}))
-                render_quick_briefs(sections.get('quick_briefs', {}))
-                render_analysis(sections.get('analysis_insights', {}))
-                
-                if 'workflow_data' in digest_data:
-                    bias_analyses = digest_data.get('bias_analyses', [])
-                    if bias_analyses:
-                        render_analytics(bias_analyses, newsletter)
-                
-                render_export_options(digest_id, api_client)
-                
+                # 🛠️ FIX: Add None check for newsletter before accessing .get()
+                if newsletter and isinstance(newsletter, dict):
+                    sections = newsletter.get('sections', {})
+                    
+                    # Use the new display_newsletter function for progressive disclosure
+                    display_newsletter(newsletter)
+                    
+                    # Enhanced analysis section (collapsible)
+                    if 'enhanced_analysis' in sections:
+                        render_enhanced_analysis(sections['enhanced_analysis'])
+                    
+                    # Analytics dashboard
+                    if 'workflow_data' in digest_data:
+                        bias_analyses = digest_data.get('bias_analyses', [])
+                        if bias_analyses:
+                            render_analytics(bias_analyses, newsletter)
+                    
+                    # Export options
+                    render_export_options(digest_id, api_client)
+                    
+                else:
+                    st.error("❌ Newsletter data is invalid or empty. Please try generating again.")
+                    
             else:
-                st.error("Failed to generate newsletter. Please try again.")
+                st.error("❌ Failed to generate newsletter. Please check if the FastAPI server is running.")
         else:
-            st.error("Failed to start newsletter generation. Please check if the FastAPI server is running.")
+            st.error("❌ Failed to start newsletter generation. Please check your connection and try again.")
     
     else:
         st.markdown("""

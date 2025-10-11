@@ -1,0 +1,23 @@
+{
+  "key": "summary_b230b30faa94a48a",
+  "category": "summaries",
+  "value": {
+    "article_id": "b230b30faa94a48a",
+    "article_title": "Preeminent SOL Treasury Vehicle, Solana Company (NASDAQ:HSDT), Adds Coinbase, BitGo, and Anchorage Digital as Custodians",
+    "summary": "Solana Company, previously known as Helius Medical Technologies, Inc., has appointed Coinbase, BitGo, and Anchorage Digital as custodians. This move aims to enhance the security and management of its treasury vehicle, SOL. The agreements were made public on October 10, 2025, in Newtown, Pennsylvania. Solana Company, listed on NASDAQ under the ticker symbol HSDT, is taking steps to strengthen its treasury operations by partnering with these reputable custodians.",
+    "summary_length": 465,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T22:28:47.077964",
+    "source_url": "https://financialpost.com/globe-newswire/preeminent-sol-treasury-vehicle-solana-company-nasdaqhsdt-adds-coinbase-bitgo-and-anchorage-digital-as-custodians",
+    "original_source": "Financial Post",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 2.1728971962616823
+    },
+    "content_hash": "7bfd36d7de1f36eb2c0dc53f7593c95a"
+  },
+  "created_at": "2025-10-11T22:28:56.878389",
+  "expires_at": "2025-10-12T22:28:56.878389",
+  "ttl_hours": 24
+}

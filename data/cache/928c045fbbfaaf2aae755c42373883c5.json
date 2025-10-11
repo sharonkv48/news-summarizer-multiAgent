@@ -1,0 +1,23 @@
+{
+  "key": "summary_4e51a7ff8799c6d9",
+  "category": "summaries",
+  "value": {
+    "article_id": "4e51a7ff8799c6d9",
+    "article_title": "On-field rivalry paused: Kylian Mbappe breaks norms with respectful gesture to Barcelona\u2019s Lamine Yamal as Real Madrid star\u2019s three-word plea goes viral",
+    "summary": "Kylian Mbappe of Real Madrid and Lamine Yamal of Barcelona showcased a respectful gesture, pausing their on-field rivalry. This act has drawn attention, with Mbappe's three-word plea going viral. The two players, seen as successors to Messi and Ronaldo, are shaping a new era of soccer greatness. The display of sportsmanship between Mbappe and Yamal highlights a shift towards mutual respect and camaraderie in the world of football.",
+    "summary_length": 434,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T22:19:09.375877",
+    "source_url": "https://worldsoccertalk.com/news/on-field-rivalry-paused-kylian-mbappe-breaks-norms-with-respectful-gesture-to-barcelonas-lamine-yamal-as-real-madrid-stars-three-word-plea-goes-viral/",
+    "original_source": "Worldsoccertalk.com",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 2.02803738317757
+    },
+    "content_hash": "0d8820be7aa1125afe42d44d922f31e7"
+  },
+  "created_at": "2025-10-11T22:19:12.910378",
+  "expires_at": "2025-10-12T22:19:12.910378",
+  "ttl_hours": 24
+}

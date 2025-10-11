@@ -1,0 +1,23 @@
+{
+  "key": "summary_e83710d49e7f7500",
+  "category": "summaries",
+  "value": {
+    "article_id": "e83710d49e7f7500",
+    "article_title": "The Hobby Waiver Wire: Week 5 Collectibles Buy/Sell Guide",
+    "summary": "The article provides a guide for fantasy football enthusiasts on which collectibles to buy or sell in Week 5. It acknowledges the sense of panic among fantasy football players at this stage of the season and offers advice on navigating through it. The focus is on helping readers make informed decisions about their collectibles to enhance their fantasy experience. The article aims to assist fantasy football fans in maximizing their potential gains and minimizing losses in their hobby.",
+    "summary_length": 488,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T22:19:04.541871",
+    "source_url": "https://news.onmantel.com/the-hobby-waiver-wire-week-5-collectibles-buy-sell-guide/",
+    "original_source": "Onmantel.com",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 2.2803738317757007
+    },
+    "content_hash": "22ce121ed3f1786b6d8288c680f6602c"
+  },
+  "created_at": "2025-10-11T22:19:12.804278",
+  "expires_at": "2025-10-12T22:19:12.804278",
+  "ttl_hours": 24
+}

@@ -1,0 +1,23 @@
+{
+  "key": "summary_80a5f75e4f273159",
+  "category": "summaries",
+  "value": {
+    "article_id": "80a5f75e4f273159",
+    "article_title": "Amid overwhelming praise, Patriots\u2019 maturity will be tested vs. lowly Saints",
+    "summary": "The New England Patriots, who received praise for their recent win, face a test of maturity against the struggling New Orleans Saints. The upcoming game will reveal how the Patriots handle success and maintain focus. The team's performance will be a measure of their growth and ability to handle pressure.",
+    "summary_length": 305,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T19:07:32.248596",
+    "source_url": "https://www.masslive.com/patriots/2025/10/amid-overwhelming-praise-patriots-maturity-will-be-tested-vs-lowly-saints.html",
+    "original_source": "MassLive.com",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.431924882629108
+    },
+    "content_hash": "2d6038d3c98bd95f22f007b0868fc509"
+  },
+  "created_at": "2025-10-11T19:07:40.984977",
+  "expires_at": "2025-10-12T19:07:40.984977",
+  "ttl_hours": 24
+}

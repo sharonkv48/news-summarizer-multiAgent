@@ -1,0 +1,23 @@
+{
+  "key": "summary_9ae53d0d9b73db62",
+  "category": "summaries",
+  "value": {
+    "article_id": "9ae53d0d9b73db62",
+    "article_title": "Digital Marketing Market Global Forecast 2025-2030, Profiles of Alphabet, Meta, Amazon, ByteDance, Tencent, Microsoft, Baidu, Snap, Pinterest, The Trade Desk",
+    "summary": "A report on the global digital marketing market forecast for 2025-2030 has been released by ResearchAndMarkets.com. The market has experienced growth, with key players including Alphabet, Meta, Amazon, ByteDance, Tencent, Microsoft, Baidu, Snap, Pinterest, and The Trade Desk. The report provides insights into the trends and developments in the digital marketing industry.",
+    "summary_length": 373,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T22:28:51.240349",
+    "source_url": "https://www.globenewswire.com/news-release/2025/10/10/3164836/28124/en/Digital-Marketing-Market-Global-Forecast-2025-2030-Profiles-of-Alphabet-Meta-Amazon-ByteDance-Tencent-Microsoft-Baidu-Snap-Pinterest-The-Trade-Desk.html",
+    "original_source": "GlobeNewswire",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.7511737089201878
+    },
+    "content_hash": "7a2c688e11ed735369edc961ec9e40df"
+  },
+  "created_at": "2025-10-11T22:28:57.050186",
+  "expires_at": "2025-10-12T22:28:57.050186",
+  "ttl_hours": 24
+}

@@ -1,0 +1,23 @@
+{
+  "key": "summary_9d4fd7755da1164e",
+  "category": "summaries",
+  "value": {
+    "article_id": "9d4fd7755da1164e",
+    "article_title": "Colabor Announces the Date of Its Third Quarter 2025 Results Conference Call",
+    "summary": "Colabor Group Inc., a company listed on the TSX under the ticker symbol GCL, has announced that it will be releasing its third-quarter financial results for the period ending September 6, 2025. The results will be made public after a specified date. The announcement was made in Saint-Bruno-de-Montarville, Quebec, on October 10, 2025, through a press release on Globe Newswire. Investors and stakeholders can anticipate further details during the upcoming conference call to discuss the financial performance of Colabor Group Inc.",
+    "summary_length": 531,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T22:28:48.666001",
+    "source_url": "https://financialpost.com/globe-newswire/colabor-announces-the-date-of-its-third-quarter-2025-results-conference-call",
+    "original_source": "Financial Post",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 2.4813084112149535
+    },
+    "content_hash": "286cad2cc4256313c24e62f5d2287126"
+  },
+  "created_at": "2025-10-11T22:28:56.940232",
+  "expires_at": "2025-10-12T22:28:56.940232",
+  "ttl_hours": 24
+}

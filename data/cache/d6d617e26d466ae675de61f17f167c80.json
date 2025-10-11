@@ -1,0 +1,23 @@
+{
+  "key": "summary_41879d7b390f256c",
+  "category": "summaries",
+  "value": {
+    "article_id": "41879d7b390f256c",
+    "article_title": "Four-star defensive lineman to visit Tennessee for Arkansas football game",
+    "summary": "Four-star defensive lineman Kingston Brown is set to visit Tennessee for the Vols' football game against Arkansas on Saturday. Tennessee is actively recruiting for its 2028 football signing class. The visit indicates Brown's interest in potentially joining the team. The game against Arkansas serves as an opportunity for Brown to experience the Tennessee football program firsthand. Kickoff for the game is scheduled for Saturday.",
+    "summary_length": 431,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T22:19:03.233468",
+    "source_url": "https://volswire.usatoday.com/story/sports/college/volunteers/football/2025/10/10/tennessee-vols-arkansas-football-game-recruiting-visit-kingston-brown/86606323007/",
+    "original_source": "USA Today",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 2.023474178403756
+    },
+    "content_hash": "3d0ed28e4feb8c05a36fc1fe26e189d6"
+  },
+  "created_at": "2025-10-11T22:19:12.768131",
+  "expires_at": "2025-10-12T22:19:12.768131",
+  "ttl_hours": 24
+}

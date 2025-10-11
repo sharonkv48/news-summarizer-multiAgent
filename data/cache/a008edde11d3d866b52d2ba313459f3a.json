@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_2a7fa7e31dc5d098",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "2a7fa7e31dc5d098",
+    "article_title": "Tech billionaires like Zuckerberg are reportedly prepping for doomsday; are we next?",
+    "analysis_text": "1. **Political Leaning Assessment**: \n   - **Assessment**: Unknown\n   - **Confidence Level**: High\n   - **Rationale**: The content provided does not explicitly align with any specific political ideology or agenda. It merely reports on the actions of tech billionaires like Mark Zuckerberg in response to potential catastrophic events, without delving into political motivations or implications.\n\n2. **Sentiment Analysis**:\n   - **Assessment**: Neutral\n   - **Examples**: The article states facts about Zuckerberg's property and mentions the trend of tech billionaires preparing for doomsday scenarios. There is no overt praise, criticism, or emotional language used in describing these actions.\n\n3. **Factuality Score and Evidence Quality Assessment**:\n   - **Factuality Assessment**: Medium\n   - **Evidence Quality**: The article mentions specific details such as Zuckerberg's 1,400-acre estate on Kauai, which adds some credibility. However, it lacks direct sources or further evidence to support the broader claim that many tech billionaires are preparing for doomsday scenarios.\n\n4. **Specific Bias Indicators Found in the Text**:\n   - **Potential Bias Indicators**: \n     - **Selective Reporting**: The article focuses only on tech billionaires and their actions without providing broader context or perspectives from other groups or experts.\n     - **Framing**: The use of the term \"doomsday\" and the phrase \"are we next?\" could be seen as a way to frame the issue in a sensational manner, although it's relatively mild and does not dominate the tone of the article.\n\n5. **Overall Objectivity Assessment**:\n   - **Assessment**: Moderately Objective\n   - **Rationale**: The article provides specific information about a trend among tech billionaires, which is a factual statement. However, the lack of diverse perspectives and the mild sensational framing slightly diminish its objectivity. The neutrality in sentiment and the absence of overt political leaning help maintain a level of objectivity.",
+    "priority": "high",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-11T18:39:52.797781",
+    "political_leaning": "center",
+    "sentiment": "negative",
+    "factuality_score": 0.8,
+    "bias_confidence": "low",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "029bd2cebdd8d56f6b2d13890de3924a"
+  },
+  "created_at": "2025-10-11T18:40:22.271409",
+  "expires_at": "2025-10-13T18:40:22.271409",
+  "ttl_hours": 48
+}

@@ -1,0 +1,23 @@
+{
+  "key": "summary_579818c255bc31e8",
+  "category": "summaries",
+  "value": {
+    "article_id": "579818c255bc31e8",
+    "article_title": "Jets LB Johnson to play after missing 3 games",
+    "summary": "New York Jets linebacker Jermaine Johnson is set to return to play after missing three games. The team, criticized for having one of the worst defenses in the league by defensive tackle Quinnen Williams, hopes Johnson's presence will bolster their performance.",
+    "summary_length": 260,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T19:07:33.272150",
+    "source_url": "https://www.espn.com/nfl/story/_/id/46551823/jets-de-jermaine-johnson-play-vs-broncos-missing-3-games",
+    "original_source": "ESPN",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.2206572769953052
+    },
+    "content_hash": "3cebd9b2e8c4b774b8e82c8b1b07b287"
+  },
+  "created_at": "2025-10-11T19:07:41.033287",
+  "expires_at": "2025-10-12T19:07:41.033287",
+  "ttl_hours": 24
+}

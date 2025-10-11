@@ -1,0 +1,23 @@
+{
+  "key": "summary_0d6f46b564524bc3",
+  "category": "summaries",
+  "value": {
+    "article_id": "0d6f46b564524bc3",
+    "article_title": "MTV Tragedy: 'Teen Mom 2' Star Breaks Down In Tears Announcing Dad's Death at 66 Following Horrific Health Battle",
+    "summary": "\"Teen Mom 2\" star Kailyn recently announced her father's death at 66 after a battle with stage four COPD. The emotional revelation came as Kailyn shared that she had only met her father for the second time just two weeks prior to his passing. Her father had been in hospice care before his death, leading to a heartbreaking moment for the reality TV personality.",
+    "summary_length": 362,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T20:09:36.553818",
+    "source_url": "https://radaronline.com/p/teen-mom-kailyn-lowry-father-dead-estranged-health-issues-podcast/",
+    "original_source": "Radaronline.com",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.691588785046729
+    },
+    "content_hash": "6e804f999bc3c5f97900aeeb2a2522d8"
+  },
+  "created_at": "2025-10-11T20:09:40.556359",
+  "expires_at": "2025-10-12T20:09:40.556359",
+  "ttl_hours": 24
+}

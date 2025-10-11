@@ -37,8 +37,11 @@ class NewsletterExporter:
             raise
     
     async def export_newsletter_html(self, newsletter: Dict[str, Any], digest_id: str) -> str:
-        """Export newsletter as HTML file"""
+        """Export newsletter as HTML file with better error handling"""
         try:
+            # ✅ FIX: Clean the newsletter data first
+            newsletter = self._clean_export_data(newsletter)
+            
             html_content = self._generate_html(newsletter)
             filename = f"{digest_id}_newsletter.html"
             filepath = os.path.join(self.output_dir, filename)
@@ -54,8 +57,11 @@ class NewsletterExporter:
             raise
     
     async def export_newsletter_markdown(self, newsletter: Dict[str, Any], digest_id: str) -> str:
-        """Export newsletter as Markdown file"""
+        """Export newsletter as Markdown file with better error handling"""
         try:
+            # ✅ FIX: Clean the newsletter data first
+            newsletter = self._clean_export_data(newsletter)
+            
             markdown_content = self._generate_markdown(newsletter)
             filename = f"{digest_id}_newsletter.md"
             filepath = os.path.join(self.output_dir, filename)
@@ -69,6 +75,29 @@ class NewsletterExporter:
         except Exception as e:
             logger.error(f"Markdown export failed: {str(e)}")
             raise
+    
+    def _clean_export_data(self, data: Any) -> Any:
+        """Clean data for export by removing non-serializable items"""
+        try:
+            if isinstance(data, dict):
+                return {k: self._clean_export_data(v) for k, v in data.items() 
+                       if not isinstance(v, (dict, list)) or self._is_serializable(v)}
+            elif isinstance(data, list):
+                return [self._clean_export_data(item) for item in data 
+                       if self._is_serializable(item)]
+            else:
+                return data
+        except:
+            return str(data)
+    
+    def _is_serializable(self, obj: Any) -> bool:
+        """Check if object is serializable"""
+        try:
+            import json
+            json.dumps(obj)
+            return True
+        except:
+            return False
     
     def _generate_html(self, newsletter: Dict[str, Any]) -> str:
         """Generate HTML content from newsletter WITH SOURCE LINKS"""

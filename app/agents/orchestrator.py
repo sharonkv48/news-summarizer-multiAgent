@@ -29,7 +29,8 @@ class OrchestratorAgent:
                 'processing_errors', 'summaries', 'summarization_errors',
                 'bias_analyses', 'bias_analysis_errors', 'clusters', 
                 'synthesis_errors', 'output_errors', 'completed_steps',
-                'orchestrator_decisions'  # ← ADD THIS LINE
+                'orchestrator_decisions', 'pattern_analyses', 'pattern_analysis_errors',
+                'context_errors', 'voice_errors'
             ]
             
             for field in list_fields:
@@ -38,7 +39,7 @@ class OrchestratorAgent:
                     logger.debug(f"[PROCESS] Initialized {field} to empty list")
             
             # Initialize dict fields
-            dict_fields = ['retry_count', 'validation_passed', 'quality_scores']
+            dict_fields = ['retry_count', 'validation_passed', 'quality_scores', 'context_analyses', 'voiced_content']
             for field in dict_fields:
                 if field not in state or state[field] is None:
                     state[field] = {}
@@ -253,7 +254,7 @@ class OrchestratorAgent:
             
             if not valid_summaries:
                 logger.warning("No valid summaries available for bias analysis")
-                state["current_step"] = "synthesis"  # Skip bias analysis
+                state["current_step"] = "pattern_analysis"  # Skip to pattern analysis
                 return state
             
             # [OK] FIX: Use enhanced prioritization logic
@@ -280,7 +281,7 @@ class OrchestratorAgent:
             logger.error(f"[ERROR] Orchestrator: Failed to route to bias analyst: {str(e)}")
             state.setdefault("bias_analysis_errors", []).append(f"Orchestrator routing error: {str(e)}")
             # Don't fail the workflow, just skip bias analysis
-            state["current_step"] = "synthesis"
+            state["current_step"] = "pattern_analysis"
             return state
     
     async def validate_bias_analysis_results(self, state: Dict[str, Any]) -> Dict[str, Any]:
@@ -297,7 +298,7 @@ class OrchestratorAgent:
             decision = {
                 "step": "validate_bias_analysis",
                 "timestamp": datetime.now().isoformat(),
-                "decision": "proceed_to_synthesis",
+                "decision": "proceed_to_pattern_analysis",
                 "reason": f"Bias analysis completed: {len(bias_analyses)} analyses, {len(bias_errors)} errors",
                 "validation_result": validation_result
             }
@@ -305,26 +306,294 @@ class OrchestratorAgent:
             state["orchestrator_decisions"].append(decision)
             state["validation_passed"]["bias_analysis"] = validation_result["valid"]
             state["quality_scores"]["bias_analysis"] = validation_result.get("quality_score", 0.8)
-            state["current_step"] = "synthesis"
+            state["current_step"] = "pattern_analysis"
             
             logger.info(f"[OK] Orchestrator: Bias analysis validated - {len(bias_analyses)} analyses")
             return state
             
         except Exception as e:
             logger.error(f"[ERROR] Orchestrator: Bias analysis validation failed: {str(e)}")
-            state.setdefault("synthesis_errors", []).append(f"Bias analysis validation error: {str(e)}")
-            raise
-    
+            state.setdefault("pattern_analysis_errors", []).append(f"Bias analysis validation error: {str(e)}")
+            state["current_step"] = "pattern_analysis"  # Continue to pattern analysis
+            return state
+
+    async def route_to_pattern_analyst(self, state: Dict[str, Any]) -> Dict[str, Any]:
+        """Route to pattern analyst with validation"""
+        try:
+            logger.info("🔄 Orchestrator: Routing to Pattern Analyst")
+            
+            summaries = state.get("summaries", [])
+            
+            if len(summaries) < 2:
+                decision = {
+                    "step": "route_to_pattern_analyst",
+                    "timestamp": datetime.now().isoformat(),
+                    "decision": "skip_pattern_analysis",
+                    "reason": f"Only {len(summaries)} summaries available - insufficient for pattern analysis"
+                }
+                state["orchestrator_decisions"].append(decision)
+                state["current_step"] = "context_interpretation"  # Skip to next
+                return state
+            
+            decision = {
+                "step": "route_to_pattern_analyst",
+                "timestamp": datetime.now().isoformat(),
+                "decision": "proceed_with_pattern_analysis",
+                "reason": f"Proceeding with pattern analysis for {len(summaries)} summaries",
+                "summary_count": len(summaries)
+            }
+            
+            state["orchestrator_decisions"].append(decision)
+            state["current_step"] = "pattern_analysis"
+            state["validation_passed"]["pre_pattern_analysis"] = True
+            
+            logger.info("✅ Orchestrator: Successfully routed to Pattern Analyst")
+            return state
+            
+        except Exception as e:
+            logger.error(f"❌ Orchestrator: Failed to route to pattern analyst: {str(e)}")
+            state.setdefault("pattern_analysis_errors", []).append(f"Orchestrator routing error: {str(e)}")
+            state["current_step"] = "context_interpretation"  # Continue to next
+            return state
+
+    async def validate_pattern_analysis_results(self, state: Dict[str, Any]) -> Dict[str, Any]:
+        """Validate pattern analysis results"""
+        try:
+            logger.info("🔍 Orchestrator: Validating pattern analysis results")
+            
+            pattern_analyses = state.get("pattern_analyses", [])
+            pattern_errors = state.get("pattern_analysis_errors", [])
+            
+            decision = {
+                "step": "validate_pattern_analysis",
+                "timestamp": datetime.now().isoformat(),
+                "decision": "proceed_to_context_interpretation",
+                "reason": f"Pattern analysis completed: {len(pattern_analyses)} patterns, {len(pattern_errors)} errors",
+                "patterns_found": len(pattern_analyses)
+            }
+            
+            state["orchestrator_decisions"].append(decision)
+            state["validation_passed"]["pattern_analysis"] = len(pattern_errors) == 0
+            state["quality_scores"]["pattern_analysis"] = len(pattern_analyses) / max(len(state.get("summaries", [])), 1)
+            state["current_step"] = "context_interpretation"
+            
+            logger.info(f"✅ Orchestrator: Pattern analysis validated - {len(pattern_analyses)} patterns")
+            return state
+            
+        except Exception as e:
+            logger.error(f"❌ Orchestrator: Pattern analysis validation failed: {str(e)}")
+            state.setdefault("context_errors", []).append(f"Pattern analysis validation error: {str(e)}")
+            state["current_step"] = "context_interpretation"  # Continue anyway
+            return state
+
+    async def route_to_context_interpreter(self, state: Dict[str, Any]) -> Dict[str, Any]:
+        """Route to context interpreter"""
+        try:
+            logger.info("🔄 Orchestrator: Routing to Context Interpreter")
+            
+            summaries = state.get("summaries", [])
+            pattern_analyses = state.get("pattern_analyses", [])
+            
+            if not summaries:
+                decision = {
+                    "step": "route_to_context_interpreter",
+                    "timestamp": datetime.now().isoformat(),
+                    "decision": "skip_context_interpretation",
+                    "reason": "No summaries available for context interpretation"
+                }
+                state["orchestrator_decisions"].append(decision)
+                state["current_step"] = "voice_application"  # Skip to next
+                return state
+            
+            decision = {
+                "step": "route_to_context_interpreter",
+                "timestamp": datetime.now().isoformat(),
+                "decision": "proceed_with_context_interpretation",
+                "reason": f"Proceeding with context interpretation for {len(summaries)} summaries and {len(pattern_analyses)} patterns",
+                "content_available": len(summaries) + len(pattern_analyses)
+            }
+            
+            state["orchestrator_decisions"].append(decision)
+            state["current_step"] = "context_interpretation"
+            state["validation_passed"]["pre_context_interpretation"] = True
+            
+            logger.info("✅ Orchestrator: Successfully routed to Context Interpreter")
+            return state
+            
+        except Exception as e:
+            logger.error(f"❌ Orchestrator: Failed to route to context interpreter: {str(e)}")
+            state.setdefault("context_errors", []).append(f"Orchestrator routing error: {str(e)}")
+            state["current_step"] = "voice_application"  # Continue to next
+            return state
+
+    async def validate_context_interpretation_results(self, state: Dict[str, Any]) -> Dict[str, Any]:
+        """Validate context interpretation results"""
+        try:
+            logger.info("🔍 Orchestrator: Validating context interpretation results")
+            
+            context_analyses = state.get("context_analyses", {})
+            context_errors = state.get("context_errors", [])
+            
+            article_contexts = len(context_analyses.get("articles", []))
+            pattern_contexts = len(context_analyses.get("patterns", []))
+            
+            decision = {
+                "step": "validate_context_interpretation",
+                "timestamp": datetime.now().isoformat(),
+                "decision": "proceed_to_voice_application",
+                "reason": f"Context interpretation completed: {article_contexts} article contexts, {pattern_contexts} pattern contexts, {len(context_errors)} errors",
+                "contexts_generated": article_contexts + pattern_contexts
+            }
+            
+            state["orchestrator_decisions"].append(decision)
+            state["validation_passed"]["context_interpretation"] = len(context_errors) == 0
+            state["quality_scores"]["context_interpretation"] = (article_contexts + pattern_contexts) / max(len(state.get("summaries", [])) + len(state.get("pattern_analyses", [])), 1)
+            state["current_step"] = "voice_application"
+            
+            logger.info(f"✅ Orchestrator: Context interpretation validated - {article_contexts + pattern_contexts} contexts")
+            return state
+            
+        except Exception as e:
+            logger.error(f"❌ Orchestrator: Context interpretation validation failed: {str(e)}")
+            state.setdefault("voice_errors", []).append(f"Context interpretation validation error: {str(e)}")
+            state["current_step"] = "voice_application"  # Continue anyway
+            return state
+
+    async def route_to_voice_agent(self, state: Dict[str, Any]) -> Dict[str, Any]:
+        """Route to voice agent"""
+        try:
+            logger.info("🔄 Orchestrator: Routing to Voice Agent")
+            
+            summaries = state.get("summaries", [])
+            pattern_analyses = state.get("pattern_analyses", [])
+            context_analyses = state.get("context_analyses", {})
+            
+            # Check if we have content to voice
+            has_content = len(summaries) > 0 or len(pattern_analyses) > 0 or len(context_analyses.get("articles", [])) > 0
+            
+            if not has_content:
+                decision = {
+                    "step": "route_to_voice_agent",
+                    "timestamp": datetime.now().isoformat(),
+                    "decision": "skip_voice_application",
+                    "reason": "No content available for voice application"
+                }
+                state["orchestrator_decisions"].append(decision)
+                state["current_step"] = "enhanced_synthesis"  # Skip to next
+                return state
+            
+            voice_profile = state.get("user_preferences", {}).get("voice_profile", "informed_analyst")
+            
+            decision = {
+                "step": "route_to_voice_agent",
+                "timestamp": datetime.now().isoformat(),
+                "decision": "proceed_with_voice_application",
+                "reason": f"Proceeding with voice application using '{voice_profile}' profile",
+                "voice_profile": voice_profile,
+                "content_available": len(summaries) + len(pattern_analyses) + len(context_analyses.get("articles", []))
+            }
+            
+            state["orchestrator_decisions"].append(decision)
+            state["current_step"] = "voice_application"
+            state["validation_passed"]["pre_voice_application"] = True
+            
+            logger.info(f"✅ Orchestrator: Successfully routed to Voice Agent (profile: {voice_profile})")
+            return state
+            
+        except Exception as e:
+            logger.error(f"❌ Orchestrator: Failed to route to voice agent: {str(e)}")
+            state.setdefault("voice_errors", []).append(f"Orchestrator routing error: {str(e)}")
+            state["current_step"] = "enhanced_synthesis"  # Continue to next
+            return state
+
+    async def validate_voice_application_results(self, state: Dict[str, Any]) -> Dict[str, Any]:
+        """Validate voice application results"""
+        try:
+            logger.info("🔍 Orchestrator: Validating voice application results")
+            
+            voiced_content = state.get("voiced_content", {})
+            voice_errors = state.get("voice_errors", [])
+            
+            voiced_summaries = len(voiced_content.get("summaries", []))
+            voiced_patterns = len(voiced_content.get("patterns", []))
+            voiced_contexts = len(voiced_content.get("context", {}).get("articles", [])) + len(voiced_content.get("context", {}).get("patterns", []))
+            
+            decision = {
+                "step": "validate_voice_application",
+                "timestamp": datetime.now().isoformat(),
+                "decision": "proceed_to_enhanced_synthesis",
+                "reason": f"Voice application completed: {voiced_summaries} voiced summaries, {voiced_patterns} voiced patterns, {voiced_contexts} voiced contexts, {len(voice_errors)} errors",
+                "voice_profile": voiced_content.get("voice_profile", "none"),
+                "content_voiced": voiced_summaries + voiced_patterns + voiced_contexts
+            }
+            
+            state["orchestrator_decisions"].append(decision)
+            state["validation_passed"]["voice_application"] = len(voice_errors) == 0
+            state["quality_scores"]["voice_application"] = (voiced_summaries + voiced_patterns + voiced_contexts) / max(len(state.get("summaries", [])) + len(state.get("pattern_analyses", [])) + len(state.get("context_analyses", {}).get("articles", [])), 1)
+            state["current_step"] = "enhanced_synthesis"
+            
+            logger.info(f"✅ Orchestrator: Voice application validated - {voiced_summaries + voiced_patterns + voiced_contexts} items voiced")
+            return state
+            
+        except Exception as e:
+            logger.error(f"❌ Orchestrator: Voice application validation failed: {str(e)}")
+            state.setdefault("synthesis_errors", []).append(f"Voice application validation error: {str(e)}")
+            state["current_step"] = "enhanced_synthesis"  # Continue anyway
+            return state
+
+    async def route_to_enhanced_composer(self, state: Dict[str, Any]) -> Dict[str, Any]:
+        """Route to enhanced newsletter composer"""
+        try:
+            logger.info("🔄 Orchestrator: Routing to Enhanced Newsletter Composer")
+            
+            # Check if we have enhanced content
+            has_enhanced_content = (
+                len(state.get("pattern_analyses", [])) > 0 or
+                len(state.get("context_analyses", {}).get("articles", [])) > 0 or
+                len(state.get("voiced_content", {}).get("summaries", [])) > 0
+            )
+            
+            if has_enhanced_content:
+                decision = {
+                    "step": "route_to_enhanced_composer",
+                    "timestamp": datetime.now().isoformat(),
+                    "decision": "proceed_with_enhanced_newsletter",
+                    "reason": "Enhanced content available - creating sophisticated newsletter",
+                    "enhancements_available": True
+                }
+                state["current_step"] = "enhanced_synthesis"
+            else:
+                decision = {
+                    "step": "route_to_enhanced_composer", 
+                    "timestamp": datetime.now().isoformat(),
+                    "decision": "use_basic_newsletter",
+                    "reason": "No enhanced content available - using basic newsletter",
+                    "enhancements_available": False
+                }
+                state["current_step"] = "synthesis"  # Use basic composer
+            
+            state["orchestrator_decisions"].append(decision)
+            state["validation_passed"]["pre_enhanced_synthesis"] = True
+            
+            logger.info("✅ Orchestrator: Successfully routed to newsletter composition")
+            return state
+            
+        except Exception as e:
+            logger.error(f"❌ Orchestrator: Failed to route to enhanced composer: {str(e)}")
+            state.setdefault("synthesis_errors", []).append(f"Enhanced composer routing error: {str(e)}")
+            state["current_step"] = "synthesis"  # Fall back to basic
+            return state
+
     async def finalize_workflow(self, state: Dict[str, Any]) -> Dict[str, Any]:
         """Finalize workflow and prepare output"""
         try:
             logger.info("[SUCCESS] Orchestrator: Finalizing workflow")
             
-            # Calculate overall quality score
+            # Calculate overall quality score including new phases
             quality_scores = state.get("quality_scores", {})
             overall_quality = sum(quality_scores.values()) / len(quality_scores) if quality_scores else 0.8
             
-            # Prepare final output
+            # Prepare final output with enhanced metrics
             final_output = {
                 "digest_id": state.get("digest_id", f"digest_{datetime.now().strftime('%Y%m%d_%H%M%S')}"),
                 "generated_at": datetime.now().isoformat(),
@@ -333,6 +602,9 @@ class OrchestratorAgent:
                 "articles_processed": len(state.get("processed_articles", [])),
                 "summaries_generated": len(state.get("summaries", [])),
                 "bias_analyses_completed": len(state.get("bias_analyses", [])),
+                "patterns_identified": len(state.get("pattern_analyses", [])),
+                "context_analyses_completed": len(state.get("context_analyses", {}).get("articles", [])) + len(state.get("context_analyses", {}).get("patterns", [])),
+                "content_voiced": len(state.get("voiced_content", {}).get("summaries", [])) + len(state.get("voiced_content", {}).get("patterns", [])),
                 "orchestrator_decisions": state.get("orchestrator_decisions", []),
                 "errors_encountered": self._count_total_errors(state)
             }
@@ -546,7 +818,8 @@ class OrchestratorAgent:
     def _count_total_errors(self, state: Dict[str, Any]) -> int:
         """Count total errors across all phases"""
         error_fields = ["collection_errors", "processing_errors", "summarization_errors", 
-                       "bias_analysis_errors", "synthesis_errors", "output_errors"]
+                       "bias_analysis_errors", "synthesis_errors", "output_errors",
+                       "pattern_analysis_errors", "context_errors", "voice_errors"]
         return sum(len(state.get(field, [])) for field in error_fields)
 
 # Global orchestrator instance

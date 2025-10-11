@@ -4,20 +4,20 @@
   "value": {
     "article_id": "d6a7501b856beab7",
     "article_title": "How China Powers Its Electric Cars and High-Speed Trains",
-    "summary": "China is constructing ultrahigh-voltage power lines to transmit solar and wind energy over long distances for its electric cars and high-speed trains. The network aims to support renewable energy use while facing minimal opposition from citizens.",
-    "summary_length": 246,
+    "summary": "China is constructing ultrahigh-voltage power lines to transmit solar and wind energy across long distances to power electric cars and high-speed trains. This initiative is being implemented amid minimal citizen opposition.",
+    "summary_length": 223,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-11T10:55:33.233308",
+    "generated_at": "2025-10-11T17:23:20.638432",
     "source_url": "https://www.nytimes.com/2025/10/11/business/china-electric-grid.html",
     "original_source": "Rss",
     "content_analysis": {
       "original_length": 161,
-      "compression_ratio": 1.5279503105590062
+      "compression_ratio": 1.3850931677018634
     },
     "content_hash": "72f4763934b87d6280211f7fd9e5daaa"
   },
-  "created_at": "2025-10-11T10:55:35.442526",
-  "expires_at": "2025-10-12T10:55:35.442526",
+  "created_at": "2025-10-11T17:23:20.755681",
+  "expires_at": "2025-10-12T17:23:20.755681",
   "ttl_hours": 24
 }

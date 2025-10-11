@@ -1,0 +1,23 @@
+{
+  "key": "summary_acca2cfd9d5f790b",
+  "category": "summaries",
+  "value": {
+    "article_id": "acca2cfd9d5f790b",
+    "article_title": "Why doesn\u2019t Cards Against Humanity print its game in the US? It\u2019s complicated.",
+    "summary": "Cards Against Humanity has released a new edition called \"Cards Against Humanity Explains the Joke\" to avoid import tariffs by categorizing it as \"informational material\" rather than a game. The profits from this project will be donated to the American Library Association to combat censorship. Despite concerns about tariffs, the game is not printed in the US due to the complexity of modern board games, which often require a variety of components that can only be manufactured in China or central Europe. Many US-based designers prefer local manufacturing but find it impractical for intricate games with specialized components.",
+    "summary_length": 631,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T18:39:02.309076",
+    "source_url": "https://arstechnica.com/culture/2025/10/why-doesnt-cards-against-humanity-print-its-game-in-the-us-its-complicated/",
+    "original_source": "Feeds",
+    "content_analysis": {
+      "original_length": 1550,
+      "compression_ratio": 0.4070967741935484
+    },
+    "content_hash": "08ed0e33e98b047047297874b3fe54dc"
+  },
+  "created_at": "2025-10-11T18:39:04.430213",
+  "expires_at": "2025-10-12T18:39:04.430213",
+  "ttl_hours": 24
+}

@@ -1,0 +1,23 @@
+{
+  "key": "summary_08cbb16e8b762b10",
+  "category": "summaries",
+  "value": {
+    "article_id": "08cbb16e8b762b10",
+    "article_title": "Google told to loosen control over search by UK competition regulator",
+    "summary": "The UK Competition and Markets Authority (CMA) has directed Google to reduce its dominance over its search engine. This action comes as Google is the first company to be subjected to special regulations under new digital laws. The CMA's decision aims to address concerns about Google's control over online advertising and ensure fair competition in the digital market.",
+    "summary_length": 368,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T20:22:51.435898",
+    "source_url": "https://www.irishtimes.com/business/2025/10/10/google-told-to-loosen-control-over-search-by-uk-competition-regulator/",
+    "original_source": "The Irish Times",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.719626168224299
+    },
+    "content_hash": "a82c99bd607d8ebb2fee1c62d5e944df"
+  },
+  "created_at": "2025-10-11T20:22:54.573696",
+  "expires_at": "2025-10-12T20:22:54.573696",
+  "ttl_hours": 24
+}

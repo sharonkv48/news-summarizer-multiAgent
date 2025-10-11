@@ -3,14 +3,25 @@
   "category": "news_articles",
   "value": [
     {
-      "title": "Could ketamine help first responders with depression, PTSD? The largely unregulated treatment faces hurdles. - CBS News",
-      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way.",
-      "source": "Slashdot.org",
-      "url": "https://slashdot.org/firehose.pl?op=view&amp;id=179741148",
-      "published_at": "2025-10-10T09:12:10Z",
+      "title": "MTV Tragedy: 'Teen Mom 2' Star Breaks Down In Tears Announcing Dad's Death at 66 Following Horrific Health Battle",
+      "content": "While discussing his death, Kailyn broke down in tears discussing the news, as she'd only met her father for the second time two weeks ago. He had been in hospice after suffering from stage four COPD\u2026 [+2408 chars]",
+      "source": "Radaronline.com",
+      "url": "https://radaronline.com/p/teen-mom-kailyn-lowry-father-dead-estranged-health-issues-podcast/",
+      "published_at": "2025-10-10T14:35:16Z",
       "category": "health",
-      "author": "feedfeeder",
-      "image_url": null,
+      "author": "Matt Richards",
+      "image_url": "https://media.radaronline.com/brand-img/R0boEVJ2N/1200x628/kailyn-lowry-father-dead-at-66-1760106018098.jpg",
+      "language": "en"
+    },
+    {
+      "title": "Mentor High School wrestler who collapsed while conditioning passes away",
+      "content": "Mentor High School parents/guardians and staff,\r\nIt is with extreme sadness we write you this letter. We learned this morning, our student Lucas McGee, passed away in the hospital surrounded by his l\u2026 [+1855 chars]",
+      "source": "fox8.com",
+      "url": "https://fox8.com/news/mentor-high-school-wrestler-who-collapsed-while-conditioning-passes-away/",
+      "published_at": "2025-10-10T14:33:57Z",
+      "category": "health",
+      "author": "Darcie Loreno",
+      "image_url": "https://media.zenfs.com/en/wjw_articles_784/b945be028a6833b1d58b50cd837e34d6",
       "language": "en"
     },
     {
@@ -44,7 +55,7 @@
       "language": "en"
     }
   ],
-  "created_at": "2025-10-11T14:47:11.219720",
-  "expires_at": "2025-10-11T20:47:11.219720",
+  "created_at": "2025-10-11T20:09:33.897203",
+  "expires_at": "2025-10-12T02:09:33.897203",
   "ttl_hours": 6
 }

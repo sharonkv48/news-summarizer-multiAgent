@@ -1,0 +1,23 @@
+{
+  "key": "summary_832c4bcfd0045316",
+  "category": "summaries",
+  "value": {
+    "article_id": "832c4bcfd0045316",
+    "article_title": "Apple ups the reward for finding major exploits to $2 million",
+    "summary": "Apple has increased its bug bounty program's maximum payout to $2 million for a chain of software exploits that could be used for spyware. This move, announced by Apple's VP of security engineering Ivan Krsti\u0107 at a security conference in Paris, aims to prevent valuable vulnerabilities from being misused. The company will also offer bonuses for exploits that bypass Lockdown Mode and those found during beta testing, bringing the total potential reward for a significant exploit chain to $5 million. These changes will take effect next month to incentivize researchers with the necessary skills to report critical vulnerabilities.",
+    "summary_length": 631,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T18:39:04.154448",
+    "source_url": "https://arstechnica.com/security/2025/10/apple-ups-the-reward-for-finding-major-exploits-to-2-million/",
+    "original_source": "Feeds",
+    "content_analysis": {
+      "original_length": 1498,
+      "compression_ratio": 0.4212283044058745
+    },
+    "content_hash": "a5d97871513764c99409017da7398479"
+  },
+  "created_at": "2025-10-11T18:39:04.464920",
+  "expires_at": "2025-10-12T18:39:04.464920",
+  "ttl_hours": 24
+}
