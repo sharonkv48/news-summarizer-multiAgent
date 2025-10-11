@@ -1,0 +1,23 @@
+{
+  "key": "summary_d5fbf226f7f1ea76",
+  "category": "summaries",
+  "value": {
+    "article_id": "d5fbf226f7f1ea76",
+    "article_title": "World Cup Qualifiers: Scotland keep qualification dream alive with Greece comeback, Netherlands win",
+    "summary": "Scotland kept their World Cup qualification hopes alive with a comeback victory against Greece. The Netherlands also secured a win in the World Cup qualifiers.",
+    "summary_length": 159,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T10:12:03.537804",
+    "source_url": "https://timesofindia.indiatimes.com/sports/football/top-stories/world-cup-qualifiers-scotland-keep-qualification-dream-alive-with-greece-comeback-netherlands-win/articleshow/124444133.cms",
+    "original_source": "The Times of India",
+    "content_analysis": {
+      "original_length": 210,
+      "compression_ratio": 0.7571428571428571
+    },
+    "content_hash": "d9a22e075955d976d82a7da6cb1bc628"
+  },
+  "created_at": "2025-10-11T10:12:09.684446",
+  "expires_at": "2025-10-12T10:12:09.684446",
+  "ttl_hours": 24
+}

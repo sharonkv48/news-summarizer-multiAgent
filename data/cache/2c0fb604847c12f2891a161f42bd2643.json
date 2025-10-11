@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_5209df6bd6893822",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "5209df6bd6893822",
+    "article_title": "Sister Jean, Loyola Chicago icon and basketball chaplain, dead at 106",
+    "analysis_text": "### Political Leaning Assessment:\n- **Leaning:** Unknown\n- **Confidence Level:** High\n- **Rationale:** The content provided focuses solely on the death of Sister Jean, a chaplain for Loyola Chicago's men's basketball team. There are no political topics, ideologies, or policy discussions mentioned that could help determine a political leaning.\n\n### Sentiment Analysis:\n- **Sentiment:** Neutral\n- **Specific Examples:** The article maintains a factual and respectful tone, reporting on the death of Sister Jean. Phrases like \"beloved figure in college basketball\" and \"revered and cherished individual\" express respect and admiration but do not convey a strong positive or negative sentiment towards any controversial issue or figure.\n\n### Factuality Assessment:\n- **Score:** High\n- **Evidence Quality Assessment:** The claims made in the article are verifiable and specific. The death of Sister Jean is confirmed by the school, which is a reliable source for this information. The article does not include speculative statements or unverifiable claims.\n\n### Bias Indicators:\n- **Indicators Found:** Emotional language\n- **Examples:** The use of terms like \"iconic,\" \"beloved,\" \"revered,\" and \"cherished\" introduces a mild emotional element to the reporting. However, these terms are appropriate in the context of an obituary-style report and do not significantly skew the factual reporting.\n\n### Overall Objectivity Assessment:\n- **Assessment:** The article is largely objective. It sticks to factual reporting about Sister Jean's role and her impact on the Loyola Chicago community and the broader sports community. While there is some use of emotional language, it is minimal and does not compromise the overall objectivity of the article. The piece does not exhibit overt biases, selective reporting, or a framing that favors one perspective over another.\n\nIn conclusion, the news content provided is a straightforward, factual report on the death of a notable figure associated with college basketball, with minimal bias and a high level of factuality.",
+    "priority": "medium",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-11T10:13:02.538868",
+    "political_leaning": "center",
+    "sentiment": "positive",
+    "factuality_score": 0.6,
+    "bias_confidence": "low",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "e614ceff5e47ac30cc87e732f8f1f18f"
+  },
+  "created_at": "2025-10-11T10:13:02.634548",
+  "expires_at": "2025-10-13T10:13:02.634548",
+  "ttl_hours": 48
+}

@@ -244,11 +244,11 @@ class OrchestratorAgent:
     async def route_to_bias_analyst(self, state: Dict[str, Any]) -> Dict[str, Any]:
         """Route to bias analyst with better prioritization"""
         try:
-            logger.info("🔄 Orchestrator: Routing to Bias Analyst")
+            logger.info("[RETRY] Orchestrator: Routing to Bias Analyst")
             
             summaries = state.get("summaries", [])
             
-            # ✅ FIX: Filter invalid summaries
+            # [OK] FIX: Filter invalid summaries
             valid_summaries = [s for s in summaries if s is not None and isinstance(s, dict)]
             
             if not valid_summaries:
@@ -256,7 +256,7 @@ class OrchestratorAgent:
                 state["current_step"] = "synthesis"  # Skip bias analysis
                 return state
             
-            # ✅ FIX: Use enhanced prioritization logic
+            # [OK] FIX: Use enhanced prioritization logic
             prioritization_result = await self._prioritize_bias_analysis(valid_summaries)
             
             decision = {
@@ -273,11 +273,11 @@ class OrchestratorAgent:
             state["current_step"] = "bias_analysis"
             state["validation_passed"]["pre_bias_analysis"] = True
             
-            logger.info(f"✅ Orchestrator: Routing {len(valid_summaries)} summaries to Bias Analyst")
+            logger.info(f"[OK] Orchestrator: Routing {len(valid_summaries)} summaries to Bias Analyst")
             return state
             
         except Exception as e:
-            logger.error(f"❌ Orchestrator: Failed to route to bias analyst: {str(e)}")
+            logger.error(f"[ERROR] Orchestrator: Failed to route to bias analyst: {str(e)}")
             state.setdefault("bias_analysis_errors", []).append(f"Orchestrator routing error: {str(e)}")
             # Don't fail the workflow, just skip bias analysis
             state["current_step"] = "synthesis"
@@ -400,7 +400,7 @@ class OrchestratorAgent:
                 elif medium_match:
                     medium_priority.append(i)
             
-            # ✅ FIX: Ensure we have at least some articles to analyze
+            # [OK] FIX: Ensure we have at least some articles to analyze
             if not high_priority and not medium_priority:
                 # No keywords found, use first few articles
                 high_priority = list(range(min(2, len(summaries))))
@@ -493,7 +493,7 @@ class OrchestratorAgent:
                 # Count bias indicators across ALL categories
                 bias_indicator_count = sum(1 for keyword in all_bias_indicators if keyword in content)
                 
-                # 🎯 ENHANCED PRIORITY LOGIC:
+                # [TARGET] ENHANCED PRIORITY LOGIC:
                 if bias_indicator_count >= 2:
                     # HIGH PRIORITY: Multiple bias indicators = needs analysis
                     high_priority.append(i)
@@ -509,7 +509,7 @@ class OrchestratorAgent:
                     low_priority.append(i)
                     logger.debug(f"🟢 Low priority: Article {i} has no bias indicators")
             
-            logger.info(f"🎯 Priority Analysis: {len(high_priority)} high, {len(medium_priority)} medium, {len(low_priority)} low")
+            logger.info(f"[TARGET] Priority Analysis: {len(high_priority)} high, {len(medium_priority)} medium, {len(low_priority)} low")
             
             return {
                 "high_priority": high_priority,

@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_399e8ad5b3998905",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "399e8ad5b3998905",
+    "article_title": "El Goonish Shive - falsekings-058",
+    "analysis_text": "### Political Leaning Assessment:\n- **Political Leaning:** Unknown\n- **Confidence Level:** High\n\n**Rationale:** The content provided focuses solely on the narrative elements of a webcomic, discussing characters and plot developments without any mention of political issues, ideologies, or policies. Therefore, it is not possible to determine any political leaning from the text provided.\n\n### Sentiment Analysis:\n- **Sentiment:** Neutral\n\n**Rationale:** The text describes the events and character interactions in the webcomic without expressing any opinions or emotional responses. The language used is straightforward and factual, focusing on describing what occurs in the installment rather than evaluating or reacting to it.\n\n### Factuality Assessment:\n- **Factuality Score:** High\n\n**Rationale:** The content appears to accurately describe the events of a webcomic installment, mentioning specific characters and details such as the appearance of a silhouette and the audibility of a character's voice. There is no reason to doubt the veracity of these descriptions, and they are presented clearly and specifically.\n\n### Bias Indicators:\n- **Bias Indicators Found:** None\n\n**Rationale:** The text does not exhibit emotional or loaded language, nor does it present information in a one-sided manner. There are no omissions of key facts that would be necessary to understand the content, and the framing does not favor any particular perspective. The text simply recounts elements of a story without manipulation.\n\n### Overall Objectivity Assessment:\n- **Objectivity:** High\n\n**Rationale:** The content maintains a neutral and factual tone throughout, providing information about a webcomic without inserting subjective opinions or emotional commentary. It sticks to describing the narrative and character interactions, making it a straightforward recount of the webcomic's content.\n\nIn conclusion, the analysis of the provided text shows that it is apolitical, neutral in sentiment, high in factuality, free from bias, and highly objective. This suggests that the content is focused purely on entertainment reporting, specifically regarding the plot and characters of a webcomic, without any broader social, political, or emotional implications.",
+    "priority": "medium",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-11T10:17:42.773001",
+    "political_leaning": "center",
+    "sentiment": "negative",
+    "factuality_score": 0.9,
+    "bias_confidence": "high",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "b3e0f7da308357b554f075199c11d7b1"
+  },
+  "created_at": "2025-10-11T10:17:55.770367",
+  "expires_at": "2025-10-13T10:17:55.770367",
+  "ttl_hours": 48
+}

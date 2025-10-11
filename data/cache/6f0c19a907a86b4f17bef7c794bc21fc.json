@@ -1,0 +1,23 @@
+{
+  "key": "summary_2b19209b0e553607",
+  "category": "summaries",
+  "value": {
+    "article_id": "2b19209b0e553607",
+    "article_title": "\u201cMan of the people\u201d - Anthony Edwards earns heartwarming praise from NBA fans he tries to help a supporter from off the court",
+    "summary": "NBA player Anthony Edwards received praise from fans for his act of kindness when he tried to help a supporter from off the court. The heartwarming gesture garnered positive attention and highlighted Edwards' connection with fans. The incident showcased Edwards as a \"man of the people\" and resonated with NBA enthusiasts.",
+    "summary_length": 322,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T10:16:35.047752",
+    "source_url": "https://timesofindia.indiatimes.com/sports/nba/top-stories/man-of-the-people-anthony-edwards-earns-heartwarming-praise-from-nba-fans-he-tries-to-help-a-supporter-from-off-the-court/articleshow/124444324.cms",
+    "original_source": "The Times of India",
+    "content_analysis": {
+      "original_length": 210,
+      "compression_ratio": 1.5333333333333334
+    },
+    "content_hash": "a7b578eaf716093da55b5c12524cd6e6"
+  },
+  "created_at": "2025-10-11T10:16:40.061435",
+  "expires_at": "2025-10-12T10:16:40.061435",
+  "ttl_hours": 24
+}

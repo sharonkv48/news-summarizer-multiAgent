@@ -1,0 +1,23 @@
+{
+  "key": "summary_e8cdd27e54f20bfb",
+  "category": "summaries",
+  "value": {
+    "article_id": "e8cdd27e54f20bfb",
+    "article_title": "Thursday Night Football: Giants recover from tush push barrage to run over and upset Eagles behind Cam Skattebo's 3 rushing TDs - Yahoo Sports",
+    "summary": "The New York Giants overcame an early deficit to defeat the Philadelphia Eagles in a Thursday Night Football upset. Cam Skattebo played a crucial role in the Giants' victory by scoring three rushing touchdowns. Despite facing a tough challenge, the Giants managed to turn the game around and secure the win.",
+    "summary_length": 307,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T10:12:08.460781",
+    "source_url": "https://slashdot.org/firehose.pl?op=view&amp;id=179738122",
+    "original_source": "Slashdot.org",
+    "content_analysis": {
+      "original_length": 116,
+      "compression_ratio": 2.646551724137931
+    },
+    "content_hash": "4596a2aa3c764e224b0fc36310391a2c"
+  },
+  "created_at": "2025-10-11T10:12:09.822632",
+  "expires_at": "2025-10-12T10:12:09.822632",
+  "ttl_hours": 24
+}

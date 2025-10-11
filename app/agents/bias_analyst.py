@@ -29,26 +29,26 @@ class BiasAnalystAgent:
     async def analyze_bias(self, state: Dict[str, Any]) -> Dict[str, Any]:
         """Main method to analyze bias in articles and summaries"""
         try:
-            logger.info("⚖️ Bias Analyst: Starting bias analysis")
+            logger.info("[BIAS] Bias Analyst: Starting bias analysis")
             
             summaries = state.get("summaries", [])
             bias_priority = state.get("bias_analysis_priority", {})
             
-            # ✅ FIX: Filter invalid summaries
+            # [OK] FIX: Filter invalid summaries
             valid_summaries = [s for s in summaries if s is not None and isinstance(s, dict)]
             
             if not valid_summaries:
-                logger.warning("⚠️ No valid summaries available for bias analysis")
+                logger.warning("[WARNING] No valid summaries available for bias analysis")
                 state["bias_analyses"] = []
                 return state
             
-            # ✅ FIX: Always analyze at least some articles, even with small input
+            # [OK] FIX: Always analyze at least some articles, even with small input
             min_articles_to_analyze = min(2, len(valid_summaries))  # At least 2 or all if less
             
             # Prioritize articles for analysis
             articles_to_analyze = self._prioritize_articles_for_analysis(valid_summaries, bias_priority)
             
-            # ✅ FIX: Ensure we analyze at least minimum number of articles
+            # [OK] FIX: Ensure we analyze at least minimum number of articles
             if len(articles_to_analyze) < min_articles_to_analyze:
                 # Add more articles to reach minimum
                 additional_needed = min_articles_to_analyze - len(articles_to_analyze)
@@ -61,10 +61,10 @@ class BiasAnalystAgent:
                         articles_to_analyze.append(article)
                         additional_needed -= 1
                 
-                logger.info(f"📊 Added {min_articles_to_analyze - len(articles_to_analyze)} additional articles for analysis")
+                logger.info(f"[METRICS] Added {min_articles_to_analyze - len(articles_to_analyze)} additional articles for analysis")
             
             if not articles_to_analyze:
-                logger.info("📊 No articles selected for bias analysis")
+                logger.info("[METRICS] No articles selected for bias analysis")
                 state["bias_analyses"] = []
                 return state
             
@@ -120,14 +120,14 @@ class BiasAnalystAgent:
     def _prioritize_articles_for_analysis(self, summaries: List[Dict], bias_priority: Dict) -> List[Dict]:
         """Select which articles to analyze - be more inclusive"""
         try:
-            # ✅ FIX: Filter out invalid summaries first
+            # [OK] FIX: Filter out invalid summaries first
             valid_summaries = [s for s in summaries if s is not None and isinstance(s, dict)]
             
             if not valid_summaries:
                 logger.warning("No valid summaries available for bias analysis")
                 return []
             
-            # ✅ FIX: If we have orchestrator priority, use it
+            # [OK] FIX: If we have orchestrator priority, use it
             if bias_priority and "high_priority" in bias_priority:
                 high_priority_indices = bias_priority.get("high_priority", [])
                 medium_priority_indices = bias_priority.get("medium_priority", [])
@@ -141,7 +141,7 @@ class BiasAnalystAgent:
                         article["analysis_priority"] = "high"
                         prioritized_articles.append(article)
                 
-                # ✅ FIX: Be more generous with medium priority
+                # [OK] FIX: Be more generous with medium priority
                 medium_limit = max(3, len(high_priority_indices))  # At least 3 medium priority
                 for idx in medium_priority_indices[:medium_limit]:
                     if idx < len(valid_summaries):
@@ -149,16 +149,16 @@ class BiasAnalystAgent:
                         article["analysis_priority"] = "medium"
                         prioritized_articles.append(article)
                 
-                logger.info(f"📊 Using orchestrator priority: {len(prioritized_articles)} articles")
+                logger.info(f"[METRICS] Using orchestrator priority: {len(prioritized_articles)} articles")
                 return prioritized_articles
             
             else:
-                # ✅ FIX: Fallback - analyze more articles when no priority is given
+                # [OK] FIX: Fallback - analyze more articles when no priority is given
                 return self._fallback_prioritization_generous(valid_summaries)
                 
         except Exception as e:
             logger.error(f"Priority analysis failed: {str(e)}")
-            # ✅ FIX: In case of error, analyze first few articles
+            # [OK] FIX: In case of error, analyze first few articles
             return [s.copy() for s in valid_summaries[:3]]
     
     def _fallback_prioritization_generous(self, summaries: List[Dict]) -> List[Dict]:
@@ -185,7 +185,7 @@ class BiasAnalystAgent:
                     prioritized.append(article)
                     high_priority_count += 1
             
-            # ✅ FIX: If we found high-priority articles, add some medium ones too
+            # [OK] FIX: If we found high-priority articles, add some medium ones too
             if high_priority_count > 0:
                 medium_added = 0
                 for summary in summaries:
@@ -199,7 +199,7 @@ class BiasAnalystAgent:
                             prioritized.append(article)
                             medium_added += 1
             
-            # ✅ FIX: If no controversial articles found, analyze a mix
+            # [OK] FIX: If no controversial articles found, analyze a mix
             if not prioritized:
                 # Take a sample of articles for analysis
                 sample_size = min(5, len(summaries))
@@ -209,9 +209,9 @@ class BiasAnalystAgent:
                     article["analysis_priority"] = "high" if i < 2 else "medium"
                     prioritized.append(article)
                 
-                logger.info(f"📊 No controversial articles found, analyzing {len(prioritized)} sample articles")
+                logger.info(f"[METRICS] No controversial articles found, analyzing {len(prioritized)} sample articles")
             else:
-                logger.info(f"📊 Found {len(prioritized)} articles for bias analysis ({high_priority_count} high priority)")
+                logger.info(f"[METRICS] Found {len(prioritized)} articles for bias analysis ({high_priority_count} high priority)")
             
             return prioritized
                 

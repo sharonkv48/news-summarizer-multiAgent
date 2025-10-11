@@ -1,0 +1,23 @@
+{
+  "key": "summary_ecd603aea6f21e67",
+  "category": "summaries",
+  "value": {
+    "article_id": "ecd603aea6f21e67",
+    "article_title": "Drinking Diet Soda May Raise Your Liver Disease Risk by Up to 60%, New Study Says - EatingWell",
+    "summary": "A new study suggests that consuming diet soda may increase the risk of liver disease by up to 60%. The research highlights a potential link between diet soda consumption and adverse effects on liver health. The findings raise concerns about the impact of artificial sweeteners on the liver. Further investigation is needed to understand the mechanisms behind this association and to determine the implications for public health.",
+    "summary_length": 428,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T20:49:29.358540",
+    "source_url": "https://slashdot.org/firehose.pl?op=view&amp;id=179729094",
+    "original_source": "Slashdot.org",
+    "content_analysis": {
+      "original_length": 116,
+      "compression_ratio": 3.69
+    },
+    "content_hash": "4596a2aa3c764e224b0fc36310391a2c"
+  },
+  "created_at": "2025-10-10T20:49:35.583665",
+  "expires_at": "2025-10-11T20:49:35.583665",
+  "ttl_hours": 24
+}

@@ -4,20 +4,20 @@
   "value": {
     "article_id": "1d51db45abc6a81e",
     "article_title": "$51 Bn Orally Disintegrating Tablet Market Trends and Forecast to 2032",
-    "analysis_text": "### Political Leaning Assessment:\n- **Leaning:** Unknown\n- **Confidence Level:** High\n- **Rationale:** The content focuses on the market analysis of orally disintegrating tablets and does not touch upon any political issues or ideologies. It strictly deals with economic and industrial data, which does not inherently align with any specific political leaning.\n\n### Sentiment Analysis:\n- **Sentiment:** Neutral\n- **Examples:** The text provides a factual report on the market forecast for orally disintegrating tablets. It discusses \"product types, technologies, grades, applications, and regions\" and aims to \"guide stakeholders in making informed decisions.\" There is no use of optimistic or pessimistic language; it maintains a professional and informational tone.\n\n### Factuality Assessment:\n- **Score:** Medium\n- **Evidence Quality Assessment:** The content mentions a \"recent report\" and provides specific figures (\"estimating its value at $51 billion\") along with a broad overview of what the report covers. However, it lacks direct citations, specific data sources, or links to the report for verification of the claims.\n\n### Bias Indicators:\n- **Indicators Found:** None\n- **Rationale:** The text does not exhibit emotional or loaded language, nor does it present information in a one-sided manner. It does not appear to omit critical information intentionally or frame the content to favor a specific perspective. The language used is technical and focused on the subject matter.\n\n### Overall Objectivity Assessment:\n- **Assessment:** The content is objective.\n- **Rationale:** The news content maintains a neutral and factual tone, aiming to inform about the market trends without persuading or leading the reader towards a particular viewpoint. The focus is on delivering information that could be useful for stakeholders in making business decisions, which is typical in market analysis reports.\n\nIn summary, the content is non-political, neutral in sentiment, moderately factual due to lack of direct sources, and does not display significant biases, maintaining a high level of objectivity in its presentation.",
+    "analysis_text": "### Political Leaning Assessment:\n- **Leaning:** Unknown\n- **Confidence Level:** High\n- **Rationale:** The content provided focuses solely on the market analysis of orally disintegrating tablets and does not touch upon any political issues, ideologies, or policies. It strictly deals with economic and industrial data, which are apolitical in nature.\n\n### Sentiment Analysis:\n- **Sentiment:** Neutral\n- **Specific Examples:** The text provides a straightforward report on market analysis, discussing \"market size, share, and key growth drivers\" and \"projected market value.\" There is no use of positive or negative language that conveys emotions or opinions; it sticks to factual reporting on the industry's status and projections.\n\n### Factuality Assessment:\n- **Score:** Medium\n- **Evidence Quality Assessment:** The text mentions a \"recent report\" and provides specific figures such as the \"projected market value of $51 billion.\" However, it lacks direct citations, links to the report, or mentions of specific data sources that would allow verification of the claims. The mention of the release date in \"October 2025\" adds some credibility by specifying when the data was compiled.\n\n### Bias Indicators:\n- **Indicators Found:** None\n- **Rationale:** The content does not exhibit emotional or loaded language, nor does it present information in a one-sided manner. There are no omissions of essential data that would suggest selective reporting, and it does not frame the information in a way that favors a particular perspective. The use of technical terms related to the market study is appropriate and not manipulative.\n\n### Overall Objectivity Assessment:\n- **Assessment:** High\n- **Rationale:** The news content maintains a high level of objectivity, focusing on delivering information about the market forecast without any subjective interpretation or bias. The language is factual and informative, aimed at providing an analysis rather than persuading or influencing the reader.\n\nIn conclusion, the analyzed content is apolitical and neutral, with a medium factuality due to some missing details on data verification but high objectivity due to its straightforward and unbiased presentation of market analysis.",
     "priority": "medium",
     "model_used": "gpt-4",
-    "analyzed_at": "2025-10-10T18:57:03.907817",
+    "analyzed_at": "2025-10-10T20:46:22.065613",
     "political_leaning": "center",
     "sentiment": "positive",
     "factuality_score": 0.8,
-    "bias_confidence": "high",
+    "bias_confidence": "low",
     "bias_indicators": [],
     "key_findings": [],
     "analysis_quality": "medium",
-    "content_hash": "032a9e4d87ef1554bd1f442761e49ad2"
+    "content_hash": "628a2711335e016b957c480540fe4eb1"
   },
-  "created_at": "2025-10-10T18:57:17.076268",
-  "expires_at": "2025-10-12T18:57:17.076268",
+  "created_at": "2025-10-10T20:46:37.020382",
+  "expires_at": "2025-10-12T20:46:37.020382",
   "ttl_hours": 48
 }

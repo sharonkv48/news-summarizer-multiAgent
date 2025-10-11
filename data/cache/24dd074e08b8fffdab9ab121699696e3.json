@@ -1,0 +1,23 @@
+{
+  "key": "summary_399e8ad5b3998905",
+  "category": "summaries",
+  "value": {
+    "article_id": "399e8ad5b3998905",
+    "article_title": "El Goonish Shive - falsekings-058",
+    "summary": "The news article discusses the latest installment of the webcomic \"El Goonish Shive.\" In this episode, there are multiple references to a character named Bishop, including a silhouette showing their height in a lineup. Bishop is also shown talking to another character, Arthur, with only their voice heard in one panel. The installment delves into Bishop's role and interactions within the storyline.",
+    "summary_length": 400,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T10:16:33.521110",
+    "source_url": "https://www.egscomics.com/comic/falsekings-058",
+    "original_source": "Egscomics.com",
+    "content_analysis": {
+      "original_length": 212,
+      "compression_ratio": 1.8867924528301887
+    },
+    "content_hash": "a1b78c646cbd3ba6f14c8f4b091b8f96"
+  },
+  "created_at": "2025-10-11T10:16:40.038882",
+  "expires_at": "2025-10-12T10:16:40.038882",
+  "ttl_hours": 24
+}

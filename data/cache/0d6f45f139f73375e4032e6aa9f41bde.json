@@ -4,19 +4,20 @@
   "value": {
     "article_id": "ec9b300284f19beb",
     "article_title": "HYS Enterprise Internship \u2014 Intern Sales Manager, 22 October",
-    "summary": "HYS Enterprise is seeking a Sales Manager Intern in the IT sector to join their team. The intern will collaborate with seasoned sales managers to engage potential clients and showcase the company's IT solutions. The internship opportunity is available on 22 October.",
-    "summary_length": 266,
+    "summary": "HYS Enterprise is seeking a Sales Manager Intern in the IT sector to join their team. The intern will collaborate with seasoned sales managers to engage potential clients and showcase the company's IT solutions. The internship opportunity is available starting on October 22nd.",
+    "summary_length": 277,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-10T19:09:46.228258",
-    "source": "Dou.ua",
+    "generated_at": "2025-10-10T21:18:02.245791",
+    "source_url": "https://dou.ua/calendar/55269/",
+    "original_source": "Dou.ua",
     "content_analysis": {
       "original_length": 214,
-      "compression_ratio": 1.243
+      "compression_ratio": 1.294
     },
     "content_hash": "cb31b2c90f4022e15f7ef46309ca0e1a"
   },
-  "created_at": "2025-10-10T19:09:55.109574",
-  "expires_at": "2025-10-11T19:09:55.109574",
+  "created_at": "2025-10-10T21:18:13.273522",
+  "expires_at": "2025-10-11T21:18:13.273522",
   "ttl_hours": 24
 }

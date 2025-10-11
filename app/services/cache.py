@@ -123,7 +123,7 @@ class CacheManager:
         ttl = ttl_hours or settings.CACHE_TTL_HOURS
         expires_at = datetime.now() + timedelta(hours=ttl)
         
-        # ✅ FIX: Create cache data with safe serialization
+        # [OK] FIX: Create cache data with safe serialization
         cache_data = {
             'key': key,
             'category': category,
@@ -136,7 +136,7 @@ class CacheManager:
         lock = self._get_lock(cache_key)
         async with lock:
             try:
-                # ✅ FIX: Use custom JSON encoder
+                # [OK] FIX: Use custom JSON encoder
                 json_data = json.dumps(cache_data, indent=2, default=self._json_fallback)
                 async with aiofiles.open(file_path, 'w') as f:
                     await f.write(json_data)

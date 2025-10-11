@@ -35,12 +35,12 @@ async def _store_digest_result(final_state: Dict[str, Any]):
             logger.warning("No digest_id in final_state, cannot store result")
             return
         
-        # ✅ FIX: Create a clean, serializable copy of the state
+        # [OK] FIX: Create a clean, serializable copy of the state
         clean_state = _create_serializable_state(final_state)
         
         # Store the clean state
         await cache_manager.set("digests", digest_id, clean_state, ttl_hours=24)
-        logger.info(f"📦 Stored clean digest result: {digest_id}")
+        logger.info(f"[CACHE] Stored clean digest result: {digest_id}")
         
     except Exception as e:
         logger.error(f"Failed to store digest result: {str(e)}")
@@ -91,7 +91,7 @@ async def generate_digest(request: DigestRequest):
                 detail=f"Invalid categories: {invalid_categories}. Valid categories: {valid_categories}"
             )
         
-        # ✅ FIX: Create digest_id first
+        # [OK] FIX: Create digest_id first
         digest_id = f"digest_{datetime.now().strftime('%Y%m%d_%H%M%S')}"
         
         # Create properly initialized state
@@ -103,22 +103,22 @@ async def generate_digest(request: DigestRequest):
             user_preferences=request.user_preferences or {}
         )
         
-        # ✅ FIX: Set digest_id in initial state
+        # [OK] FIX: Set digest_id in initial state
         initial_state["digest_id"] = digest_id
         
-        logger.info(f"🚀 Starting LangGraph workflow for {digest_id}...")
+        logger.info(f"[START] Starting LangGraph workflow for {digest_id}...")
         
         # Run the workflow
         try:
             final_state = await news_digest_graph.run(initial_state)
         except Exception as e:
-            logger.error(f"❌ LangGraph workflow failed: {str(e)}", exc_info=True)
+            logger.error(f"[ERROR] LangGraph workflow failed: {str(e)}", exc_info=True)
             raise HTTPException(status_code=500, detail=f"Workflow execution failed: {str(e)}")
         
-        # ✅ FIX: Ensure digest_id is preserved in final_state
+        # [OK] FIX: Ensure digest_id is preserved in final_state
         if "digest_id" not in final_state:
             final_state["digest_id"] = digest_id
-            logger.info(f"🔧 Added missing digest_id to final_state: {digest_id}")
+            logger.info(f"[PROCESS] Added missing digest_id to final_state: {digest_id}")
         
         # Store the result
         await _store_digest_result(final_state)
@@ -139,7 +139,7 @@ async def generate_digest(request: DigestRequest):
         estimated_time = final_state.get("final_output", {}).get("workflow_duration", 0)
         
         return DigestResponse(
-            digest_id=digest_id,  # ✅ Use the known digest_id
+            digest_id=digest_id,  # [OK] Use the known digest_id
             status="completed",
             message="Digest generation completed successfully",
             estimated_time=round(estimated_time),
@@ -287,7 +287,7 @@ async def export_digest(
 async def get_digest(digest_id: str):
     """Get digest results by ID - REMOVE MOCK DATA"""
     try:
-        # ✅ FIX: Only get real data from cache
+        # [OK] FIX: Only get real data from cache
         digest_data = await cache_manager.get("digests", digest_id)
         
         if not digest_data:

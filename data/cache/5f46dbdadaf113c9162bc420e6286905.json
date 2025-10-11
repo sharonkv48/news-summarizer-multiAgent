@@ -1,0 +1,23 @@
+{
+  "key": "summary_041c8469612c45bb",
+  "category": "summaries",
+  "value": {
+    "article_id": "041c8469612c45bb",
+    "article_title": "Patient who received first fully robotic heart transplant now hiking months after surgery at Baylor St. Luke\u2019s",
+    "summary": "Surgeons at Baylor St. Luke's Medical Center successfully performed the first fully robotic heart transplant, marking a significant advancement in heart surgery. The patient, Tony Ibarra, underwent the procedure and is now able to hike just months after the surgery. This breakthrough has the potential to revolutionize the field of heart surgery.",
+    "summary_length": 347,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-10T20:49:25.082169",
+    "source_url": "https://www.click2houston.com/news/local/2025/10/09/patient-who-received-first-fully-robotic-heart-transplant-now-hiking-months-after-surgery-at-baylor-st-lukes/",
+    "original_source": "KPRC Click2Houston",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.621
+    },
+    "content_hash": "caff6c29e8555928a898794d5cdcf378"
+  },
+  "created_at": "2025-10-10T20:49:35.489855",
+  "expires_at": "2025-10-11T20:49:35.489855",
+  "ttl_hours": 24
+}

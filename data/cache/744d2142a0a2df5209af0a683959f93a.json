@@ -4,19 +4,20 @@
   "value": {
     "article_id": "0436fd7090749274",
     "article_title": "Warren Buffett once told a group of students that they won't measure success by how much money they have",
-    "summary": "Warren Buffett advised students that success should not be measured by wealth during a discussion. He emphasized that money does not equate to happiness. Buffett's perspective challenges the common belief that financial success is the ultimate goal. This advice encourages individuals to consider alternative metrics for measuring success beyond monetary wealth.",
-    "summary_length": 362,
+    "summary": "Warren Buffett advised students that success should not be measured by wealth. In a speech, he emphasized that money does not equate to happiness. Buffett's message challenges the common belief that financial success equals personal fulfillment. This perspective encourages individuals to consider alternative metrics for measuring success beyond monetary wealth.",
+    "summary_length": 363,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-10T19:09:41.716899",
-    "source": "Yahoo Entertainment",
+    "generated_at": "2025-10-10T21:17:58.964885",
+    "source_url": "https://finance.yahoo.com/news/warren-buffett-once-told-group-133700937.html",
+    "original_source": "Yahoo Entertainment",
     "content_analysis": {
       "original_length": 212,
-      "compression_ratio": 1.708
+      "compression_ratio": 1.712
     },
     "content_hash": "1e3a75398732ff328039627d59070664"
   },
-  "created_at": "2025-10-10T19:09:54.973626",
-  "expires_at": "2025-10-11T19:09:54.973626",
+  "created_at": "2025-10-10T21:18:13.216082",
+  "expires_at": "2025-10-11T21:18:13.216082",
   "ttl_hours": 24
 }

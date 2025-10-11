@@ -4,19 +4,20 @@
   "value": {
     "article_id": "8a1ad17a93323316",
     "article_title": "Critics Say Select Investors Gained From US Aid to Argentina",
-    "summary": "Critics have raised concerns about the U.S. financial aid provided to Argentina, suggesting that it may benefit investors connected to Treasury Secretary Scott Bessent. The aid package has faced scrutiny due to potential conflicts of interest and allegations of preferential treatment towards certain individuals with ties to key government officials.",
-    "summary_length": 351,
+    "summary": "Critics are raising concerns about the U.S. financial aid given to Argentina, suggesting that it may benefit investors connected to Treasury Secretary Scott Bessent.",
+    "summary_length": 165,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-10T19:09:53.395672",
-    "source": "Rss",
+    "generated_at": "2025-10-10T21:18:11.719552",
+    "source_url": "https://www.nytimes.com/2025/10/10/business/dealbook/aid-argentina-investors-bessent.html",
+    "original_source": "Rss",
     "content_analysis": {
       "original_length": 133,
-      "compression_ratio": 2.639
+      "compression_ratio": 1.241
     },
     "content_hash": "0f84a4f923dcf5eb1259aed51b1fb26d"
   },
-  "created_at": "2025-10-10T19:09:55.373582",
-  "expires_at": "2025-10-11T19:09:55.373582",
+  "created_at": "2025-10-10T21:18:13.416879",
+  "expires_at": "2025-10-11T21:18:13.416879",
   "ttl_hours": 24
 }

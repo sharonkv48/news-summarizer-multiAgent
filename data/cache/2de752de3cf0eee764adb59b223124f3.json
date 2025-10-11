@@ -4,19 +4,20 @@
   "value": {
     "article_id": "f7108c3959a4826e",
     "article_title": "A Knight of the Seven Kingdoms teaser debuts at NYCC",
-    "summary": "At New York Comic Con (NYCC), a teaser was unveiled for \"A Knight of the Seven Kingdoms,\" a Game of Thrones spinoff based on George R.R. Martin's novella series, Tales of Dunk and Egg. The series follows Ser Duncan the Tall and his squire, Egg, set 50 years after House of the Dragon. The show explores their adventures in a Westeros ruled by the Targaryen dynasty, with Peter Claffey and Dexter Sol Ansell playing the lead roles. The cast also includes Finn Bennett, Bertie Carvel, Tanzyn Crawford, Daniel Ings, and Sam Spruell in key roles. The spinoff promises to delve into great destinies, powerful foes, and dangerous exploits in a time when dragons still roam the land.",
-    "summary_length": 676,
+    "summary": "At New York Comic Con (NYCC), a teaser was revealed for \"A Knight of the Seven Kingdoms,\" a new Game of Thrones spinoff based on George R.R. Martin's novella series, Tales of Dunk and Egg. The series follows Ser Duncan the Tall and his squire, Egg, set 50 years after House of the Dragon. The show explores Westeros before Game of Thrones, focusing on the Targaryen dynasty and the last dragon. The main cast includes Peter Claffey as Ser Duncan, Dexter Sol Ansell as Prince Aegon Targaryen, and other notable characters from the Targaryen family. The spinoff promises great destinies, powerful foes, and dangerous adventures for the unlikely duo.",
+    "summary_length": 647,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-10T18:56:36.443036",
-    "source": "Feeds",
+    "generated_at": "2025-10-10T20:07:20.529027",
+    "source_url": "https://arstechnica.com/culture/2025/10/a-knight-of-the-seven-kingdoms-teaser-debuts-at-nycc/",
+    "original_source": "Feeds",
     "content_analysis": {
       "original_length": 1388,
-      "compression_ratio": 0.487
+      "compression_ratio": 0.466
     },
     "content_hash": "acaa86e54c10f7efea0c9faaf7f8521b"
   },
-  "created_at": "2025-10-10T18:56:38.642103",
-  "expires_at": "2025-10-11T18:56:38.642103",
+  "created_at": "2025-10-10T20:07:22.996631",
+  "expires_at": "2025-10-11T20:07:22.996631",
   "ttl_hours": 24
 }

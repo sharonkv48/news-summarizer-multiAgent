@@ -25,7 +25,7 @@ class NewsDigestGraph:
     
     def _build_graph(self) -> None:
         """Build the LangGraph workflow with proper edges"""
-        logger.info("🕸️ Building LangGraph workflow")
+        logger.info("[GRAPH] Building LangGraph workflow")
         
         # Create graph builder
         workflow = StateGraph(NewsState)
@@ -42,7 +42,7 @@ class NewsDigestGraph:
         workflow.add_node("synthesize_newsletter", self._synthesize_newsletter)
         workflow.add_node("finalize", self._finalize_workflow)
         
-        # ✅ FIX: Define proper workflow edges
+        # [OK] FIX: Define proper workflow edges
         workflow.set_entry_point("initialize")
         
         # Main workflow path
@@ -74,12 +74,12 @@ class NewsDigestGraph:
         workflow.add_edge("analyze_bias", "validate_bias_analysis")
         workflow.add_edge("validate_bias_analysis", "synthesize_newsletter")
         workflow.add_edge("synthesize_newsletter", "finalize")
-        workflow.add_edge("finalize", END)  # ✅ FIX: Add proper end
+        workflow.add_edge("finalize", END)  # [OK] FIX: Add proper end
         
         # Compile graph
         self.graph = workflow.compile()
         
-        logger.info("✅ LangGraph workflow built successfully")
+        logger.info("[OK] LangGraph workflow built successfully")
     
     async def _initialize_workflow(self, state: NewsState) -> NewsState:
         """Initialize workflow"""
@@ -155,7 +155,7 @@ class NewsDigestGraph:
     async def run(self, initial_state: Dict[str, Any]) -> Dict[str, Any]:
         """Run the news digest workflow with better state handling"""
         try:
-            logger.info("🚀 Starting news digest workflow")
+            logger.info("[START] Starting news digest workflow")
             
             # Use proper state initialization
             from .state import create_initial_state
@@ -173,14 +173,14 @@ class NewsDigestGraph:
             # Execute graph
             final_state = await self.graph.ainvoke(news_state)
             
-            # ✅ FIX: Convert to simple dict first
+            # [OK] FIX: Convert to simple dict first
             final_dict = dict(final_state)
             
-            # ✅ FIX: Ensure digest_id is present for export
+            # [OK] FIX: Ensure digest_id is present for export
             if "digest_id" not in final_dict or not final_dict["digest_id"]:
                 final_dict["digest_id"] = initial_state.get("digest_id", f"digest_{datetime.now().strftime('%Y%m%d_%H%M%S')}")
             
-            logger.info(f"🔧 Added digest_id to final state: {final_dict['digest_id']}")
+            logger.info(f"[PROCESS] Added digest_id to final state: {final_dict['digest_id']}")
             
             # Export newsletter to files
             newsletter_content = final_dict.get("newsletter_content")
@@ -194,11 +194,11 @@ class NewsDigestGraph:
                 except Exception as export_error:
                     logger.error(f"Newsletter export failed: {export_error}")
             
-            logger.info("🎉 News digest workflow completed successfully")
+            logger.info("[SUCCESS] News digest workflow completed successfully")
             return final_dict
             
         except Exception as e:
-            logger.error(f"❌ News digest workflow failed: {str(e)}")
+            logger.error(f"[ERROR] News digest workflow failed: {str(e)}")
             raise
 
 # Global graph instance

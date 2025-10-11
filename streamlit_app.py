@@ -92,6 +92,66 @@ st.markdown("""
         border-radius: 6px;
         font-weight: 600;
     }
+    
+    /* Link styling */
+    a {
+        color: #2c2c2c !important;
+        text-decoration: none !important;
+        font-weight: 600 !important;
+    }
+    
+    a:hover {
+        color: #404040 !important;
+        text-decoration: underline !important;
+    }
+    
+    /* Source link badges */
+    .source-badge {
+        background-color: #2c2c2c;
+        color: white;
+        padding: 0.25rem 0.5rem;
+        border-radius: 4px;
+        font-size: 0.8rem;
+        text-decoration: none;
+        display: inline-block;
+    }
+    
+    .source-badge:hover {
+        background-color: #404040;
+        color: white;
+        text-decoration: none;
+    }
+    
+    /* Debug info styling */
+    .debug-info {
+        background-color: #fff3cd;
+        border: 1px solid #ffeaa7;
+        border-radius: 6px;
+        padding: 1rem;
+        margin: 0.5rem 0;
+        font-family: monospace;
+        font-size: 0.8rem;
+    }
+    
+    /* Custom button styling */
+    .custom-button {
+        background-color: #2c2c2c;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        padding: 0.5rem 1rem;
+        font-weight: 600;
+        text-decoration: none;
+        display: inline-block;
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+    
+    .custom-button:hover {
+        background-color: #404040;
+        color: white;
+        text-decoration: none;
+    }
 </style>
 """, unsafe_allow_html=True)
 
@@ -136,6 +196,12 @@ class APIClient:
             return response.content if response.status_code == 200 else None
         except:
             return None
+
+def is_valid_url(url):
+    """Validate URL format"""
+    if not url:
+        return False
+    return url.startswith(('http://', 'https://'))
 
 def render_sidebar(api_client):
     """Render the control panel sidebar"""
@@ -222,7 +288,7 @@ def render_newsletter_header(header_data):
     """, unsafe_allow_html=True)
 
 def render_top_stories(stories_data):
-    """Render top stories section"""
+    """Render top stories section WITH BUTTONS ONLY"""
     if not stories_data or not stories_data.get('stories'):
         return
     
@@ -230,9 +296,15 @@ def render_top_stories(stories_data):
     
     for i, story in enumerate(stories_data['stories'], 1):
         with st.container():
+            # Get source URL
+            source_url = story.get('source_url', '')
+            
             st.markdown(f"""
             <div class='story-card'>
                 <h3 style='margin: 0 0 0.5rem 0; color: #1a1a1a;'>{story.get('headline', '')}</h3>
+                <p style='margin: 0; color: #666; font-size: 0.9rem;'>
+                    Source: {story.get('original_source', 'Unknown')}
+                </p>
             </div>
             """, unsafe_allow_html=True)
             
@@ -244,9 +316,21 @@ def render_top_stories(stories_data):
                     st.markdown(f"**Summary**")
                     st.write(story.get('summary', ''))
                     
-                    # Source information
+                    # Source information without link
                     source = story.get('original_source', 'Unknown')
-                    st.markdown(f"*Source: {source}*")
+                    st.markdown(f"**Source:** {source}")
+                    
+                    # Add direct URL button if available
+                    if source_url:
+                        st.markdown(f"""
+                        <a href="{source_url}" target="_blank">
+                            <button class="custom-button">
+                                📖 Read Original Article
+                            </button>
+                        </a>
+                        """, unsafe_allow_html=True)
+                    else:
+                        st.info("Source link not available")
                 
                 with col2:
                     # Bias indicators
@@ -263,26 +347,47 @@ def render_top_stories(stories_data):
                         st.metric("Factuality", f"{factuality:.1f}")
 
 def render_quick_briefs(briefs_data):
-    """Render quick briefs section"""
+    """Render quick briefs section WITH BUTTONS ONLY"""
     if not briefs_data or not briefs_data.get('briefs'):
         return
     
     st.markdown("## ⚡ Quick Briefs")
     
     for brief in briefs_data['briefs']:
-        st.markdown(f"""
-        <div style='background-color: #fafafa; padding: 1rem; margin: 0.5rem 0; border-radius: 6px; border-left: 3px solid #2c2c2c;'>
-            <p style='margin: 0 0 0.25rem 0; font-weight: 600; color: #1a1a1a;'>
-                • {brief.get('headline', '')}
-            </p>
-            <p style='margin: 0 0 0.25rem 0; color: #404040;'>
-                {brief.get('brief', '')}
-            </p>
-            <p style='margin: 0; color: #666; font-size: 0.9rem;'>
-                Source: {brief.get('source', 'Unknown')}
-            </p>
-        </div>
-        """, unsafe_allow_html=True)
+        # Get source URL
+        source_url = brief.get('source_url', '')
+        
+        col1, col2 = st.columns([3, 1])
+        
+        with col1:
+            st.markdown(f"""
+            <div style='background-color: #fafafa; padding: 1rem; margin: 0.5rem 0; border-radius: 6px; border-left: 3px solid #2c2c2c;'>
+                <p style='margin: 0 0 0.25rem 0; font-weight: 600; color: #1a1a1a;'>
+                    • {brief.get('headline', '')}
+                </p>
+                <p style='margin: 0 0 0.25rem 0; color: #404040;'>
+                    {brief.get('brief', '')}
+                </p>
+                <p style='margin: 0; color: #666; font-size: 0.9rem;'>
+                    Source: {brief.get('source', 'Unknown')}
+                </p>
+            </div>
+            """, unsafe_allow_html=True)
+        
+        with col2:
+            # Add clickable button if URL is available
+            if source_url:
+                st.markdown(f"""
+                <div style='margin-top: 1rem;'>
+                    <a href="{source_url}" target="_blank">
+                        <button class="custom-button" style='width: 100%;'>
+                            📖 Read Full Article
+                        </button>
+                    </a>
+                </div>
+                """, unsafe_allow_html=True)
+            else:
+                st.info("🔗 Link unavailable")
 
 def render_analysis(analysis_data):
     """Render analysis section"""
@@ -306,8 +411,8 @@ def render_analysis(analysis_data):
         for takeaway in takeaways:
             st.markdown(f"• {takeaway}")
 
-def render_analytics(bias_analyses):
-    """Render analytics dashboard"""
+def render_analytics(bias_analyses, newsletter_data):
+    """Render analytics dashboard WITH SOURCE INFO"""
     if not bias_analyses:
         return
     
@@ -365,6 +470,47 @@ def render_analytics(bias_analyses):
                 
                 balance_score = min(left_count, right_count) / max(left_count + right_count, 1)
                 st.metric("Balance Score", f"{balance_score:.2f}")
+    
+    # Add source information table
+    st.markdown("### 📋 Article Sources")
+    
+    # Extract source information from newsletter data
+    sources_info = []
+    sections = newsletter_data.get('sections', {})
+    
+    # Get sources from top stories
+    for story in sections.get('top_stories', {}).get('stories', []):
+        sources_info.append({
+            'Headline': story.get('headline', '')[:50] + '...',
+            'Source': story.get('original_source', 'Unknown'),
+            'URL': story.get('source_url', 'Not available'),
+            'Type': 'Top Story'
+        })
+    
+    # Get sources from quick briefs
+    for brief in sections.get('quick_briefs', {}).get('briefs', []):
+        sources_info.append({
+            'Headline': brief.get('headline', '')[:50] + '...',
+            'Source': brief.get('source', 'Unknown'),
+            'URL': brief.get('source_url', 'Not available'),
+            'Type': 'Quick Brief'
+        })
+    
+    if sources_info:
+        sources_df = pd.DataFrame(sources_info)
+        st.dataframe(
+            sources_df,
+            use_container_width=True,
+            hide_index=True,
+            column_config={
+                "URL": st.column_config.LinkColumn(
+                    "URL",
+                    display_text="Open Link"
+                )
+            }
+        )
+    else:
+        st.info("No source information available.")
 
 def render_export_options(digest_id, api_client):
     """Render export options"""
@@ -464,7 +610,7 @@ def main():
                 if 'workflow_data' in digest_data:
                     bias_analyses = digest_data.get('bias_analyses', [])
                     if bias_analyses:
-                        render_analytics(bias_analyses)
+                        render_analytics(bias_analyses, newsletter)  # Pass newsletter data too
                 
                 # Export options
                 render_export_options(digest_id, api_client)

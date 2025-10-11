@@ -1,0 +1,23 @@
+{
+  "key": "summary_3ccab3d0b40337e5",
+  "category": "summaries",
+  "value": {
+    "article_id": "3ccab3d0b40337e5",
+    "article_title": "rapidfireai 0.10.2rc5",
+    "summary": "The news article is about an issue with the rapidfireai 0.10.2rc5 site where a required part couldn't load. The problem could be caused by a browser extension, network issues, or browser settings. Users are advised to check their internet connection, disable ad blockers, or try using a different browser to resolve the issue.",
+    "summary_length": 326,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T10:16:29.016487",
+    "source_url": "https://pypi.org/project/rapidfireai/0.10.2rc5/",
+    "original_source": "Pypi.org",
+    "content_analysis": {
+      "original_length": 208,
+      "compression_ratio": 1.5673076923076923
+    },
+    "content_hash": "ee353e9994c0c25ec51572cbdcc10fbb"
+  },
+  "created_at": "2025-10-11T10:16:39.872291",
+  "expires_at": "2025-10-12T10:16:39.872291",
+  "ttl_hours": 24
+}

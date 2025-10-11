@@ -4,19 +4,20 @@
   "value": {
     "article_id": "16a49d6a50ffb6c9",
     "article_title": "Childhood vaccines safe for a little longer as CDC cancels advisory meeting",
-    "summary": "The Centers for Disease Control and Prevention (CDC) has canceled an October meeting of the Advisory Committee on Immunization Practices (ACIP) without explanation. This decision has temporarily preserved the childhood vaccination schedule from potential changes. The meeting, which would have been the fourth this year, was removed from the schedule and replaced with a meeting in 2025. The reason for the cancellation remains unclear, with the Department of Health and Human Services providing no explanation. The official meeting dates and agenda items will be updated on the website in the future.",
-    "summary_length": 601,
+    "summary": "The October meeting of the Advisory Committee on Immunization Practices (ACIP) for the CDC has been abruptly canceled without explanation. This cancellation has temporarily preserved the childhood vaccination schedule from potential changes. The ACIP meeting, which was scheduled for October 22 and 23, would have been the committee's fourth meeting this year. The meeting's removal from the schedule has raised questions, with the HHS declining to provide a reason for the cancellation. The decision to cancel the meeting has left the future of childhood vaccines uncertain, as stakeholders await further updates on the meeting schedule.",
+    "summary_length": 638,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-10T18:56:31.035416",
-    "source": "Feeds",
+    "generated_at": "2025-10-10T20:45:31.369596",
+    "source_url": "https://arstechnica.com/health/2025/10/childhood-vaccines-safe-for-a-little-longer-as-cdc-cancels-advisory-meeting/",
+    "original_source": "Feeds",
     "content_analysis": {
       "original_length": 826,
-      "compression_ratio": 0.728
+      "compression_ratio": 0.772
     },
     "content_hash": "21e197400bad042ab405608f6c1b6f5f"
   },
-  "created_at": "2025-10-10T18:56:38.545729",
-  "expires_at": "2025-10-11T18:56:38.545729",
+  "created_at": "2025-10-10T20:45:31.752290",
+  "expires_at": "2025-10-11T20:45:31.752290",
   "ttl_hours": 24
 }

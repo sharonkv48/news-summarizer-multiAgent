@@ -4,19 +4,20 @@
   "value": {
     "article_id": "83f6a6732f241931",
     "article_title": "Kalshi, a Fast-Growing Prediction Market, Raises New Funds",
-    "summary": "Kalshi, a prediction market platform known for election betting, has expanded to include wagers on sports and weather. The company recently secured new funding to support its growth.",
-    "summary_length": 182,
+    "summary": "Kalshi, a prediction market platform known for election betting, has expanded to offer wagers on sports and weather. The company recently secured new funding to support its growth.",
+    "summary_length": 180,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-10T19:09:54.727471",
-    "source": "Rss",
+    "generated_at": "2025-10-10T21:18:13.054746",
+    "source_url": "https://www.nytimes.com/2025/10/10/business/dealbook/kalshi-prediction-market-fundraising.html",
+    "original_source": "Rss",
     "content_analysis": {
       "original_length": 150,
-      "compression_ratio": 1.213
+      "compression_ratio": 1.2
     },
     "content_hash": "0e65d3c3c8e6c9456232a21b56c15e18"
   },
-  "created_at": "2025-10-10T19:09:55.415985",
-  "expires_at": "2025-10-11T19:09:55.415985",
+  "created_at": "2025-10-10T21:18:13.448650",
+  "expires_at": "2025-10-11T21:18:13.448650",
   "ttl_hours": 24
 }

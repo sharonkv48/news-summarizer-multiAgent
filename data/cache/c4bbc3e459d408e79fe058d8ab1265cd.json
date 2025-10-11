@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_f7108c3959a4826e",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "f7108c3959a4826e",
+    "article_title": "A Knight of the Seven Kingdoms teaser debuts at NYCC",
+    "analysis_text": "### Political Leaning Assessment:\n- **Political Leaning: Unknown**\n- **Confidence Level: High**\n- **Rationale:** The content focuses on a fictional series and does not touch upon real-world political issues, ideologies, or policies. It strictly discusses elements related to a television show based on a fantasy novel series, which does not lend itself to any discernible political leaning.\n\n### Sentiment Analysis:\n- **Sentiment: Neutral**\n- **Specific Examples:** The text provides information about the debut of a teaser for a new television series. It describes the setting and main characters without expressing any overt positive or negative opinions. Phrases like \"promises great destinies, powerful foes, and dangerous adventures\" are typical in entertainment reporting to generate interest but do not convey a strong positive or negative sentiment towards the subject itself.\n\n### Factuality Assessment:\n- **Factuality Score: High**\n- **Evidence Quality Assessment:** The article mentions specific details about the series, such as the main characters and the setting, which are verifiable through other sources familiar with the series. It also references the source material (George R.R. Martin's novella series) and the event where the teaser was revealed (New York Comic Con), both of which are factual and verifiable.\n\n### Bias Indicators:\n- **Emotional or Loaded Language:** Minimal. The language used is typical of entertainment news, aiming to intrigue and inform rather than persuade or evoke strong emotions.\n- **One-sided Presentation:** Not applicable. The content is informational regarding a television series.\n- **Selective Reporting or Omissions:** Not evident. The text serves the purpose of announcing and describing a new series.\n- **Framing that Favors One Perspective:** Not evident. The text does not favor any particular perspective but rather informs about a new entertainment release.\n- **Rhetorical Devices that Manipulate Perception:** Minimal. The use of phrases like \"great destinies, powerful foes, and dangerous adventures\" is standard in entertainment promotion.\n\n### Overall Objectivity Assessment:\n- **Assessment: High**\n- **Rationale:** The content is straightforward, focusing on delivering information about a new television series without bias or subjective commentary. It sticks to factual reporting about the series' content, cast, and the event at which it was introduced, making it a largely objective piece of news content.",
+    "priority": "high",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-10T20:08:43.687569",
+    "political_leaning": "center",
+    "sentiment": "positive",
+    "factuality_score": 0.8,
+    "bias_confidence": "high",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "a72e07d9cb5681033472fc91d2f2d26e"
+  },
+  "created_at": "2025-10-10T20:09:51.462804",
+  "expires_at": "2025-10-12T20:09:51.462804",
+  "ttl_hours": 48
+}

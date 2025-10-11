@@ -80,7 +80,7 @@ class SummarizerAgent:
                 # Cache new summaries
                 await self._cache_summaries(articles_to_process, new_summaries)
             
-            # ✅ FIX: Filter out any None or invalid summaries before combining
+            # [OK] FIX: Filter out any None or invalid summaries before combining
             valid_cached = [
                 s for s in cached_summaries 
                 if s and isinstance(s, dict) and s.get("article_id") and s.get("summary")
@@ -149,7 +149,7 @@ class SummarizerAgent:
                         error_msg = f"Article {article_id}: {str(result)}"
                         errors.append(error_msg)
                         logger.warning(f"Summary generation failed for article {article_id}: {str(result)}")
-                    # ✅ FIX: Validate result is a proper dict with required fields
+                    # [OK] FIX: Validate result is a proper dict with required fields
                     elif result and isinstance(result, dict) and result.get("article_id") and result.get("summary"):
                         summaries.append(result)
                     else:
@@ -169,18 +169,19 @@ class SummarizerAgent:
         
         logger.info(f"[BATCH] Generated {len(summaries)} summaries, {len(errors)} errors")
         return summaries, errors
-    
+
     async def _generate_single_summary(self, article: Dict, strategy_config: Dict) -> Optional[Dict]:
-        """Generate summary for a single article - ALWAYS returns valid Dict, never None"""
+        """Generate summary for a single article - PASS URL THROUGH"""
         try:
-            article_id = article.get("id", "unknown")
-            title = article.get("title", "Untitled Article")
+            # [OK] Get URL from article
+            source_url = article.get("url", "")
+            article_id = article.get("id", "")
+            title = article.get("title", "")
             content = article.get("content", "")
             
-            # ✅ FIX: Don't return None - create fallback summary instead
-            if not content or len(content.strip()) < 50:
-                logger.warning(f"[FALLBACK] Article {article_id}: Content too short ({len(content)} chars)")
-                return self._create_emergency_summary(article)
+            if not content or len(content.strip()) < 30:  # Reduced threshold
+                logger.warning(f"Article {article_id}: Content too short but attempting summary")
+                # Still try to create a basic summary
             
             # Prepare prompt based on strategy
             prompt_template = strategy_config.get("prompt_template", "standard")
@@ -206,7 +207,7 @@ class SummarizerAgent:
                 logger.error(f"[AZURE-ERROR] Article {article_id}: {str(azure_error)}")
                 summary_text = self._create_fallback_summary(content)
             
-            # ✅ FIX: Validate response and use fallback if invalid
+            # [OK] Validate response and use fallback if invalid
             if not summary_text or not isinstance(summary_text, str):
                 logger.warning(f"[FALLBACK] Article {article_id}: Invalid response type {type(summary_text)}")
                 summary_text = self._create_fallback_summary(content)
@@ -215,29 +216,38 @@ class SummarizerAgent:
                 logger.warning(f"[FALLBACK] Article {article_id}: Summary too short ({len(summary_text)} chars)")
                 summary_text = self._create_fallback_summary(content)
             
-            # ✅ FIX: ALWAYS create and return a valid summary object
+            # [OK] Create summary object WITH URL
             summary = {
                 "article_id": article_id,
                 "article_title": title,
-                "summary": summary_text.strip(),
-                "summary_length": len(summary_text),
+                "summary": summary_text.strip() if summary_text else f"Summary: {content[:200]}...",
+                "summary_length": len(summary_text) if summary_text else len(content),
                 "strategy_used": strategy_config.get("prompt_template", "standard"),
                 "model_used": self.model_deployment,
                 "generated_at": datetime.now().isoformat(),
-                "source": article.get("source", "Unknown"),
+                "source_url": source_url,  # [OK] CRITICAL: PASS URL THROUGH
+                "original_source": article.get("source", "Unknown"),
                 "content_analysis": {
                     "original_length": len(content),
-                    "compression_ratio": round(len(summary_text) / len(content), 3) if content else 0
+                    "compression_ratio": len(summary_text) / len(content) if content and summary_text else 0
                 }
             }
             
-            logger.info(f"✅ Generated summary for article {article_id}")
+            logger.info(f"[OK] Generated summary with URL: {source_url[:50]}...")
             return summary
             
         except Exception as e:
-            logger.error(f"❌ Summary generation failed for {article.get('id', 'unknown')}: {str(e)}")
-            # ✅ FIX: Return emergency summary instead of None or raising exception
-            return self._create_emergency_summary(article)
+            logger.error(f"Single summary generation failed: {str(e)}")
+            # Even on failure, return basic summary with URL
+            return {
+                "article_id": article.get("id", "unknown"),
+                "article_title": article.get("title", "Unknown Title"),
+                "summary": f"Summary unavailable. Original: {article.get('content', '')[:100]}...",
+                "source_url": article.get("url", ""),
+                "original_source": article.get("source", "Unknown"),
+                "generated_at": datetime.now().isoformat(),
+                "fallback": True
+            }
     
     def _create_fallback_summary(self, content: str) -> str:
         """Create a simple fallback summary when AI fails"""
@@ -259,10 +269,11 @@ class SummarizerAgent:
         return summary
     
     def _create_emergency_summary(self, article: Dict) -> Dict:
-        """Create an emergency summary when everything fails - ALWAYS returns valid Dict"""
+        """Create an emergency summary when everything fails - ALWAYS returns valid Dict WITH SOURCE URL"""
         title = article.get("title", "Untitled Article")
         content = article.get("content", "")
         article_id = article.get("id", f"emergency_{int(datetime.now().timestamp())}")
+        source_url = article.get("url", "")  # [OK] GET SOURCE URL
         
         # Create a basic summary from available content
         if content and len(content) > 50:
@@ -282,7 +293,8 @@ class SummarizerAgent:
             "strategy_used": "emergency_fallback",
             "model_used": "fallback",
             "generated_at": datetime.now().isoformat(),
-            "source": article.get("source", "Unknown"),
+            "source_url": source_url,  # [OK] INCLUDE SOURCE URL
+            "original_source": article.get("source", "Unknown"),
             "content_analysis": {
                 "original_length": len(content),
                 "compression_ratio": 0.3

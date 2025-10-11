@@ -113,7 +113,7 @@ class AzureClientManager:
     ) -> Any:
         """Create chat completion with proper error handling"""
         try:
-            # ✅ FIX: Ensure we're properly awaiting the rate-limited request
+            # [OK] FIX: Ensure we're properly awaiting the rate-limited request
             response = self._rate_limited_request(
                 client_type=client_type,
                 operation="chat_completion",
@@ -122,7 +122,7 @@ class AzureClientManager:
                 **kwargs
             )
             
-            # ✅ FIX: Check if response is valid and extract content properly
+            # [OK] FIX: Check if response is valid and extract content properly
             if hasattr(response, 'choices') and response.choices:
                 message_content = response.choices[0].message.content
                 if message_content:

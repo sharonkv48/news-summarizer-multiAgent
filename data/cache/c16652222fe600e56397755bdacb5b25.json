@@ -1,0 +1,23 @@
+{
+  "key": "summary_aa47456c47c2fca0",
+  "category": "summaries",
+  "value": {
+    "article_id": "aa47456c47c2fca0",
+    "article_title": "Sources: China tightens customs checks on chip imports, starting with Nvidia's H20 and RTX Pro 6000D, after urging local tech companies to avoid Nvidia products (Financial Times)",
+    "summary": "China has reportedly increased customs scrutiny on chip imports, specifically targeting Nvidia's H20 and RTX Pro 6000D. This move follows China's advice to local tech firms to steer clear of Nvidia products. The heightened checks suggest a potential escalation in China's efforts to reduce reliance on foreign technology. The development could impact Nvidia's market presence in China and raise concerns about the broader implications for international tech trade.",
+    "summary_length": 464,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T10:16:30.242259",
+    "source_url": "https://www.techmeme.com/251010/p1",
+    "original_source": "Techmeme.com",
+    "content_analysis": {
+      "original_length": 208,
+      "compression_ratio": 2.230769230769231
+    },
+    "content_hash": "598e72e1b3480c5f248763262e0da902"
+  },
+  "created_at": "2025-10-11T10:16:39.936201",
+  "expires_at": "2025-10-12T10:16:39.936201",
+  "ttl_hours": 24
+}

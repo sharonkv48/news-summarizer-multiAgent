@@ -4,19 +4,20 @@
   "value": {
     "article_id": "601168d505f4651c",
     "article_title": "Nasty News? Forget About It. The Markets Say All Is Well.",
-    "summary": "Investors had a successful third quarter with positive market signals indicating stability. Despite negative news, the markets remain optimistic and calm.",
-    "summary_length": 154,
+    "summary": "Investors had a successful third quarter with positive market signals indicating stability. Despite potential negative news, the markets are showing optimism and resilience.",
+    "summary_length": 173,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-10T19:09:52.064643",
-    "source": "Rss",
+    "generated_at": "2025-10-10T21:18:10.525613",
+    "source_url": "https://www.nytimes.com/2025/10/10/business/markets-stocks-bonds-investment-funds.html",
+    "original_source": "Rss",
     "content_analysis": {
       "original_length": 119,
-      "compression_ratio": 1.294
+      "compression_ratio": 1.454
     },
     "content_hash": "ec90561dbebe04ddff3591bf8882f6c9"
   },
-  "created_at": "2025-10-10T19:09:55.315929",
-  "expires_at": "2025-10-11T19:09:55.315929",
+  "created_at": "2025-10-10T21:18:13.401174",
+  "expires_at": "2025-10-11T21:18:13.401174",
   "ttl_hours": 24
 }

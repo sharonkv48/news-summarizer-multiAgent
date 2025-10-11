@@ -71,7 +71,7 @@ class NewsletterExporter:
             raise
     
     def _generate_html(self, newsletter: Dict[str, Any]) -> str:
-        """Generate HTML content from newsletter"""
+        """Generate HTML content from newsletter WITH SOURCE LINKS"""
         sections = newsletter.get("sections", {})
         metadata = newsletter.get("metadata", {})
         
@@ -87,7 +87,10 @@ class NewsletterExporter:
                 .section-title {{ color: #333; border-bottom: 2px solid #007cba; padding-bottom: 5px; }}
                 .story {{ background: white; padding: 15px; margin: 10px 0; border-left: 4px solid #007cba; }}
                 .brief {{ background: #f9f9f9; padding: 10px; margin: 5px 0; border-radius: 3px; }}
+                .source-link {{ color: #007cba; text-decoration: none; font-size: 0.9em; margin-left: 10px; }}
+                .source-link:hover {{ text-decoration: underline; }}
                 .metadata {{ background: #e9e9e9; padding: 10px; border-radius: 3px; font-size: 0.9em; }}
+                .read-more {{ margin-top: 10px; padding-top: 10px; border-top: 1px solid #eee; }}
             </style>
         </head>
         <body>
@@ -98,7 +101,7 @@ class NewsletterExporter:
             </div>
         """
         
-        # Add sections
+        # Add sections with SOURCE LINKS
         for section_name, section_content in sections.items():
             if section_name == "header":
                 continue
@@ -110,21 +113,38 @@ class NewsletterExporter:
             
             if section_name == "top_stories":
                 for story in section_content.get("stories", []):
+                    source_url = story.get('source_url', '')
+                    source_link = f'<a href="{source_url}" class="source-link" target="_blank">📖 Read full article</a>' if source_url else '<span class="source-link">🔗 Source link unavailable</span>'
+                    
                     html += f"""
                     <div class="story">
                         <h3>{story.get('headline', '')}</h3>
                         <p>{story.get('summary', '')}</p>
-                        <small>Source: {story.get('original_source', 'Unknown')} | Perspective: {story.get('bias_indicators', {}).get('leaning', 'unknown')}</small>
+                        <div class="read-more">
+                            <small>
+                                <strong>Source:</strong> {story.get('original_source', 'Unknown')} | 
+                                <strong>Perspective:</strong> {story.get('bias_indicators', {{}}).get('leaning', 'unknown')} | 
+                                <strong>Sentiment:</strong> {story.get('bias_indicators', {{}}).get('sentiment', 'neutral')}
+                                <br>
+                                {source_link}
+                            </small>
+                        </div>
                     </div>
                     """
             
             elif section_name == "quick_briefs":
                 for brief in section_content.get("briefs", []):
+                    source_url = brief.get('source_url', '')
+                    source_link = f'<a href="{source_url}" class="source-link" target="_blank">📖 Read more</a>' if source_url else '<span class="source-link">🔗 Source link unavailable</span>'
+                    
                     html += f"""
                     <div class="brief">
                         <strong>{brief.get('headline', '')}</strong>
                         <p>{brief.get('brief', '')}</p>
-                        <small>Source: {brief.get('source', 'Unknown')}</small>
+                        <small>
+                            <strong>Source:</strong> {brief.get('source', 'Unknown')}
+                            {source_link}
+                        </small>
                     </div>
                     """
             
@@ -139,6 +159,7 @@ class NewsletterExporter:
             <p><strong>Generated:</strong> {newsletter.get('generated_at', '')}</p>
             <p><strong>Total Articles:</strong> {metadata.get('total_articles', 0)}</p>
             <p><strong>Reading Time:</strong> {metadata.get('reading_time', 0)} minutes</p>
+            <p><strong>Note:</strong> Click "Read full article" links to access original source content</p>
         </div>
         </body>
         </html>
@@ -147,7 +168,7 @@ class NewsletterExporter:
         return html
     
     def _generate_markdown(self, newsletter: Dict[str, Any]) -> str:
-        """Generate Markdown content from newsletter"""
+        """Generate Markdown content from newsletter WITH SOURCE LINKS"""
         sections = newsletter.get("sections", {})
         metadata = newsletter.get("metadata", {})
         
@@ -158,7 +179,7 @@ class NewsletterExporter:
         markdown += f"**Date:** {header.get('date', '')}\n\n"
         markdown += f"{header.get('overview', '')}\n\n"
         
-        # Other sections
+        # Other sections with SOURCE LINKS
         for section_name, section_content in sections.items():
             if section_name == "header":
                 continue
@@ -167,15 +188,24 @@ class NewsletterExporter:
             
             if section_name == "top_stories":
                 for story in section_content.get("stories", []):
+                    source_url = story.get('source_url', '')
+                    source_link = f"[Read full article]({source_url})" if source_url else "*Source link unavailable*"
+                    
                     markdown += f"### {story.get('headline', '')}\n\n"
                     markdown += f"{story.get('summary', '')}\n\n"
-                    markdown += f"*Source: {story.get('original_source', 'Unknown')} | Perspective: {story.get('bias_indicators', {}).get('leaning', 'unknown')}*\n\n"
+                    markdown += f"*Source: {story.get('original_source', 'Unknown')} | "
+                    markdown += f"Perspective: {story.get('bias_indicators', {}).get('leaning', 'unknown')} | "
+                    markdown += f"Sentiment: {story.get('bias_indicators', {}).get('sentiment', 'neutral')}*\n"
+                    markdown += f"*{source_link}*\n\n"
             
             elif section_name == "quick_briefs":
                 for brief in section_content.get("briefs", []):
+                    source_url = brief.get('source_url', '')
+                    source_link = f"[Read more]({source_url})" if source_url else "*Source link unavailable*"
+                    
                     markdown += f"**{brief.get('headline', '')}**\n"
                     markdown += f"{brief.get('brief', '')}\n"
-                    markdown += f"*Source: {brief.get('source', 'Unknown')}*\n\n"
+                    markdown += f"*Source: {brief.get('source', 'Unknown')} | {source_link}*\n\n"
             
             else:
                 markdown += f"{section_content.get('content', '')}\n\n"
@@ -185,6 +215,7 @@ class NewsletterExporter:
         markdown += f"*Generated: {newsletter.get('generated_at', '')}*\n"
         markdown += f"*Total Articles: {metadata.get('total_articles', 0)}*\n"
         markdown += f"*Reading Time: ~{metadata.get('reading_time', 0)} minutes*\n"
+        markdown += f"*Click links to access original source content*\n"
         
         return markdown
 

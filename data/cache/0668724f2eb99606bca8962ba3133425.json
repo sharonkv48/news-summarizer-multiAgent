@@ -1,0 +1,23 @@
+{
+  "key": "summary_c9b0201e625b74d1",
+  "category": "summaries",
+  "value": {
+    "article_id": "c9b0201e625b74d1",
+    "article_title": "S&P and Nasdaq Slump as Stocks Fall on Trump China Tariff Threat",
+    "summary": "The S&P 500 and Nasdaq experienced a significant decline as stocks fell in response to President Trump's threat of imposing tariffs on China. This marked the first time in six months that the S&P 500 dropped by over 2%, causing concern among investors who had been enjoying a prolonged period of gains.",
+    "summary_length": 302,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T10:55:34.458650",
+    "source_url": "https://www.nytimes.com/2025/10/10/business/stock-market-trump-tariffs.html",
+    "original_source": "Rss",
+    "content_analysis": {
+      "original_length": 123,
+      "compression_ratio": 2.4552845528455283
+    },
+    "content_hash": "e5e97f0bef0def4d68c7e7ccd74acfab"
+  },
+  "created_at": "2025-10-11T10:55:35.474234",
+  "expires_at": "2025-10-12T10:55:35.474234",
+  "ttl_hours": 24
+}

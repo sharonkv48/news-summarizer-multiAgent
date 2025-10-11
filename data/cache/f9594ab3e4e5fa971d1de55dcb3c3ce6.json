@@ -4,19 +4,20 @@
   "value": {
     "article_id": "1d51db45abc6a81e",
     "article_title": "$51 Bn Orally Disintegrating Tablet Market Trends and Forecast to 2032",
-    "summary": "A recent report on the orally disintegrating tablet market forecasts trends up to 2032, estimating its value at $51 billion. The report covers various aspects such as product types, technologies, grades, applications, and regions. This analysis provides insights into the global industry, including factors influencing growth, market size, and key players. The report aims to guide stakeholders in making informed decisions based on the market's current status and future projections.",
-    "summary_length": 484,
+    "summary": "A recent report on the orally disintegrating tablet market forecasts trends up to 2032, estimating its value at $51 billion. The report covers global industry analysis, size, share, growth, and trends based on product, technology, grade, and application. This analysis provides insights into the market landscape, helping stakeholders make informed decisions. The report offers a detailed overview of the market's current status and future projections, aiding in strategic planning for businesses operating in this sector.",
+    "summary_length": 522,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-10T18:56:20.837533",
-    "source": "GlobeNewswire",
+    "generated_at": "2025-10-10T20:45:21.475172",
+    "source_url": "https://www.globenewswire.com/news-release/2025/10/09/3164251/28124/en/51-Bn-Orally-Disintegrating-Tablet-Market-Trends-and-Forecast-to-2032.html",
+    "original_source": "GlobeNewswire",
     "content_analysis": {
       "original_length": 214,
-      "compression_ratio": 2.262
+      "compression_ratio": 2.439
     },
     "content_hash": "a59ccd030ff0d0ecb95b8b2515460730"
   },
-  "created_at": "2025-10-10T18:56:38.211974",
-  "expires_at": "2025-10-11T18:56:38.211974",
+  "created_at": "2025-10-10T20:45:31.429215",
+  "expires_at": "2025-10-11T20:45:31.429215",
   "ttl_hours": 24
 }

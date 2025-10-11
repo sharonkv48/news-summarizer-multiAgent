@@ -4,19 +4,20 @@
   "value": {
     "article_id": "52216681bd12e094",
     "article_title": "Aramco Delays Chemical Expansion Plans on Weak Oil, Asia Focus",
-    "summary": "Saudi Aramco has decided to delay three chemicals expansion projects due to lower oil prices impacting local spending and a focus on international investments. This shift reflects the company's strategic prioritization amid challenging market conditions.",
+    "summary": "Saudi Aramco has decided to delay three chemicals expansion projects due to lower oil prices impacting local spending and a focus on international investments. This shift in priorities reflects the company's strategy amidst challenging market conditions.",
     "summary_length": 254,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-10T19:09:35.793609",
-    "source": "Financial Post",
+    "generated_at": "2025-10-10T21:17:52.914436",
+    "source_url": "https://financialpost.com/pmn/business-pmn/aramco-delays-chemical-expansion-plans-on-weak-oil-asia-focus",
+    "original_source": "Financial Post",
     "content_analysis": {
       "original_length": 214,
       "compression_ratio": 1.187
     },
     "content_hash": "21797f7abfdd0141d1a2dcdd06ab1dec"
   },
-  "created_at": "2025-10-10T19:09:54.727471",
-  "expires_at": "2025-10-11T19:09:54.727471",
+  "created_at": "2025-10-10T21:18:13.054746",
+  "expires_at": "2025-10-11T21:18:13.054746",
   "ttl_hours": 24
 }

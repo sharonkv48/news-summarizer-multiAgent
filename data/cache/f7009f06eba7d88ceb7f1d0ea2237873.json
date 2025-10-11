@@ -1,0 +1,23 @@
+{
+  "key": "summary_005a562e66877829",
+  "category": "summaries",
+  "value": {
+    "article_id": "005a562e66877829",
+    "article_title": "Half of B2B firms say brand building not a priority",
+    "summary": "A recent study shows that half of B2B firms do not prioritize brand building, with 47.9% of B2B CMOs and marketing directors sharing this sentiment. The data suggests that a significant portion of B2B brands do not view brand building as a key focus in their business strategy.",
+    "summary_length": 277,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T10:55:28.310887",
+    "source_url": "https://www.marketingweek.com/b2b-brand-building-not-priority/",
+    "original_source": "Marketing Week",
+    "content_analysis": {
+      "original_length": 212,
+      "compression_ratio": 1.3066037735849056
+    },
+    "content_hash": "5c752f30675fc25988ee705c90b20298"
+  },
+  "created_at": "2025-10-11T10:55:35.302987",
+  "expires_at": "2025-10-12T10:55:35.302987",
+  "ttl_hours": 24
+}

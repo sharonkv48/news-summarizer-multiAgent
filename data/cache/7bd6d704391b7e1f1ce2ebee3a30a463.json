@@ -4,20 +4,20 @@
   "value": {
     "article_id": "f9caa4bd2ba82f77",
     "article_title": "Stock market today: Dow, S&P 500, Nasdaq steady after latest record-setting rally",
-    "analysis_text": "### 1. Political Leaning Assessment:\n- **Leaning:** Unknown\n- **Confidence Level:** High\n- **Rationale:** The content focuses solely on financial market performance and does not delve into any political issues or ideologies. It strictly reports on stock market data and an analyst's perspective on a specific company, which are apolitical in nature.\n\n### 2. Sentiment Analysis:\n- **Sentiment:** Neutral\n- **Specific Examples:** The article reports on the stability of the stock market and a specific positive development regarding Nvidia's stock. The language used (\"remained stable,\" \"rose by almost 2%\") is factual and lacks any emotionally charged words or phrases that would suggest a positive or negative sentiment.\n\n### 3. Factuality Score and Evidence Quality Assessment:\n- **Factuality Score:** High\n- **Evidence Quality:** The article mentions specific stock indices (Dow Jones, S&P 500, Nasdaq) and provides a quantifiable update on Nvidia's stock performance, including an updated price target from a named analyst (C.J. Muse). These details are verifiable and specific, which supports a high factuality rating.\n\n### 4. Specific Bias Indicators Found in the Text:\n- **Bias Indicators:** None detected\n- **Rationale:** The article does not exhibit emotional or loaded language, nor does it present information in a one-sided manner. It does not omit key information relevant to the day's stock market performance, and it does not frame the information in a way that favors one perspective over another.\n\n### 5. Overall Objectivity Assessment:\n- **Objectivity:** High\n- **Rationale:** The content is straightforward, focusing on delivering factual updates about the stock market and a specific stock (Nvidia). It avoids speculative language and maintains a neutral tone throughout, presenting the information without bias.\n\nIn summary, the news content analyzed is politically neutral, factually high, and maintains a high level of objectivity without any detectable bias. It serves as a straightforward report on financial market activities.",
+    "analysis_text": "1. **Political Leaning Assessment**: \n   - **Assessment**: Unknown\n   - **Confidence Level**: High\n   - **Rationale**: The content provided focuses solely on financial market updates and does not delve into any political issues or ideologies. It mentions stock indices and specific company stock performance, which are apolitical in nature.\n\n2. **Sentiment Analysis**:\n   - **Assessment**: Neutral\n   - **Examples**: The article reports on the stability of the stock market and a specific positive development for Nvidia's stock. The language used (\"remained stable,\" \"rose by nearly 2%\") is factual and lacks any emotionally charged words or phrases that would suggest a positive or negative sentiment.\n\n3. **Factuality Score and Evidence Quality Assessment**:\n   - **Assessment**: Medium\n   - **Rationale**: The article mentions specific stock indices and the performance of Nvidia's stock, which are verifiable facts. However, the claim about the analyst from Cantor increasing Nvidia's price target to $300 is not accompanied by a direct source or link for verification. This makes it difficult to confirm the accuracy of this specific piece of information.\n\n4. **Specific Bias Indicators Found in the Text**:\n   - **Indicators**: None evident\n   - **Explanation**: The text does not exhibit emotional or loaded language, nor does it present information in a one-sided manner. There are no obvious omissions or selective reporting, and the framing does not favor any particular perspective. The content is straightforward and focuses on reporting market data.\n\n5. **Overall Objectivity Assessment**:\n   - **Assessment**: High\n   - **Rationale**: The content is primarily factual, reporting on the performance of stock indices and a specific stock. It avoids subjective commentary or analysis, which supports its objectivity. The lack of bias indicators further supports the objectivity of the news content.\n\nIn summary, the news content is politically neutral, maintains a neutral sentiment, has a medium factuality due to one unverified claim, shows no significant bias, and is highly objective in its presentation.",
     "priority": "high",
     "model_used": "gpt-4",
-    "analyzed_at": "2025-10-10T19:10:39.443870",
+    "analyzed_at": "2025-10-10T21:19:55.113299",
     "political_leaning": "center",
     "sentiment": "positive",
-    "factuality_score": 0.6,
+    "factuality_score": 0.7,
     "bias_confidence": "high",
     "bias_indicators": [],
     "key_findings": [],
     "analysis_quality": "medium",
-    "content_hash": "55bf5abb3417edce00b73637c44b9477"
+    "content_hash": "2ba49d69ad13c4d439b6586c35c44b55"
   },
-  "created_at": "2025-10-10T19:12:25.442275",
-  "expires_at": "2025-10-12T19:12:25.442275",
+  "created_at": "2025-10-10T21:22:42.578235",
+  "expires_at": "2025-10-12T21:22:42.578235",
   "ttl_hours": 48
 }

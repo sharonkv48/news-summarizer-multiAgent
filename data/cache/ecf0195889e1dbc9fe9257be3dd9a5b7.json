@@ -1,0 +1,23 @@
+{
+  "key": "summary_e1c3a1d8a36b569a",
+  "category": "summaries",
+  "value": {
+    "article_id": "e1c3a1d8a36b569a",
+    "article_title": "Fly the W! Cubs Blank Brewers, Set Up Decisive NLDS Game 5 in Milwaukee",
+    "summary": "The Chicago Cubs defeated the Milwaukee Brewers 6-0 in Game 4 of the NL Division Series, forcing a decisive Game 5. Matthew Boyd's strong pitching performance limited the Brewers to two hits into the fifth inning. The win sets up a crucial showdown in Milwaukee to determine which team advances in the playoffs.",
+    "summary_length": 311,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T10:12:06.101318",
+    "source_url": "https://www.foxsports.com/stories/mlb/matthew-boyd-stars-as-the-cubs-blank-the-brewers-60-to-send-the-nlds-to-a-deciding-game-5",
+    "original_source": "Fox Sports",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.4532710280373833
+    },
+    "content_hash": "7b48385f9329e177ac2323b3ab4b0676"
+  },
+  "created_at": "2025-10-11T10:12:09.757957",
+  "expires_at": "2025-10-12T10:12:09.757957",
+  "ttl_hours": 24
+}

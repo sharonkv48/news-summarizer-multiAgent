@@ -31,7 +31,7 @@ class NewsCollectorAgent:
             max_articles = state.get("max_articles", 20)
             user_prefs = state.get("user_preferences", {})
             
-            # ✅ IMPROVEMENT: Prioritize primary category
+            # [OK] IMPROVEMENT: Prioritize primary category
             primary_category = categories[0] if categories else "technology"
             secondary_categories = categories[1:] if len(categories) > 1 else []
             
@@ -85,11 +85,11 @@ class NewsCollectorAgent:
                 "secondary_count": len([a for a in final_articles if a.get('category') != primary_category])
             }
             
-            logger.info(f"✅ News Collector: Collected {len(final_articles)} articles ({state['collection_metrics']['primary_count']} primary)")
+            logger.info(f"[OK] News Collector: Collected {len(final_articles)} articles ({state['collection_metrics']['primary_count']} primary)")
             return state
             
         except Exception as e:
-            logger.error(f"❌ News Collector: Collection failed: {str(e)}")
+            logger.error(f"[ERROR] News Collector: Collection failed: {str(e)}")
             state.setdefault("collection_errors", []).append(f"Collection failed: {str(e)}")
             # Try to use cache as fallback
             cached_articles = await self._get_cached_articles(
@@ -185,7 +185,7 @@ class NewsCollectorAgent:
             
             final_articles = primary_articles[:target_primary] + secondary_articles[:target_secondary]
             
-            logger.info(f"📊 Category prioritization: {len(primary_articles)} primary, {len(secondary_articles)} secondary -> {len(final_articles)} final")
+            logger.info(f"[METRICS] Category prioritization: {len(primary_articles)} primary, {len(secondary_articles)} secondary -> {len(final_articles)} final")
             return final_articles
             
         except Exception as e:
@@ -237,20 +237,25 @@ class NewsCollectorAgent:
             # Pass through raw articles if processing fails
             state["processed_articles"] = state.get("raw_articles", [])
             return state
-    
+
     async def _process_single_article(self, article: Dict[str, Any]) -> Optional[Dict[str, Any]]:
-        """Process a single article with comprehensive cleaning"""
+        """Process a single article - PRESERVE URL AT ALL COSTS"""
         try:
-            # Required fields validation
+            # [OK] Get URL FIRST before any validation
+            original_url = article.get("url", "")
+            
+            # Required fields validation (but don't require URL)
             if not article.get("title") or not article.get("content"):
+                logger.warning(f"Skipping article - missing title or content. URL: {original_url}")
                 return None
             
+            # [OK] Create processed article WITH URL
             processed = {
                 "id": self._generate_article_id(article),
                 "title": self._clean_text(article["title"]),
                 "content": self._clean_text(article["content"]),
                 "source": article.get("source", "unknown"),
-                "url": article.get("url", ""),
+                "url": original_url,  # [OK] PRESERVE ORIGINAL URL
                 "published_at": self._parse_date(article.get("published_at")),
                 "category": article.get("category", "general"),
                 "author": article.get("author", ""),
@@ -263,17 +268,34 @@ class NewsCollectorAgent:
             content_analysis = await self._analyze_content(processed["content"])
             processed.update(content_analysis)
             
-            # Validate minimum quality
-            if processed["content_length"] < 100:  # Too short
-                return None
-            if processed["readability_score"] < 0.3:  # Too complex/unreadable
-                return None
+            # [OK] Relax quality checks - don't reject based on URL
+            if processed["content_length"] < 50:  # Reduced from 100
+                logger.warning(f"Article too short but keeping: {processed.get('title', 'No title')}")
+                # Still return it - let summarizer decide
+                return processed
+                
+            if processed["readability_score"] < 0.2:  # Reduced from 0.3
+                logger.warning(f"Article complex but keeping: {processed.get('title', 'No title')}")
+                # Still return it - let summarizer decide
             
+            logger.info(f"[OK] Processed article with URL: {original_url[:50]}...")
             return processed
             
         except Exception as e:
-            logger.warning(f"Single article processing failed: {str(e)}")
-            return None
+            logger.error(f"Single article processing failed: {str(e)}")
+            # Even on error, try to return basic article with URL
+            try:
+                return {
+                    "id": self._generate_article_id(article),
+                    "title": article.get("title", ""),
+                    "content": article.get("content", ""),
+                    "source": article.get("source", "unknown"),
+                    "url": article.get("url", ""),
+                    "category": article.get("category", "general"),
+                    "collected_at": datetime.now().isoformat()
+                }
+            except:
+                return None
     
     async def _analyze_content(self, content: str) -> Dict[str, Any]:
         """Analyze article content for quality and characteristics"""

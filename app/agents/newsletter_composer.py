@@ -63,7 +63,7 @@ class NewsletterComposerAgent:
             template_name = user_preferences.get("newsletter_template", "balanced")
             template = self.newsletter_templates.get(template_name, self.newsletter_templates["balanced"])
             
-            # Cluster articles by topic and perspective
+            # Cluster articles by topic and perspective - PRESERVE URLS
             clusters = await self._cluster_articles(summaries, bias_analyses)
             
             # Generate newsletter sections - PASS CATEGORIES to analysis
@@ -107,6 +107,194 @@ class NewsletterComposerAgent:
             state.setdefault("synthesis_errors", []).append(f"Newsletter creation failed: {str(e)}")
             state["newsletter_content"] = self._create_fallback_newsletter(state)
             return state
+
+    async def _cluster_articles(self, summaries: List[Dict], bias_analyses: List[Dict]) -> List[Dict]:
+        """Cluster articles - PRESERVE URLS"""
+        try:
+            # Create mapping for easy lookup
+            analysis_map = {}
+            for analysis in bias_analyses:
+                if analysis and analysis.get("article_id"):
+                    analysis_map[analysis["article_id"]] = analysis
+            
+            # ✅ Filter valid summaries that have URLs
+            valid_summaries = []
+            for s in summaries:
+                if (s is not None and 
+                    isinstance(s, dict) and 
+                    s.get("article_id") and 
+                    s.get("article_title")):
+                    
+                    # ✅ Check if summary has URL
+                    if s.get("source_url"):
+                        valid_summaries.append(s)
+                    else:
+                        logger.warning(f"Skipping summary without URL: {s.get('article_title')}")
+            
+            if not valid_summaries:
+                logger.warning("No valid summaries with URLs for clustering")
+                return []
+            
+            logger.info(f"📋 Processing {len(valid_summaries)} valid summaries with URLs out of {len(summaries)} total")
+            
+            # Try advanced clustering first
+            clusters = await self._advanced_topic_clustering(valid_summaries, analysis_map)
+            
+            # If clustering failed, use fallback
+            if not clusters:
+                clusters = self._fallback_topic_grouping(valid_summaries, analysis_map)
+                logger.info("🔄 Using fallback topic grouping")
+            
+            logger.info(f"🔍 Created {len(clusters)} clusters with {sum(len(c.get('articles', [])) for c in clusters)} total articles")
+            return clusters
+            
+        except Exception as e:
+            logger.error(f"Article clustering failed: {str(e)}")
+            # Emergency fallback - single cluster with all valid articles
+            return self._emergency_clustering(valid_summaries, bias_analyses)
+
+    async def _generate_story_summary(self, article_data: Dict) -> Optional[Dict[str, Any]]:
+        """Generate story summary - USE THE URL"""
+        try:
+            if not article_data or not isinstance(article_data, dict):
+                return None
+                
+            article = article_data.get("article")
+            if not article or not isinstance(article, dict):
+                return None
+                
+            # ✅ GET THE URL
+            source_url = article.get("source_url", "")  # This comes from summarizer
+            article_id = article.get("article_id", "")
+            title = article.get("article_title", "")
+            summary = article.get("summary", "")
+            bias_analysis = article_data.get("bias_analysis", {})
+            
+            # ✅ REQUIRE URL FOR STORY GENERATION
+            if not source_url:
+                logger.warning(f"Skipping story generation - no URL for article: {title}")
+                return None
+                
+            if not title or not summary:
+                return None
+            
+            # Only proceed if we have meaningful content
+            if len(summary.strip()) < 20:
+                logger.warning(f"Summary too short for article {article_id}")
+                return None
+            
+            story_prompt = f"""Create a balanced news story summary based on this article:
+
+TITLE: {title}
+SUMMARY: {summary}
+
+Create an engaging, balanced summary that:
+1. Presents key facts objectively
+2. Highlights why this story matters
+3. Is 2-3 paragraphs maximum"""
+
+            story_content = await azure_clients.create_chat_completion(
+                client_type="gpt4",
+                messages=[
+                    {"role": "system", "content": NEWSLETTER_PROMPTS["system"]},
+                    {"role": "user", "content": story_prompt}
+                ],
+                model_deployment=self.model_deployment,
+                max_tokens=400,
+                temperature=0.4
+            )
+            
+            if story_content and len(story_content.strip()) > 50:
+                return {
+                    "headline": title,
+                    "summary": story_content.strip(),
+                    "original_source": article.get('original_source', 'Unknown'),
+                    "source_url": source_url,  # ✅ USE THE URL
+                    "bias_indicators": {
+                        "leaning": bias_analysis.get('political_leaning', 'unknown'),
+                        "sentiment": bias_analysis.get('sentiment', 'neutral'),
+                        "factuality": bias_analysis.get('factuality_score', 0.5)
+                    },
+                    "perspective_note": self._generate_perspective_note(bias_analysis)
+                }
+            
+            logger.warning(f"Failed to generate valid story content for {article_id}")
+            return None
+            
+        except Exception as e:
+            logger.warning(f"Story summary generation failed: {str(e)}")
+            return None
+
+    async def _generate_quick_brief(self, article_data: Dict) -> Optional[Dict[str, Any]]:
+        """Generate a quick brief for an article WITH SOURCE LINK"""
+        try:
+            # ✅ FIX: Comprehensive validation
+            if not article_data or not isinstance(article_data, dict):
+                logger.warning("Invalid article_data in quick brief generation")
+                return None
+                
+            article = article_data.get("article")
+            if not article or not isinstance(article, dict):
+                logger.warning("No valid article found in article_data")
+                return None
+            
+            # ✅ FIX: Safe field access with defaults
+            article_id = article.get("article_id", "unknown")
+            title = article.get("article_title")  # ✅ Don't use default, check if exists
+            summary = article.get("summary")      # ✅ Don't use default, check if exists
+            source_url = article.get("source_url", "")  # ✅ GET SOURCE URL
+            
+            # ✅ REQUIRE URL FOR QUICK BRIEF
+            if not source_url:
+                logger.warning(f"Skipping quick brief - no URL for article: {title}")
+                return None
+            
+            # ✅ FIX: Check if required fields actually exist (even if empty)
+            if title is None:  # Specifically check for None, not truthiness
+                logger.warning(f"Quick brief failed: article_title is None for {article_id}")
+                return None
+                
+            if summary is None:  # Specifically check for None, not truthiness
+                logger.warning(f"Quick brief failed: summary is None for {article_id}")
+                return None
+            
+            # ✅ FIX: Ensure we have meaningful content
+            if not str(title).strip() or not str(summary).strip():
+                logger.warning(f"Quick brief failed: empty title or summary for {article_id}")
+                return None
+            
+            brief_prompt = f"""Create a very brief (1-2 sentence) update for this news story:
+
+TITLE: {title}
+CONTENT: {summary[:300]}...
+
+Keep it extremely concise while capturing the essential information."""
+
+            brief_content = await azure_clients.create_chat_completion(
+                client_type="gpt35",
+                messages=[
+                    {"role": "system", "content": "Create extremely concise news briefs."},
+                    {"role": "user", "content": brief_prompt}
+                ],
+                model_deployment=settings.AZURE_GPT35_DEPLOYMENT,
+                max_tokens=100,
+                temperature=0.2
+            )
+            
+            if brief_content and len(brief_content.strip()) > 10:
+                return {
+                    "headline": str(title).strip(),  # ✅ Ensure string
+                    "brief": brief_content.strip(),
+                    "source": article.get('source', 'Unknown'),
+                    "source_url": source_url,  # ✅ INCLUDE SOURCE URL
+                }
+            
+            logger.warning(f"Failed to generate valid brief content for {article_id}")
+            return None
+            
+        except Exception as e:
+            logger.warning(f"Quick brief generation failed: {str(e)}")
+            return None
 
     async def _generate_comprehensive_analysis(self, clusters: List[Dict], categories: List[str]) -> Dict[str, Any]:
         """Generate comprehensive analysis that adapts to any category"""
@@ -660,54 +848,6 @@ Create a compelling title and 2-3 sentence overview that highlights the key them
             categories_str = " & ".join(categories).title()
             return f"{template['name']} - {categories_str} - {datetime.now().strftime('%B %d, %Y')}"
 
-    async def _cluster_articles(self, summaries: List[Dict], bias_analyses: List[Dict]) -> List[Dict]:
-        """Cluster articles by topic with comprehensive error handling"""
-        try:
-            # ✅ FIX: Comprehensive validation of summaries
-            valid_summaries = []
-            for s in summaries:
-                if (s is not None and 
-                    isinstance(s, dict) and 
-                    s.get("article_id") and 
-                    s.get("article_title") is not None and  # ✅ Check exists, even if empty
-                    s.get("summary") is not None):          # ✅ Check exists, even if empty
-                    valid_summaries.append(s)
-                else:
-                    logger.warning(f"🚫 Skipping invalid summary: {s}")
-            
-            logger.info(f"📋 Processing {len(valid_summaries)} valid summaries out of {len(summaries)} total")
-            
-            if not valid_summaries:
-                logger.warning("No valid summaries for clustering")
-                return []
-            
-            # ✅ FIX: Safe bias analysis mapping
-            analysis_map = {}
-            try:
-                for analysis in bias_analyses:
-                    if (analysis is not None and 
-                        isinstance(analysis, dict) and 
-                        analysis.get("article_id")):
-                        analysis_map[analysis["article_id"]] = analysis
-            except Exception as e:
-                logger.warning(f"Failed to create analysis map: {e}")
-            
-            # Try advanced clustering first
-            clusters = await self._advanced_topic_clustering(valid_summaries, analysis_map)
-            
-            # If clustering failed, use fallback
-            if not clusters:
-                clusters = self._fallback_topic_grouping(valid_summaries, analysis_map)
-                logger.info("🔄 Using fallback topic grouping")
-            
-            logger.info(f"🔍 Created {len(clusters)} clusters with {sum(len(c.get('articles', [])) for c in clusters)} total articles")
-            return clusters
-            
-        except Exception as e:
-            logger.error(f"Article clustering failed: {str(e)}")
-            # Emergency fallback - single cluster with all valid articles
-            return self._emergency_clustering(valid_summaries, bias_analyses)
-
     async def _advanced_topic_clustering(self, summaries: List[Dict], analysis_map: Dict) -> List[Dict]:
         """Advanced topic clustering with comprehensive error handling"""
         try:
@@ -980,94 +1120,7 @@ Create a compelling title and 2-3 sentence overview that highlights the key them
                 "stories": [],
                 "total_stories": 0
             }
-    
-    async def _generate_story_summary(self, article_data: Dict) -> Optional[Dict[str, Any]]:
-        """Generate a balanced summary for a single story"""
-        try:
-            # ✅ FIX: Comprehensive validation
-            if not article_data or not isinstance(article_data, dict):
-                logger.warning("[SKIP] Invalid article_data structure")
-                return None
-                
-            article = article_data.get("article")
-            if not article or not isinstance(article, dict):
-                logger.warning("[SKIP] No valid article in article_data")
-                return None
-                
-            # Validate required fields
-            article_id = article.get("article_id", "unknown")
-            title = article.get("article_title", "")
-            summary = article.get("summary", "")
-            bias_analysis = article_data.get("bias_analysis", {})
-            
-            if not title:
-                logger.warning(f"[SKIP] Article {article_id}: Missing title")
-                return None
-                
-            if not summary:
-                logger.warning(f"[SKIP] Article {article_id}: Missing summary")
-                return None
-            
-            # Ensure minimum content length
-            if len(summary.strip()) < 20:
-                logger.warning(f"[SKIP] Article {article_id}: Summary too short ({len(summary)} chars)")
-                return None
-            
-            # Generate story prompt
-            story_prompt = f"""Create a balanced news story summary based on this article:
 
-TITLE: {title}
-SUMMARY: {summary}
-
-Create an engaging, balanced summary that:
-1. Presents key facts objectively
-2. Highlights why this story matters
-3. Is 2-3 paragraphs maximum
-4. Maintains journalistic neutrality"""
-
-            # Call GPT-4 for story generation
-            try:
-                story_content = await azure_clients.create_chat_completion(
-                    client_type="gpt4",
-                    messages=[
-                        {"role": "system", "content": NEWSLETTER_PROMPTS["system"]},
-                        {"role": "user", "content": story_prompt}
-                    ],
-                    model_deployment=self.model_deployment,
-                    max_tokens=400,
-                    temperature=0.4
-                )
-            except Exception as api_error:
-                logger.error(f"[API-ERROR] Story generation for {article_id}: {str(api_error)}")
-                # Use original summary as fallback
-                story_content = summary
-            
-            # Validate generated content
-            if not story_content or not isinstance(story_content, str):
-                logger.warning(f"[FALLBACK] Article {article_id}: Invalid story content, using original summary")
-                story_content = summary
-            
-            if len(story_content.strip()) < 50:
-                logger.warning(f"[FALLBACK] Article {article_id}: Generated story too short, using original")
-                story_content = summary
-            
-            # Create story object with validated data
-            return {
-                "headline": title,
-                "summary": story_content.strip(),
-                "original_source": article.get('source', 'Unknown'),
-                "bias_indicators": {
-                    "leaning": bias_analysis.get('political_leaning', 'unknown') if bias_analysis else 'unknown',
-                    "sentiment": bias_analysis.get('sentiment', 'neutral') if bias_analysis else 'neutral',
-                    "factuality": bias_analysis.get('factuality_score', 0.5) if bias_analysis else 0.5
-                },
-                "perspective_note": self._generate_perspective_note(bias_analysis) if bias_analysis else "Perspective analysis unavailable"
-            }
-            
-        except Exception as e:
-            logger.warning(f"[ERROR] Story summary generation failed: {str(e)}")
-            return None
-    
     async def _generate_quick_briefs_section(self, clusters: List[Dict]) -> Dict[str, Any]:
         """Generate quick briefs with comprehensive error handling"""
         try:
@@ -1117,70 +1170,6 @@ Create an engaging, balanced summary that:
                 "briefs": [],
                 "total_briefs": 0
             }
-    
-    async def _generate_quick_brief(self, article_data: Dict) -> Optional[Dict[str, Any]]:
-        """Generate a quick brief for an article with comprehensive validation"""
-        try:
-            # ✅ FIX: Comprehensive validation
-            if not article_data or not isinstance(article_data, dict):
-                logger.warning("Invalid article_data in quick brief generation")
-                return None
-                
-            article = article_data.get("article")
-            if not article or not isinstance(article, dict):
-                logger.warning("No valid article found in article_data")
-                return None
-            
-            # ✅ FIX: Safe field access with defaults
-            article_id = article.get("article_id", "unknown")
-            title = article.get("article_title")  # ✅ Don't use default, check if exists
-            summary = article.get("summary")      # ✅ Don't use default, check if exists
-            
-            # ✅ FIX: Check if required fields actually exist (even if empty)
-            if title is None:  # Specifically check for None, not truthiness
-                logger.warning(f"Quick brief failed: article_title is None for {article_id}")
-                return None
-                
-            if summary is None:  # Specifically check for None, not truthiness
-                logger.warning(f"Quick brief failed: summary is None for {article_id}")
-                return None
-            
-            # ✅ FIX: Ensure we have meaningful content
-            if not str(title).strip() or not str(summary).strip():
-                logger.warning(f"Quick brief failed: empty title or summary for {article_id}")
-                return None
-            
-            brief_prompt = f"""Create a very brief (1-2 sentence) update for this news story:
-
-TITLE: {title}
-CONTENT: {summary[:300]}...
-
-Keep it extremely concise while capturing the essential information."""
-
-            brief_content = await azure_clients.create_chat_completion(
-                client_type="gpt35",
-                messages=[
-                    {"role": "system", "content": "Create extremely concise news briefs."},
-                    {"role": "user", "content": brief_prompt}
-                ],
-                model_deployment=settings.AZURE_GPT35_DEPLOYMENT,
-                max_tokens=100,
-                temperature=0.2
-            )
-            
-            if brief_content and len(brief_content.strip()) > 10:
-                return {
-                    "headline": str(title).strip(),  # ✅ Ensure string
-                    "brief": brief_content.strip(),
-                    "source": article.get('source', 'Unknown')
-                }
-            
-            logger.warning(f"Failed to generate valid brief content for {article_id}")
-            return None
-            
-        except Exception as e:
-            logger.warning(f"Quick brief generation failed: {str(e)}")
-            return None
 
     def _analyze_cluster_perspective(self, cluster_articles: List[Dict]) -> Dict[str, int]:
         """Analyze political perspective balance in a cluster"""
@@ -1387,7 +1376,8 @@ Keep it extremely concise while capturing the essential information."""
                         {
                             "headline": summary["article_title"],
                             "brief": summary["summary"][:150] + "...",
-                            "source": summary.get("source", "Unknown")
+                            "source": summary.get("source", "Unknown"),
+                            "source_url": summary.get("source_url", "")  # ✅ ADD SOURCE URL TO FALLBACK
                         }
                         for summary in summaries[:6]
                     ]

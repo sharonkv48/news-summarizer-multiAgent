@@ -4,19 +4,20 @@
   "value": {
     "article_id": "34c75fc524019fc1",
     "article_title": "\u201cLike putting on glasses for the first time\u201d\u2014how AI improves earthquake detection",
-    "summary": "AI tools based on computer imaging have revolutionized earthquake detection by automating the process that was traditionally done by human analysts. These tools can detect even small earthquakes that may go unnoticed by humans, especially in noisy environments like cities. The technology has significantly improved the efficiency and accuracy of earthquake detection, providing valuable insights into the Earth's composition and potential hazards. The article highlights a specific small earthquake in Calipatria, California, in 2008, which was detected by AI tools despite being imperceptible to residents.",
-    "summary_length": 608,
+    "summary": "AI tools based on computer imaging have significantly improved earthquake detection by automating the process that was previously done by human analysts or simpler computer programs. These tools can detect even small earthquakes that may go unnoticed by humans, especially in noisy environments like cities. An example of a tiny earthquake in Calipatria, California in 2008 highlights the effectiveness of AI in earthquake detection. This advancement in technology provides valuable insights into the Earth's composition and helps predict future hazards.",
+    "summary_length": 554,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-10T18:56:29.671811",
-    "source": "Feeds",
+    "generated_at": "2025-10-10T20:45:29.479342",
+    "source_url": "https://arstechnica.com/science/2025/10/like-putting-on-glasses-for-the-first-time-how-ai-improves-earthquake-detection/",
+    "original_source": "Feeds",
     "content_analysis": {
       "original_length": 967,
-      "compression_ratio": 0.629
+      "compression_ratio": 0.573
     },
     "content_hash": "ffb051b2caa904783919ffbfcd08c7d2"
   },
-  "created_at": "2025-10-10T18:56:38.516905",
-  "expires_at": "2025-10-11T18:56:38.516905",
+  "created_at": "2025-10-10T20:45:31.709815",
+  "expires_at": "2025-10-11T20:45:31.709815",
   "ttl_hours": 24
 }

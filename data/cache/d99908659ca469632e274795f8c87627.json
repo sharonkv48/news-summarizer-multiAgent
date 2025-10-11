@@ -4,19 +4,20 @@
   "value": {
     "article_id": "13150b9c2d5da893",
     "article_title": "What Is Conversion Therapy? A History of the Practice.",
-    "summary": "The Supreme Court is set to review a challenge to Colorado's ban on conversion therapy, a controversial practice aimed at changing a person's sexual orientation or gender identity. This case has implications for over 20 states with similar laws. Conversion therapy has a history of being widely discredited by major medical and mental health organizations due to its harmful effects on individuals. The outcome of this case could potentially impact the legality of such practices across the United States.",
-    "summary_length": 505,
+    "summary": "The Supreme Court is set to review a challenge to Colorado's ban on conversion therapy, a controversial practice aimed at changing a person's sexual orientation or gender identity. This case has implications for over 20 states with similar laws. Conversion therapy has a history of being widely discredited by major medical and psychological organizations due to its harmful effects on individuals. The outcome of this legal battle could impact the legality of such practices across the United States.",
+    "summary_length": 501,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-10T16:52:13.063839",
-    "source": "Rss",
+    "generated_at": "2025-10-10T20:49:34.545374",
+    "source_url": "https://www.nytimes.com/2025/10/07/us/politics/conversion-therapy-supreme-court.html",
+    "original_source": "Rss",
     "content_analysis": {
       "original_length": 152,
-      "compression_ratio": 3.322
+      "compression_ratio": 3.296
     },
     "content_hash": "d87b68ad3ec3ef18f72ebf53758b9447"
   },
-  "created_at": "2025-10-10T16:52:13.242168",
-  "expires_at": "2025-10-11T16:52:13.242168",
+  "created_at": "2025-10-10T20:49:35.725258",
+  "expires_at": "2025-10-11T20:49:35.725258",
   "ttl_hours": 24
 }
