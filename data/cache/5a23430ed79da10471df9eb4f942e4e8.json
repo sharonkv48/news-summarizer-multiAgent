@@ -1,0 +1,23 @@
+{
+  "key": "summary_fafbab8cd099e91c",
+  "category": "summaries",
+  "value": {
+    "article_id": "fafbab8cd099e91c",
+    "article_title": "Daily Deal: Microsoft Project Professional 2024",
+    "summary": "Microsoft Project Professional 2024 is a project management tool aimed at assisting professionals in planning, executing, and completing projects accurately. The software is designed to enhance project management capabilities.",
+    "summary_length": 226,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T23:29:24.038491",
+    "source_url": "https://www.techdirt.com/2025/10/10/daily-deal-microsoft-project-professional-2024-2/",
+    "original_source": "Techdirt",
+    "content_analysis": {
+      "original_length": 212,
+      "compression_ratio": 1.0660377358490567
+    },
+    "content_hash": "c12f098c05cc06aa93a5aad49df031b4"
+  },
+  "created_at": "2025-10-11T23:29:27.567364",
+  "expires_at": "2025-10-12T23:29:27.567364",
+  "ttl_hours": 24
+}

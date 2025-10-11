@@ -4,20 +4,20 @@
   "value": {
     "article_id": "832c4bcfd0045316",
     "article_title": "Apple ups the reward for finding major exploits to $2 million",
-    "summary": "Apple has increased its bug bounty program's maximum payout to $2 million for a chain of software exploits that could be used for spyware. This move, announced by Apple's VP of security engineering Ivan Krsti\u0107 at a security conference in Paris, aims to prevent valuable vulnerabilities from being misused. The company will also offer bonuses for exploits that bypass Lockdown Mode and those found during beta testing, bringing the total potential reward for a significant exploit chain to $5 million. These changes will take effect next month to incentivize researchers with the necessary skills to report critical vulnerabilities.",
-    "summary_length": 631,
+    "summary": "Apple has increased the maximum reward for finding major software exploits to $2 million through its bug bounty program. This new payout, announced by Apple's vice president of security engineering at a security conference in Paris, is specifically for a chain of exploits that could be used for spyware. The company is emphasizing the value of discovering vulnerabilities within its highly secure mobile environment and is willing to pay significant sums to prevent these exploits from being misused. In addition to the individual payouts, Apple is introducing a bonus structure that could bring the total award for a critical exploit chain to $5 million. These changes will come into effect next month, aiming to incentivize researchers to focus on challenging security issues that mirror real-world attacks.",
+    "summary_length": 810,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-11T18:39:04.154448",
+    "generated_at": "2025-10-11T23:29:27.266663",
     "source_url": "https://arstechnica.com/security/2025/10/apple-ups-the-reward-for-finding-major-exploits-to-2-million/",
     "original_source": "Feeds",
     "content_analysis": {
       "original_length": 1498,
-      "compression_ratio": 0.4212283044058745
+      "compression_ratio": 0.540720961281709
     },
     "content_hash": "a5d97871513764c99409017da7398479"
   },
-  "created_at": "2025-10-11T18:39:04.464920",
-  "expires_at": "2025-10-12T18:39:04.464920",
+  "created_at": "2025-10-11T23:29:27.615020",
+  "expires_at": "2025-10-12T23:29:27.615020",
   "ttl_hours": 24
 }

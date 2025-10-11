@@ -1,0 +1,23 @@
+{
+  "key": "summary_166fd47ee044fbff",
+  "category": "summaries",
+  "value": {
+    "article_id": "166fd47ee044fbff",
+    "article_title": "Saks Fifth Avenue Foundation supports World Mental Health Day",
+    "summary": "The Saks Fifth Avenue Foundation showed support for World Mental Health Day by distributing $1.125 million in grants to U.S. mental health initiatives between July 2024 and July 2025.",
+    "summary_length": 183,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T23:22:19.480838",
+    "source_url": "https://www.luxurydaily.com/saks-fifth-avenue-foundation-supports-world-mental-health-day/",
+    "original_source": "Luxurydaily.com",
+    "content_analysis": {
+      "original_length": 208,
+      "compression_ratio": 0.8798076923076923
+    },
+    "content_hash": "278521f540f1371ff019352d24b101f4"
+  },
+  "created_at": "2025-10-11T23:22:28.697210",
+  "expires_at": "2025-10-12T23:22:28.697210",
+  "ttl_hours": 24
+}

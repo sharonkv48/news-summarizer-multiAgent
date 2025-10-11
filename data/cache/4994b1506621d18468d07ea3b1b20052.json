@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_383c9196b9c21536",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "383c9196b9c21536",
+    "article_title": "IBD Stock Of The Day: Oracle Rally Faces Next Test With 'AI World'",
+    "analysis_text": "### 1. Political Leaning Assessment:\n- **Assessment**: Unknown\n- **Confidence Level**: High\n- **Rationale**: The content focuses solely on Oracle's stock performance and its potential in the context of an upcoming event. There are no political themes, ideologies, or policy discussions that would suggest a particular political leaning.\n\n### 2. Sentiment Analysis:\n- **Assessment**: Neutral\n- **Examples**: The article states facts about Oracle's stock, such as \"The stock is currently near a trendline entry point around $300\" and \"Its Composite Rating stands at 92 out of 99.\" These statements are factual and lack any emotional or evaluative language that would suggest a positive or negative sentiment.\n\n### 3. Factuality Score and Evidence Quality Assessment:\n- **Factuality Score**: High\n- **Evidence Quality**: The content provides specific and verifiable data points, such as the stock's Composite Rating and its price point. These are factual statements that can be easily verified through financial databases or stock market analysis tools.\n\n### 4. Specific Bias Indicators Found in the Text:\n- **Bias Indicators**: None detected\n- **Rationale**: The text does not use emotional or loaded language, nor does it present information in a one-sided manner. It does not omit key facts that would be necessary to understand the stock's performance, nor does it frame the information in a way that favors a particular perspective.\n\n### 5. Overall Objectivity Assessment:\n- **Assessment**: The article is objective.\n- **Rationale**: The content sticks to factual reporting about Oracle's stock performance and the upcoming 'AI World' event. It avoids subjective commentary, emotional language, and biased framing, making it a straightforward piece of financial news.\n\nIn summary, the article maintains a high level of objectivity, sticking to factual and verifiable information about Oracle's stock without displaying any political bias or emotional sentiment. The factuality is high, supported by specific data points, and there are no significant bias indicators present in the text.",
+    "priority": "high",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-11T23:29:57.306259",
+    "political_leaning": "center",
+    "sentiment": "positive",
+    "factuality_score": 0.9,
+    "bias_confidence": "low",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "edd969ec425b5cfe0482913485012e27"
+  },
+  "created_at": "2025-10-11T23:31:22.331695",
+  "expires_at": "2025-10-13T23:31:22.331695",
+  "ttl_hours": 48
+}

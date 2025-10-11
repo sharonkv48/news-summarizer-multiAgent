@@ -1,0 +1,23 @@
+{
+  "key": "summary_451b6d89cf45a2c1",
+  "category": "summaries",
+  "value": {
+    "article_id": "451b6d89cf45a2c1",
+    "article_title": "Joseph Gordon-Levitt\u2019s AI Thriller Lands at Netflix With Rachel McAdams Attached to Star",
+    "summary": "Rachel McAdams is set to star in an untitled AI thriller produced by Joseph Gordon-Levitt, which has been acquired by Netflix after a competitive bidding process. The film is generating significant interest, with Gordon-Levitt showing strong commitment to the project. The thriller is expected to bring a fresh take on the AI genre and will be available for streaming on Netflix.",
+    "summary_length": 379,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T23:29:15.640455",
+    "source_url": "https://www.thewrap.com/joseph-gordon-levitt-ai-thriller-netflix-rachel-mcadams/",
+    "original_source": "TheWrap",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.7793427230046948
+    },
+    "content_hash": "53bc1e5501519ebfc162d87ba954c71c"
+  },
+  "created_at": "2025-10-11T23:29:27.406632",
+  "expires_at": "2025-10-12T23:29:27.406632",
+  "ttl_hours": 24
+}

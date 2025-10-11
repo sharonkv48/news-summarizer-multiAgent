@@ -1,0 +1,23 @@
+{
+  "key": "summary_383c9196b9c21536",
+  "category": "summaries",
+  "value": {
+    "article_id": "383c9196b9c21536",
+    "article_title": "IBD Stock Of The Day: Oracle Rally Faces Next Test With 'AI World'",
+    "summary": "Oracle's stock is being closely watched as it approaches a key test with the upcoming 'AI World' event. Despite recent challenges, Oracle is showing signs of a potential strong upside reversal. The stock is currently near a trendline entry point around $300. Its Composite Rating stands at 92 out of 99.",
+    "summary_length": 303,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T23:29:20.431356",
+    "source_url": "https://biztoc.com/x/6aad1372993f3e9d",
+    "original_source": "Biztoc.com",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.4225352112676057
+    },
+    "content_hash": "a23b2c77fa5273a05cd26e43799abe4f"
+  },
+  "created_at": "2025-10-11T23:29:27.491710",
+  "expires_at": "2025-10-12T23:29:27.491710",
+  "ttl_hours": 24
+}

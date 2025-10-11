@@ -4,20 +4,20 @@
   "value": {
     "article_id": "9d83730a28c9eac4",
     "article_title": "Trump Cuts a Deal With AstraZeneca to Lower Drug Prices",
-    "summary": "President Trump has struck a deal with AstraZeneca to reduce drug prices. The agreement was announced with AstraZeneca's chief executive, Pascal Soriot. The specifics of the deal and how it will impact drug pricing were not provided in the summary.",
-    "summary_length": 248,
+    "summary": "President Trump has struck a deal with AstraZeneca to reduce drug prices. The agreement was announced by Trump alongside AstraZeneca's chief executive, Pascal Soriot. The specifics of the deal and how it will impact drug pricing were not detailed in the article.",
+    "summary_length": 262,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-11T20:09:38.394786",
+    "generated_at": "2025-10-11T23:22:25.692603",
     "source_url": "https://www.nytimes.com/2025/10/10/health/trump-drug-prices-astrazeneca.html",
     "original_source": "Rss",
     "content_analysis": {
       "original_length": 137,
-      "compression_ratio": 1.8102189781021898
+      "compression_ratio": 1.9124087591240877
     },
     "content_hash": "f2c3cbdc13a1b839b5120708490b4ad9"
   },
-  "created_at": "2025-10-11T20:09:40.632419",
-  "expires_at": "2025-10-12T20:09:40.632419",
+  "created_at": "2025-10-11T23:22:28.877490",
+  "expires_at": "2025-10-12T23:22:28.877490",
   "ttl_hours": 24
 }

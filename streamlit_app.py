@@ -16,7 +16,7 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# Premium CSS styling
+# Minimalist Premium CSS
 st.markdown("""
 <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
@@ -25,319 +25,380 @@ st.markdown("""
         font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     }
     
+    /* Background */
     .main {
-        background: linear-gradient(135deg, #f5f7fa 0%, #ffffff 100%);
+        background: #fafafa;
         padding: 2rem 1rem;
     }
     
     .stApp {
-        background: linear-gradient(135deg, #f5f7fa 0%, #ffffff 100%);
+        background: #fafafa;
     }
     
+    /* Typography */
     h1, h2, h3 {
-        color: #0f172a !important;
-        font-weight: 700 !important;
+        color: #1a1a1a !important;
+        font-weight: 600 !important;
         letter-spacing: -0.02em !important;
     }
     
     h1 {
-        font-size: 2.5rem !important;
+        font-size: 2.25rem !important;
         margin-bottom: 0.5rem !important;
     }
     
     h2 {
-        font-size: 1.75rem !important;
-        margin-top: 2rem !important;
-        margin-bottom: 1rem !important;
+        font-size: 1.5rem !important;
+        margin-top: 2.5rem !important;
+        margin-bottom: 1.25rem !important;
+        font-weight: 500 !important;
     }
     
     h3 {
-        font-size: 1.25rem !important;
+        font-size: 1.125rem !important;
         margin-bottom: 0.75rem !important;
+        font-weight: 500 !important;
     }
     
-    /* Sidebar styling */
+    /* Sidebar - Minimalist */
     [data-testid="stSidebar"] {
-        background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
-        padding: 2rem 1rem;
+        background: #ffffff;
+        border-right: 1px solid #e5e5e5;
+        padding: 2rem 1.5rem;
     }
     
     [data-testid="stSidebar"] * {
-        color: #e2e8f0 !important;
-    }
-    
-    [data-testid="stSidebar"] .stMarkdown {
-        color: #e2e8f0 !important;
+        color: #404040 !important;
     }
     
     [data-testid="stSidebar"] h2 {
-        color: #ffffff !important;
-        font-size: 1.25rem !important;
+        color: #1a1a1a !important;
+        font-size: 1.125rem !important;
         margin-bottom: 1.5rem !important;
         padding-bottom: 0.75rem !important;
-        border-bottom: 2px solid #334155;
+        border-bottom: 1px solid #e5e5e5;
+        font-weight: 600 !important;
     }
     
     [data-testid="stSidebar"] label {
-        color: #cbd5e1 !important;
+        color: #737373 !important;
         font-weight: 500 !important;
-        font-size: 0.875rem !important;
+        font-size: 0.8125rem !important;
         text-transform: uppercase !important;
         letter-spacing: 0.05em !important;
     }
     
-    /* Premium card styling */
+    /* Minimalist Hovering Cards */
     .newsletter-card {
         background: #ffffff;
-        border: 1px solid #e2e8f0;
-        border-radius: 16px;
+        border: 1px solid #e5e5e5;
+        border-radius: 12px;
         padding: 2rem;
         margin-bottom: 1.5rem;
-        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-        transition: all 0.3s ease;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        position: relative;
     }
     
     .newsletter-card:hover {
-        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        transform: translateY(-4px);
+        border-color: #d4d4d4;
     }
     
     .story-card {
-        background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
-        border-left: 4px solid #3b82f6;
+        background: #ffffff;
+        border: 1px solid #e5e5e5;
         padding: 1.5rem;
         margin: 1rem 0;
-        border-radius: 12px;
-        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-        transition: all 0.3s ease;
+        border-radius: 10px;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .story-card::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+        width: 3px;
+        background: #1a1a1a;
+        transform: scaleY(0);
+        transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     }
     
     .story-card:hover {
-        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
         transform: translateX(4px);
+        border-color: #d4d4d4;
     }
     
-    /* Button styling */
+    .story-card:hover::before {
+        transform: scaleY(1);
+    }
+    
+    /* Minimalist Buttons */
     .stButton > button {
-        background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+        background: #1a1a1a;
         color: white;
         border: none;
-        border-radius: 10px;
+        border-radius: 8px;
         padding: 0.75rem 1.5rem;
-        font-weight: 600;
-        font-size: 0.95rem;
-        letter-spacing: 0.01em;
-        transition: all 0.3s ease;
-        box-shadow: 0 4px 6px -1px rgba(59, 130, 246, 0.3);
+        font-weight: 500;
+        font-size: 0.9375rem;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: none;
     }
     
     .stButton > button:hover {
-        background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
-        box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.4);
-        transform: translateY(-2px);
+        background: #404040;
+        transform: translateY(-1px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
     }
     
-    /* Custom action button */
+    /* Action Button */
     .action-button {
-        background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+        background: #1a1a1a;
         color: white;
         border: none;
-        border-radius: 10px;
-        padding: 0.75rem 1.5rem;
-        font-weight: 600;
-        font-size: 0.9rem;
+        border-radius: 8px;
+        padding: 0.625rem 1.25rem;
+        font-weight: 500;
+        font-size: 0.875rem;
         text-decoration: none;
         display: inline-block;
         cursor: pointer;
-        transition: all 0.3s ease;
-        box-shadow: 0 4px 6px -1px rgba(59, 130, 246, 0.3);
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     }
     
     .action-button:hover {
-        background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
-        box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.4);
-        transform: translateY(-2px);
+        background: #404040;
+        transform: translateY(-1px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
         text-decoration: none;
         color: white;
     }
     
-    /* Metric styling */
+    /* Metrics */
     [data-testid="stMetricValue"] {
-        font-size: 2rem !important;
-        font-weight: 700 !important;
-        color: #0f172a !important;
+        font-size: 1.875rem !important;
+        font-weight: 600 !important;
+        color: #1a1a1a !important;
     }
     
     [data-testid="stMetricLabel"] {
-        font-size: 0.875rem !important;
-        font-weight: 600 !important;
-        color: #64748b !important;
+        font-size: 0.8125rem !important;
+        font-weight: 500 !important;
+        color: #737373 !important;
         text-transform: uppercase !important;
         letter-spacing: 0.05em !important;
     }
     
     .stMetric {
-        background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+        background: #ffffff;
         padding: 1.5rem;
-        border-radius: 12px;
-        border: 1px solid #e2e8f0;
-        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        border-radius: 10px;
+        border: 1px solid #e5e5e5;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     }
     
-    /* Expander styling */
+    .stMetric:hover {
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+        transform: translateY(-2px);
+    }
+    
+    /* Expander */
     .streamlit-expanderHeader {
-        background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
-        border: 1px solid #e2e8f0;
-        border-radius: 10px;
-        font-weight: 600;
-        color: #0f172a !important;
-        transition: all 0.3s ease;
+        background: #ffffff;
+        border: 1px solid #e5e5e5;
+        border-radius: 8px;
+        font-weight: 500;
+        color: #1a1a1a !important;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     }
     
     .streamlit-expanderHeader:hover {
-        background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
-        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        background: #f5f5f5;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
     }
     
-    /* Progress bar */
+    /* Progress Bar */
     .stProgress > div > div > div {
-        background: linear-gradient(90deg, #3b82f6 0%, #2563eb 100%);
+        background: #1a1a1a;
     }
     
-    /* Link styling */
+    /* Links */
     a {
-        color: #3b82f6 !important;
+        color: #1a1a1a !important;
         text-decoration: none !important;
         font-weight: 500 !important;
-        transition: color 0.3s ease;
+        transition: color 0.2s ease;
+        border-bottom: 1px solid transparent;
     }
     
     a:hover {
-        color: #2563eb !important;
+        color: #404040 !important;
+        border-bottom: 1px solid #404040;
     }
     
-    /* Header section */
+    /* Header Section */
     .header-section {
-        background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
-        padding: 3rem 2rem;
-        border-radius: 20px;
-        margin-bottom: 2rem;
-        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
-        color: white;
+        background: #ffffff;
+        padding: 3rem 2.5rem;
+        border-radius: 16px;
+        margin-bottom: 2.5rem;
+        border: 1px solid #e5e5e5;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .header-section:hover {
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
     }
     
     .header-section h1 {
-        color: #ffffff !important;
+        color: #1a1a1a !important;
         margin-bottom: 1rem !important;
     }
     
     .header-section p {
-        color: #cbd5e1 !important;
-        font-size: 1.1rem;
+        color: #525252 !important;
+        font-size: 1.0625rem;
         line-height: 1.7;
     }
     
-    /* Brief card */
+    /* Brief Card */
     .brief-card {
-        background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+        background: #ffffff;
         padding: 1.25rem;
         margin: 0.75rem 0;
-        border-radius: 12px;
-        border-left: 3px solid #3b82f6;
-        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-        transition: all 0.3s ease;
+        border-radius: 10px;
+        border: 1px solid #e5e5e5;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        position: relative;
+    }
+    
+    .brief-card::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+        width: 2px;
+        background: #1a1a1a;
+        transform: scaleY(0);
+        transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     }
     
     .brief-card:hover {
-        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
         transform: translateX(4px);
+        border-color: #d4d4d4;
     }
     
-    /* Analysis section */
+    .brief-card:hover::before {
+        transform: scaleY(1);
+    }
+    
+    /* Analysis Section */
     .analysis-section {
-        background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+        background: #ffffff;
         padding: 2rem;
-        border-radius: 16px;
-        border: 1px solid #bfdbfe;
+        border-radius: 12px;
+        border: 1px solid #e5e5e5;
         margin: 1rem 0;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     }
     
-    /* Welcome card */
+    .analysis-section:hover {
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+    }
+    
+    /* Welcome Card */
     .welcome-card {
         text-align: center;
         padding: 4rem 2rem;
-        background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
-        border-radius: 20px;
-        border: 1px solid #e2e8f0;
-        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        background: #ffffff;
+        border-radius: 16px;
+        border: 1px solid #e5e5e5;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .welcome-card:hover {
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
     }
     
     .feature-grid {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
         gap: 1.5rem;
-        margin: 2rem 0;
+        margin: 2.5rem 0;
         text-align: left;
     }
     
     .feature-item {
-        background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+        background: #ffffff;
         padding: 1.5rem;
-        border-radius: 12px;
-        border: 1px solid #e2e8f0;
-        transition: all 0.3s ease;
+        border-radius: 10px;
+        border: 1px solid #e5e5e5;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     }
     
     .feature-item:hover {
-        transform: translateY(-4px);
-        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        transform: translateY(-6px);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        border-color: #d4d4d4;
     }
     
     .feature-item h4 {
-        color: #0f172a !important;
-        font-size: 1.1rem !important;
+        color: #1a1a1a !important;
+        font-size: 1.0625rem !important;
         margin-bottom: 0.5rem !important;
+        font-weight: 600 !important;
     }
     
     .feature-item p {
-        color: #64748b;
+        color: #525252;
         margin: 0;
         line-height: 1.6;
+        font-size: 0.9375rem;
     }
     
-    /* Dataframe styling */
-    [data-testid="stDataFrame"] {
-        border-radius: 12px;
-        overflow: hidden;
-        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-    }
-    
-    /* Multiselect styling */
-    [data-testid="stMultiSelect"] {
-        background: rgba(255, 255, 255, 0.1);
-        border-radius: 8px;
-    }
-    
-    /* Slider styling */
-    .stSlider {
-        padding: 1rem 0;
-    }
-    
-    /* Selectbox styling */
-    .stSelectbox {
-        margin-bottom: 1rem;
-    }
-    
-    /* Source badge */
+    /* Source Badge */
     .source-info {
         display: inline-block;
-        background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+        background: #f5f5f5;
         padding: 0.25rem 0.75rem;
         border-radius: 6px;
-        font-size: 0.85rem;
+        font-size: 0.8125rem;
         font-weight: 500;
-        color: #475569;
+        color: #525252;
         margin-top: 0.5rem;
+        transition: all 0.2s ease;
+    }
+    
+    .source-info:hover {
+        background: #e5e5e5;
+    }
+    
+    /* DataFrame Styling */
+    [data-testid="stDataFrame"] {
+        border-radius: 10px;
+        overflow: hidden;
+        border: 1px solid #e5e5e5;
+    }
+    
+    /* Remove default Streamlit padding/margins */
+    .block-container {
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+    }
+    
+    /* Divider */
+    hr {
+        border: none;
+        border-top: 1px solid #e5e5e5;
+        margin: 2rem 0;
     }
 </style>
 """, unsafe_allow_html=True)
@@ -389,18 +450,13 @@ def clean_markdown_formatting(text):
     if not text:
         return text
     
-    # Remove quotation marks from start and end
     text = re.sub(r'^["\']|["\']$', '', text.strip())
-    
-    # Remove markdown bold (**text**) but only for simple text, not headings
     text = text.replace('**', '')
     
-    # Remove common prefixes
     prefixes_to_remove = ['Title:', 'Overview:', 'Headline:', 'Summary:']
     for prefix in prefixes_to_remove:
         text = text.replace(prefix, '').strip()
     
-    # Remove duplicate titles (when title appears twice)
     lines = text.split('\n')
     if len(lines) > 1 and lines[0].strip() == lines[1].strip():
         text = lines[0].strip()
@@ -412,10 +468,8 @@ def clean_analysis_content(text):
     if not text:
         return text
     
-    # Remove quotation marks from start and end
     text = re.sub(r'^["\']|["\']$', '', text.strip())
     
-    # Define headings that should be bold
     headings_to_bold = [
         'Connecting the Dots:',
         'Broader Significance and Emerging Patterns',
@@ -429,7 +483,6 @@ def clean_analysis_content(text):
         'Bridging Innovation with Public Policy'
     ]
     
-    # Process each paragraph
     paragraphs = text.split('\n\n')
     cleaned_paragraphs = []
     
@@ -438,23 +491,19 @@ def clean_analysis_content(text):
         if not paragraph:
             continue
             
-        # Check if this paragraph starts with any of our heading patterns
         is_heading = False
         for heading in headings_to_bold:
             if paragraph.startswith(heading):
-                # Make the heading bold using markdown
                 paragraph = f"**{paragraph}**"
                 is_heading = True
                 break
         
-        # If it's a numbered heading (like "1. Globalization")
         if not is_heading and re.match(r'^\d+\.\s+[A-Z]', paragraph):
             paragraph = f"**{paragraph}**"
             is_heading = True
             
         cleaned_paragraphs.append(paragraph)
     
-    # Join paragraphs back with double line breaks
     text = '\n\n'.join(cleaned_paragraphs)
     
     return text
@@ -464,66 +513,14 @@ def extract_clean_title(title_text):
     if not title_text:
         return "News Digest"
     
-    # Remove quotation marks
     title_text = re.sub(r'^["\']|["\']$', '', title_text.strip())
-    
-    # Split by newlines and take only the first line as the main title
     lines = title_text.split('\n')
     main_title = lines[0].strip()
-    
-    # Remove markdown formatting
     main_title = clean_markdown_formatting(main_title)
-    
-    # Remove date suffixes if they exist
     main_title = re.sub(r' - \w+ \d{1,2}, \d{4}$', '', main_title)
     main_title = re.sub(r' \d{1,2}/\d{1,2}/\d{4}$', '', main_title)
     
     return main_title
-
-def display_newsletter(newsletter_data):
-    """Display newsletter with progressive disclosure - basic sections first, enhanced analysis collapsible"""
-    sections = newsletter_data.get('sections', {})
-    
-    # Always show basic sections
-    if 'header' in sections:
-        st.header(sections['header'].get('title', 'News Digest'))
-        st.write(sections['header'].get('overview', ''))
-    
-    # Top Stories (Summaries)
-    if 'top_stories' in sections:
-        st.subheader("📰 Top Stories")
-        for story in sections['top_stories'].get('stories', []):
-            st.write(f"**{story.get('headline', '')}**")
-            st.write(story.get('summary', ''))
-            st.write("---")
-    
-    # Quick Briefs
-    if 'quick_briefs' in sections:
-        st.subheader("📋 Quick Briefs") 
-        for brief in sections['quick_briefs'].get('briefs', []):
-            st.write(f"• **{brief.get('headline', '')}**: {brief.get('brief', '')}")
-    
-    # Analysis & Insights (Existing)
-    if 'analysis_insights' in sections:
-        st.subheader("🔍 Analysis & Insights")
-        st.write(sections['analysis_insights'].get('content', ''))
-    
-    # Enhanced Analysis (Collapsible)
-    if 'enhanced_analysis' in sections:
-        enhanced_section = sections['enhanced_analysis']
-        
-        # Create expandable section
-        with st.expander(f"🚀 Enhanced Analysis ({enhanced_section.get('summary', 'Deep Insights')})", expanded=False):
-            st.markdown(enhanced_section.get('content', ''))
-            
-            # Show what's included
-            sections_included = enhanced_section.get('sections_included', {})
-            if any(sections_included.values()):
-                st.caption("Includes: " + ", ".join(
-                    [key.replace('_', ' ').title() 
-                     for key, included in sections_included.items() 
-                     if included]
-                ))
 
 def render_sidebar(api_client):
     """Render the control panel sidebar"""
@@ -591,7 +588,6 @@ def render_newsletter_header(header_data):
     if not header_data:
         return
     
-    # Clean the title and overview from markdown formatting
     raw_title = header_data.get('title', 'News Digest')
     title = extract_clean_title(raw_title)
     overview = clean_markdown_formatting(header_data.get('overview', ''))
@@ -600,10 +596,10 @@ def render_newsletter_header(header_data):
     st.markdown(f"""
     <div class='header-section'>
         <h1>{title}</h1>
-        <p style='font-size: 1.1rem; line-height: 1.7; margin-bottom: 0.5rem;'>
+        <p style='font-size: 1.0625rem; line-height: 1.7; margin-bottom: 0.5rem; color: #525252;'>
             {overview}
         </p>
-        <p style='font-size: 0.9rem; font-weight: 600; color: #94a3b8; margin: 0;'>
+        <p style='font-size: 0.875rem; font-weight: 500; color: #737373; margin: 0;'>
             {date}
         </p>
     </div>
@@ -617,13 +613,12 @@ def render_top_stories(stories_data):
     st.markdown("## Top Stories")
     
     for i, story in enumerate(stories_data['stories'], 1):
-        # Clean markdown from headline
         headline = extract_clean_title(story.get('headline', ''))
         source_url = story.get('source_url', '')
         
         st.markdown(f"""
         <div class='story-card'>
-            <h3 style='margin: 0 0 0.75rem 0; color: #0f172a;'>{headline}</h3>
+            <h3 style='margin: 0 0 0.75rem 0; color: #1a1a1a;'>{headline}</h3>
             <div class='source-info'>
                 {story.get('original_source', 'Unknown Source')}
             </div>
@@ -635,7 +630,6 @@ def render_top_stories(stories_data):
             
             with col1:
                 st.markdown("**Summary**")
-                # Clean markdown from summary
                 summary = clean_markdown_formatting(story.get('summary', ''))
                 st.write(summary)
                 
@@ -674,7 +668,6 @@ def render_quick_briefs(briefs_data):
     st.markdown("## Quick Briefs")
     
     for brief in briefs_data['briefs']:
-        # Clean markdown from headline and brief
         headline = extract_clean_title(brief.get('headline', ''))
         brief_text = clean_markdown_formatting(brief.get('brief', ''))
         source_url = brief.get('source_url', '')
@@ -684,10 +677,10 @@ def render_quick_briefs(briefs_data):
         with col1:
             st.markdown(f"""
             <div class='brief-card'>
-                <p style='margin: 0 0 0.5rem 0; font-weight: 600; color: #0f172a; font-size: 1rem;'>
+                <p style='margin: 0 0 0.5rem 0; font-weight: 600; color: #1a1a1a; font-size: 1rem;'>
                     {headline}
                 </p>
-                <p style='margin: 0 0 0.5rem 0; color: #475569; line-height: 1.6;'>
+                <p style='margin: 0 0 0.5rem 0; color: #525252; line-height: 1.6;'>
                     {brief_text}
                 </p>
                 <div class='source-info'>
@@ -702,13 +695,11 @@ def render_quick_briefs(briefs_data):
                 <div style='margin-top: 1rem;'>
                     <a href="{source_url}" target="_blank">
                         <button class="action-button" style='width: 100%;'>
-                            Read Full Article
+                            Read More
                         </button>
                     </a>
                 </div>
                 """, unsafe_allow_html=True)
-            else:
-                st.info("Link unavailable")
 
 def render_analysis(analysis_data):
     """Render analysis section"""
@@ -717,16 +708,13 @@ def render_analysis(analysis_data):
     
     st.markdown("## Analysis & Insights")
     
-    # Clean analysis content while preserving paragraph structure and making headings bold
     content = clean_analysis_content(analysis_data.get('content', 'No analysis available.'))
     
-    # Use st.markdown to render the content with proper markdown formatting
     st.markdown(f"""
     <div class='analysis-section'>
-        <div style='color: #0f172a; line-height: 1.7; font-size: 1rem;'>
+        <div style='color: #1a1a1a; line-height: 1.7; font-size: 1rem;'>
     """, unsafe_allow_html=True)
     
-    # Render the content using st.markdown to process the markdown formatting
     st.markdown(content)
     
     st.markdown("""
@@ -738,7 +726,6 @@ def render_analysis(analysis_data):
     if takeaways:
         st.markdown("**Key Points**")
         for takeaway in takeaways:
-            # Clean markdown from each takeaway
             clean_takeaway = clean_markdown_formatting(takeaway)
             st.markdown(f"• {clean_takeaway}")
 
@@ -747,11 +734,9 @@ def render_enhanced_analysis(enhanced_section):
     if not enhanced_section:
         return
     
-    # Create expandable section
     with st.expander(f"🚀 Enhanced Analysis ({enhanced_section.get('summary', 'Deep Insights')})", expanded=False):
         st.markdown(enhanced_section.get('content', ''))
         
-        # Show what's included
         sections_included = enhanced_section.get('sections_included', {})
         if any(sections_included.values()):
             st.caption("Includes: " + ", ".join(
@@ -779,7 +764,7 @@ def render_analytics(bias_analyses, newsletter_data):
                     values=leaning_counts.values, 
                     names=leaning_counts.index,
                     title="Political Perspectives",
-                    color_discrete_sequence=['#3b82f6', '#60a5fa', '#93c5fd', '#bfdbfe']
+                    color_discrete_sequence=['#1a1a1a', '#404040', '#737373', '#a3a3a3']
                 )
                 fig.update_traces(textposition='inside', textinfo='percent+label')
                 fig.update_layout(
@@ -798,7 +783,7 @@ def render_analytics(bias_analyses, newsletter_data):
                     y=sentiment_counts.values,
                     title="Sentiment Analysis",
                     color=sentiment_counts.values,
-                    color_continuous_scale=['#dbeafe', '#3b82f6']
+                    color_continuous_scale=['#e5e5e5', '#1a1a1a']
                 )
                 fig.update_layout(
                     showlegend=False, 
@@ -833,7 +818,6 @@ def render_analytics(bias_analyses, newsletter_data):
     sections = newsletter_data.get('sections', {})
     
     for story in sections.get('top_stories', {}).get('stories', []):
-        # Clean markdown from headline
         headline = extract_clean_title(story.get('headline', ''))
         sources_info.append({
             'Headline': headline[:50] + '...' if len(headline) > 50 else headline,
@@ -843,7 +827,6 @@ def render_analytics(bias_analyses, newsletter_data):
         })
     
     for brief in sections.get('quick_briefs', {}).get('briefs', []):
-        # Clean markdown from headline
         headline = extract_clean_title(brief.get('headline', ''))
         sources_info.append({
             'Headline': headline[:50] + '...' if len(headline) > 50 else headline,
@@ -917,8 +900,8 @@ def main():
     
     st.markdown("""
     <div style='text-align: center; margin-bottom: 3rem;'>
-        <h1 style='margin: 0; color: #0f172a; font-size: 3rem;'>AI News Digest</h1>
-        <p style='margin: 0.5rem 0 0 0; color: #64748b; font-size: 1.1rem;'>Multi-agent generated balanced news coverage</p>
+        <h1 style='margin: 0; color: #1a1a1a; font-size: 2.5rem; font-weight: 600;'>AI News Digest</h1>
+        <p style='margin: 0.5rem 0 0 0; color: #737373; font-size: 1.0625rem; font-weight: 400;'>Multi-agent generated balanced news coverage</p>
     </div>
     """, unsafe_allow_html=True)
     
@@ -939,14 +922,26 @@ def main():
             if digest_data and 'newsletter' in digest_data:
                 newsletter = digest_data['newsletter']
                 
-                # 🛠️ FIX: Add None check for newsletter before accessing .get()
                 if newsletter and isinstance(newsletter, dict):
                     sections = newsletter.get('sections', {})
                     
-                    # Use the new display_newsletter function for progressive disclosure
-                    display_newsletter(newsletter)
+                    # Header
+                    if 'header' in sections:
+                        render_newsletter_header(sections['header'])
                     
-                    # Enhanced analysis section (collapsible)
+                    # Top Stories
+                    if 'top_stories' in sections:
+                        render_top_stories(sections['top_stories'])
+                    
+                    # Quick Briefs
+                    if 'quick_briefs' in sections:
+                        render_quick_briefs(sections['quick_briefs'])
+                    
+                    # Analysis
+                    if 'analysis_insights' in sections:
+                        render_analysis(sections['analysis_insights'])
+                    
+                    # Enhanced analysis
                     if 'enhanced_analysis' in sections:
                         render_enhanced_analysis(sections['enhanced_analysis'])
                     
@@ -970,11 +965,11 @@ def main():
     else:
         st.markdown("""
         <div class='welcome-card'>
-            <h2 style='color: #0f172a; font-size: 2rem; margin-bottom: 1rem;'>Welcome to AI News Digest</h2>
-            <p style='color: #475569; margin-bottom: 2rem; font-size: 1.1rem;'>
+            <h2 style='color: #1a1a1a; font-size: 1.875rem; font-weight: 600; margin-bottom: 1rem;'>Welcome to AI News Digest</h2>
+            <p style='color: #525252; margin-bottom: 2.5rem; font-size: 1.0625rem; line-height: 1.6;'>
                 Generate balanced, AI-powered news digests with multi-perspective analysis.
             </p>
-            <div class='feature-grid' style='max-width: 800px; margin: 2rem auto;'>
+            <div class='feature-grid' style='max-width: 900px; margin: 2.5rem auto;'>
                 <div class='feature-item'>
                     <h4>Multi-Source</h4>
                     <p>Aggregate news from diverse sources</p>
@@ -992,7 +987,7 @@ def main():
                     <p>Clean, newsletter-style formatting</p>
                 </div>
             </div>
-            <p style='color: #64748b; margin-top: 2rem; font-size: 1rem;'>
+            <p style='color: #737373; margin-top: 2.5rem; font-size: 0.9375rem;'>
                 Configure your preferences in the sidebar and click "Generate Newsletter" to get started.
             </p>
         </div>

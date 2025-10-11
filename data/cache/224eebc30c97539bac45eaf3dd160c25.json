@@ -4,20 +4,20 @@
   "value": {
     "article_id": "14a50ff4270c1ceb",
     "article_title": "Trump Administration Lays Off Dozens of C.D.C. Officials",
-    "summary": "The Trump administration has laid off dozens of officials from the Centers for Disease Control and Prevention (CDC). The employees were notified of the layoffs on a Friday.",
-    "summary_length": 172,
+    "summary": "The Trump administration recently laid off multiple officials from the Centers for Disease Control and Prevention (CDC). The notifications of these layoffs were given to the CDC employees on a Friday.",
+    "summary_length": 200,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-11T15:06:27.091159",
+    "generated_at": "2025-10-11T23:22:24.219669",
     "source_url": "https://www.nytimes.com/2025/10/11/us/politics/trump-administration-cdc-layoffs.html",
     "original_source": "Rss",
     "content_analysis": {
       "original_length": 110,
-      "compression_ratio": 1.5636363636363637
+      "compression_ratio": 1.8181818181818181
     },
     "content_hash": "2d14a85bceabdf4082195b3e924f36cf"
   },
-  "created_at": "2025-10-11T15:06:32.895367",
-  "expires_at": "2025-10-12T15:06:32.895367",
+  "created_at": "2025-10-11T23:22:28.840790",
+  "expires_at": "2025-10-12T23:22:28.840790",
   "ttl_hours": 24
 }

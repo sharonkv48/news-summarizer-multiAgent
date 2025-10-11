@@ -1,0 +1,23 @@
+{
+  "key": "summary_94fc7aee71a994b3",
+  "category": "summaries",
+  "value": {
+    "article_id": "94fc7aee71a994b3",
+    "article_title": "Ransomware crims that exploited SharePoint 0-days add Velociraptor to their arsenal",
+    "summary": "A ransomware gang that previously exploited Microsoft SharePoint zero-days has incorporated Velociraptor, an open-source digital forensics and incident response application, into their toolkit. This new addition enhances their capabilities for carrying out cyber attacks.",
+    "summary_length": 271,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T23:29:11.005456",
+    "source_url": "https://www.theregister.com/2025/10/10/ransomware_velociraptor/",
+    "original_source": "Theregister.com",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.266355140186916
+    },
+    "content_hash": "d6564d9453ebf9458778d0285228041c"
+  },
+  "created_at": "2025-10-11T23:29:27.267673",
+  "expires_at": "2025-10-12T23:29:27.267673",
+  "ttl_hours": 24
+}

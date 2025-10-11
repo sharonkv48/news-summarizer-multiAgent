@@ -4,20 +4,20 @@
   "value": {
     "article_id": "3fe0834c7a434296",
     "article_title": "Taking Too Much Tylenol Has Proven Risks. Trump Didn\u2019t Talk About Those.",
-    "summary": "Experts stress that Tylenol is safe if used correctly, with a low percentage of users overdosing on acetaminophen. The article highlights the risks associated with taking excessive Tylenol but notes that President Trump did not address these risks in his statements.",
-    "summary_length": 266,
+    "summary": "Experts stress that Tylenol is safe when used correctly, with a very low percentage of users experiencing overdose. The article highlights the risks associated with taking excessive Tylenol, which were not addressed by Trump. It is important for individuals to follow recommended dosage guidelines to avoid potential health hazards.",
+    "summary_length": 332,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-10T20:49:33.199274",
+    "generated_at": "2025-10-11T23:22:28.648169",
     "source_url": "https://www.nytimes.com/2025/10/07/health/tylenol-acetominophen-liver-damage-kenvue.html",
     "original_source": "Rss",
     "content_analysis": {
       "original_length": 140,
-      "compression_ratio": 1.9
+      "compression_ratio": 2.3714285714285714
     },
     "content_hash": "5b111723d7cad3416459926632f4b632"
   },
-  "created_at": "2025-10-10T20:49:35.685283",
-  "expires_at": "2025-10-11T20:49:35.685283",
+  "created_at": "2025-10-11T23:22:29.063297",
+  "expires_at": "2025-10-12T23:22:29.063297",
   "ttl_hours": 24
 }

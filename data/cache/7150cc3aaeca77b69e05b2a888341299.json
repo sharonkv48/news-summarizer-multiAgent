@@ -1,0 +1,23 @@
+{
+  "key": "summary_41c559a7a5ccdfa2",
+  "category": "summaries",
+  "value": {
+    "article_id": "41c559a7a5ccdfa2",
+    "article_title": "Why We Need Transparency in Health Care Costs: American Health-care billing is even crazier than we ever suspected",
+    "summary": "The article discusses the need for transparency in health care costs in the United States, highlighting the complexity and unpredictability of American health-care billing. It emphasizes the importance of understanding and addressing the intricacies of health care pricing to ensure fair and accessible services for all individuals. The author, Harriet Green, underscores the necessity of transparency to shed light on the convoluted nature of health care billing practices.",
+    "summary_length": 474,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-11T23:22:18.559219",
+    "source_url": "https://freerepublic.com/focus/f-news/4345538/posts",
+    "original_source": "Freerepublic.com",
+    "content_analysis": {
+      "original_length": 208,
+      "compression_ratio": 2.2788461538461537
+    },
+    "content_hash": "efc58d4348b583da3eb470df6c4b33e0"
+  },
+  "created_at": "2025-10-11T23:22:28.656420",
+  "expires_at": "2025-10-12T23:22:28.656420",
+  "ttl_hours": 24
+}
