@@ -32,46 +32,123 @@ class EnhancedNewsletterComposer:
                 "name": "Progressive Digest",
                 "description": "Summaries first, then enhanced analysis",
                 "sections": ["quick_briefs", "enhanced_analysis"]
+            },
+            "smart_distribution": {
+                "name": "Smart Digest",
+                "description": "Intelligent content distribution to avoid duplicates",
+                "sections": ["top_stories", "quick_briefs", "enhanced_analysis"]
+            },
+            "dual_output": {
+                "name": "Comprehensive Digest",
+                "description": "Both basic and enhanced content in one newsletter",
+                "sections": ["header", "top_stories", "quick_briefs", "analysis_insights", "enhanced_analysis"]
             }
         }
     
     async def create_enhanced_newsletter(self, state: Dict[str, Any]) -> Dict[str, Any]:
-        """Create newsletter with progressive disclosure"""
+        """Create newsletter with BOTH basic and enhanced content"""
         try:
-            logger.info("🎨 Enhanced Newsletter Composer: Creating progressive newsletter")
+            logger.info("🎨 Enhanced Newsletter Composer: Creating dual-output newsletter")
+            
+            # First, get the basic newsletter (with deduplication)
+            from .newsletter_composer import newsletter_composer
+            basic_state = await newsletter_composer.create_newsletter(state)
+            basic_newsletter = basic_state.get("newsletter_content", {})
+            
+            # Then generate enhanced analysis
+            voiced_content = state.get("voiced_content", {})
+            pattern_analyses = state.get("pattern_analyses", [])
+            context_analyses = state.get("context_analyses", {})
+            
+            enhanced_section = await self._generate_enhanced_analysis_sections(
+                voiced_content, pattern_analyses, context_analyses
+            )
+            
+            # Create dual newsletter structure
+            newsletter_content = {
+                "template": "dual_output",
+                "title": await self._generate_enhanced_title(voiced_content, pattern_analyses, {"name": "Comprehensive Digest"}),
+                "generated_at": datetime.now().isoformat(),
+                "sections": {
+                    # Basic newsletter sections (no repetitions)
+                    **basic_newsletter.get("sections", {}),
+                    # Enhanced analysis as separate section
+                    "enhanced_analysis": enhanced_section
+                },
+                "output_types": {
+                    "basic_newsletter": True,
+                    "enhanced_analysis": len(pattern_analyses) > 0,
+                    "deduplication_applied": True
+                },
+                "enhancements": {
+                    "patterns_included": len(pattern_analyses),
+                    "context_applied": bool(context_analyses),
+                    "voice_profile": voiced_content.get("voice_profile", "none"),
+                    "progressive_disclosure": True
+                },
+                "metadata": {
+                    **basic_newsletter.get("metadata", {}),
+                    **self._calculate_enhanced_metrics(state)
+                }
+            }
+            
+            # Clean the newsletter data before returning
+            newsletter_content = self._clean_newsletter_data(newsletter_content)
+            
+            # Update state with BOTH versions
+            state["newsletter_content"] = basic_newsletter  # Original deduplicated
+            state["enhanced_newsletter_content"] = newsletter_content  # Combined enhanced
+            
+            logger.info("✅ Enhanced Newsletter Composer: Created dual-output newsletter")
+            return state
+            
+        except Exception as e:
+            logger.error(f"❌ Dual newsletter creation failed: {str(e)}")
+            # Fall back to basic newsletter only
+            from .newsletter_composer import newsletter_composer
+            return await newsletter_composer.create_newsletter(state)
+    
+    async def create_smart_distribution_newsletter(self, state: Dict[str, Any]) -> Dict[str, Any]:
+        """Create newsletter with smart content distribution to avoid duplicates"""
+        try:
+            logger.info("🎨 Enhanced Newsletter Composer: Creating smart-distributed newsletter")
             
             # Get all content
             voiced_content = state.get("voiced_content", {})
             pattern_analyses = state.get("pattern_analyses", [])
             context_analyses = state.get("context_analyses", {})
+            summaries = state.get("summaries", [])
             
-            # Get basic newsletter first
-            from .newsletter_composer import newsletter_composer
-            basic_state = await newsletter_composer.create_newsletter(state)
-            basic_newsletter = basic_state.get("newsletter_content", {})
+            # Smart content distribution
+            distributed_content = await self._distribute_content_smartly(
+                summaries, voiced_content, context_analyses
+            )
             
-            # Generate enhanced section (SIMPLE CONTENT ONLY)
-            enhanced_section = await self._generate_enhanced_analysis_sections(
+            # Generate basic newsletter with distributed content
+            basic_newsletter = await self._create_basic_newsletter_with_distribution(
+                distributed_content, state
+            )
+            
+            # Generate enhanced sections
+            enhanced_sections = await self._generate_enhanced_analysis_sections(
                 voiced_content, pattern_analyses, context_analyses
             )
             
-            # ✅ FIX: Create clean newsletter structure
+            # Merge everything
             newsletter_content = {
-                "template": "progressive",
-                "title": await self._generate_enhanced_title(voiced_content, pattern_analyses, {"name": "Enhanced Digest"}),
+                "template": "smart_distribution",
+                "title": await self._generate_enhanced_title(voiced_content, pattern_analyses, {"name": "Smart Digest"}),
                 "generated_at": datetime.now().isoformat(),
                 "sections": {
-                    # Keep all basic sections (they should already be clean)
                     **basic_newsletter.get("sections", {}),
-                    # Add enhanced analysis as simple content
-                    "enhanced_analysis": enhanced_section
+                    "enhanced_analysis": enhanced_sections
                 },
-                # ✅ FIX: Simplify enhancements metadata
                 "enhancements": {
-                    "patterns_count": len(pattern_analyses),
-                    "context_count": len(context_analyses.get('articles', [])) + len(context_analyses.get('patterns', [])),
+                    "patterns_included": len(pattern_analyses),
+                    "context_applied": bool(context_analyses),
                     "voice_profile": voiced_content.get("voice_profile", "none"),
-                    "progressive": True
+                    "content_distribution": "smart",
+                    "articles_used": distributed_content["usage_stats"]
                 },
                 "metadata": self._calculate_enhanced_metrics(state)
             }
@@ -80,15 +157,214 @@ class EnhancedNewsletterComposer:
             newsletter_content = self._clean_newsletter_data(newsletter_content)
             
             state["enhanced_newsletter_content"] = newsletter_content
-            
-            logger.info("✅ Enhanced Newsletter Composer: Created progressive newsletter")
+            logger.info("✅ Smart distribution newsletter created")
             return state
             
         except Exception as e:
-            logger.error(f"❌ Progressive newsletter creation failed: {str(e)}")
+            logger.error(f"❌ Smart distribution failed: {str(e)}")
             # Fall back to basic newsletter
             from .newsletter_composer import newsletter_composer
             return await newsletter_composer.create_newsletter(state)
+    
+    async def _distribute_content_smartly(self, summaries: List[Dict], voiced_content: Dict, context: Dict) -> Dict[str, Any]:
+        """Smartly distribute articles across sections to avoid duplication"""
+        try:
+            if not summaries:
+                return {"top_stories": [], "quick_briefs": [], "unused": [], "usage_stats": {}}
+            
+            # Score and prioritize articles
+            scored_articles = await self._score_articles_for_distribution(summaries, context)
+            
+            # Sort by score (descending)
+            scored_articles.sort(key=lambda x: x["score"], reverse=True)
+            
+            # Distribute based on score and content type
+            top_stories = []
+            quick_briefs = []
+            unused = []
+            
+            for article in scored_articles:
+                article_data = article["article"]
+                score = article["score"]
+                content_type = article["content_type"]
+                
+                if score >= 8.0 and len(top_stories) < 4:
+                    # High-score articles go to top stories
+                    top_stories.append(article_data)
+                elif score >= 5.0 and len(quick_briefs) < 6:
+                    # Medium-score articles go to quick briefs
+                    quick_briefs.append(article_data)
+                else:
+                    # Low-score or overflow articles
+                    unused.append(article_data)
+            
+            # Ensure we have enough content
+            if len(top_stories) < 2 and len(quick_briefs) > 2:
+                # Move some from quick briefs to top stories
+                moved = quick_briefs[:2]
+                top_stories.extend(moved)
+                quick_briefs = quick_briefs[2:]
+            
+            return {
+                "top_stories": top_stories,
+                "quick_briefs": quick_briefs, 
+                "unused": unused,
+                "usage_stats": {
+                    "total_articles": len(summaries),
+                    "top_stories_used": len(top_stories),
+                    "quick_briefs_used": len(quick_briefs),
+                    "unused_articles": len(unused),
+                    "distribution_efficiency": (len(top_stories) + len(quick_briefs)) / len(summaries) if summaries else 0
+                }
+            }
+            
+        except Exception as e:
+            logger.error(f"Smart distribution failed: {str(e)}")
+            # Fallback: use first few for top stories, rest for briefs
+            return {
+                "top_stories": summaries[:3],
+                "quick_briefs": summaries[3:6],
+                "unused": summaries[6:],
+                "usage_stats": {"fallback_used": True}
+            }
+    
+    async def _score_articles_for_distribution(self, summaries: List[Dict], context: Dict) -> List[Dict]:
+        """Score articles for smart distribution across sections"""
+        try:
+            scored_articles = []
+            context_map = {ctx['article_id']: ctx for ctx in context.get('articles', [])}
+            
+            for summary in summaries:
+                if not summary or not summary.get("article_title"):
+                    continue
+                    
+                score = 0.0
+                content_type = "standard"
+                
+                # Base score from content quality
+                content = f"{summary.get('article_title', '')} {summary.get('summary', '')}"
+                score += min(10.0, len(content) / 50)  # Longer content gets higher score
+                
+                # Boost for important keywords
+                important_keywords = ['breaking', 'exclusive', 'major', 'significant', 'crisis', 'deal', 'merger']
+                title_lower = summary.get('article_title', '').lower()
+                for keyword in important_keywords:
+                    if keyword in title_lower:
+                        score += 2.0
+                
+                # Boost for context availability
+                if summary.get('article_id') in context_map:
+                    score += 3.0
+                    content_type = "analytical"
+                
+                # Boost for complex topics
+                complex_topics = ['regulation', 'policy', 'analysis', 'strategy', 'economic']
+                if any(topic in content.lower() for topic in complex_topics):
+                    score += 2.0
+                    content_type = "complex"
+                
+                # Penalty for very short content (better for briefs)
+                if len(summary.get('summary', '')) < 100:
+                    score -= 1.0
+                    content_type = "brief"
+                
+                # Penalty for simple/newsy content (better for briefs)
+                simple_indicators = ['update', 'report', 'announce', 'launch', 'release']
+                if any(indicator in content.lower() for indicator in simple_indicators):
+                    score -= 1.0
+                    content_type = "news_update"
+                
+                # Ensure score is within bounds
+                score = max(1.0, min(10.0, score))
+                
+                scored_articles.append({
+                    "article": summary,
+                    "score": score,
+                    "content_type": content_type,
+                    "title": summary.get('article_title', '')
+                })
+            
+            return scored_articles
+            
+        except Exception as e:
+            logger.error(f"Article scoring failed: {str(e)}")
+            # Fallback: simple scoring by content length
+            return [
+                {
+                    "article": summary,
+                    "score": min(10.0, len(summary.get('summary', '')) / 30),
+                    "content_type": "standard",
+                    "title": summary.get('article_title', '')
+                }
+                for summary in summaries if summary
+            ]
+    
+    async def _create_basic_newsletter_with_distribution(self, distributed_content: Dict, state: Dict) -> Dict[str, Any]:
+        """Create basic newsletter using smartly distributed content"""
+        try:
+            from .newsletter_composer import NewsletterComposer
+            basic_composer = NewsletterComposer()
+            
+            # Create mock state with distributed content
+            mock_state = state.copy()
+            mock_state["processed_articles"] = distributed_content["top_stories"] + distributed_content["quick_briefs"]
+            
+            # Let the basic composer work with our distributed content
+            basic_state = await basic_composer.create_newsletter(mock_state)
+            basic_newsletter = basic_state.get("newsletter_content", {})
+            
+            # Override the sections with our smart distribution
+            sections = basic_newsletter.get("sections", {})
+            
+            # Ensure top stories only use our distributed top stories
+            if 'top_stories' in sections:
+                sections['top_stories']['stories'] = [
+                    {
+                        "headline": article.get('article_title', ''),
+                        "summary": article.get('summary', ''),
+                        "original_source": article.get('source', 'Unknown'),
+                        "bias_indicators": article.get('bias_analysis', {}).get('bias_indicators', {})
+                    }
+                    for article in distributed_content["top_stories"][:4]  # Limit to 4 top stories
+                ]
+                sections['top_stories']['total_stories'] = len(sections['top_stories']['stories'])
+            
+            # Ensure quick briefs only use our distributed briefs
+            if 'quick_briefs' in sections:
+                sections['quick_briefs']['briefs'] = [
+                    {
+                        "headline": article.get('article_title', ''),
+                        "brief": self._create_brief_from_summary(article.get('summary', '')),
+                        "source": article.get('source', 'Unknown')
+                    }
+                    for article in distributed_content["quick_briefs"][:6]  # Limit to 6 briefs
+                ]
+                sections['quick_briefs']['total_briefs'] = len(sections['quick_briefs']['briefs'])
+            
+            basic_newsletter["sections"] = sections
+            return basic_newsletter
+            
+        except Exception as e:
+            logger.error(f"Basic newsletter with distribution failed: {str(e)}")
+            from .newsletter_composer import newsletter_composer
+            return await newsletter_composer.create_newsletter(state)
+    
+    def _create_brief_from_summary(self, summary: str) -> str:
+        """Create a brief from a full summary"""
+        if not summary:
+            return "Update available."
+        
+        # Take first sentence or first 100 characters
+        sentences = summary.split('. ')
+        if sentences and len(sentences[0]) > 10:
+            brief = sentences[0] + '.'
+        else:
+            brief = summary[:100].strip()
+        
+        if len(summary) > len(brief):
+            brief += ".."
+        
+        return brief
     
     async def _generate_enhanced_analysis_sections(self, voiced_content: Dict, patterns: List[Dict], context: Dict) -> Dict[str, Any]:
         """Generate all enhanced analysis sections in one collapsible section"""

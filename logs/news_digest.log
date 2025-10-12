@@ -8436,3 +8436,214 @@ AttributeError: 'NoneType' object has no attribute 'get'
 2025-10-11 23:36:10,792 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
 2025-10-11 23:47:23,181 - news_digest - INFO - 🛑 Shutting down News Digest API
 2025-10-11 23:47:23,183 - news_digest - INFO - [OK] Cache manager closed
+2025-10-12 09:42:56,364 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-12 09:42:57,642 - news_digest - INFO - 🕸️ Building Enhanced LangGraph workflow
+2025-10-12 09:42:57,642 - news_digest - INFO - ✅ Enhanced LangGraph workflow built successfully
+2025-10-12 09:42:57,706 - news_digest - INFO - [START] Starting News Digest API
+2025-10-12 09:42:57,706 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-12 09:42:57,706 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-12 09:42:57,706 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-12 09:43:50,427 - news_digest - INFO - Received enhanced digest request for categories: ['health']
+2025-10-12 09:43:50,429 - news_digest - INFO - 🚀 Starting Enhanced LangGraph workflow...
+2025-10-12 09:43:50,429 - news_digest - INFO - [START] Starting enhanced news digest workflow
+2025-10-12 09:43:50,593 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-12 09:43:50,593 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-12 09:43:50,612 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-12 09:43:50,612 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-12 09:43:53,296 - news_digest - INFO - [FETCH] RSS: Fetched 5 articles from https://rss.nytimes.com/services/xml/rss/nyt/Health.xml
+2025-10-12 09:43:54,710 - news_digest - INFO - [FETCH] NewsAPI: Fetched 4 articles for health
+2025-10-12 09:43:54,822 - news_digest - INFO - [METRICS] Category prioritization: 7 primary, 0 secondary -> 7 final
+2025-10-12 09:43:54,894 - news_digest - INFO - [CACHE] Cached articles for categories: ['health']
+2025-10-12 09:43:54,894 - news_digest - INFO - [OK] News Collector: Collected 7 articles (7 primary)
+2025-10-12 09:43:54,910 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-12 09:43:54,915 - news_digest - INFO - [OK] Orchestrator: Collection validated - 7 articles
+2025-10-12 09:43:54,941 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-12 09:43:54,952 - news_digest - INFO - [OK] Processed article with URL: https://slashdot.org/firehose.pl?op=view&amp;id=17...
+2025-10-12 09:43:54,954 - news_digest - INFO - [OK] Processed article with URL: https://www.americanthinker.com/blog/2025/10/did_h...
+2025-10-12 09:43:54,954 - news_digest - INFO - [OK] Processed article with URL: https://www.americanthinker.com/articles/2025/10/t...
+2025-10-12 09:43:54,954 - news_digest - INFO - [OK] Processed article with URL: https://economictimes.indiatimes.com/markets/stock...
+2025-10-12 09:43:54,959 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/11/health/cdc-layo...
+2025-10-12 09:43:54,968 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/10/health/trump-dr...
+2025-10-12 09:43:54,968 - news_digest - INFO - [OK] Processed article with URL: https://www.nytimes.com/2025/10/11/us/politics/tru...
+2025-10-12 09:43:54,968 - news_digest - INFO - [OK] News Collector: Processed 7 articles
+2025-10-12 09:43:54,980 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-12 09:43:54,987 - news_digest - INFO - [OK] Orchestrator: Routing 7 articles to summarizer
+2025-10-12 09:43:54,987 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-12 09:43:55,044 - news_digest - INFO - [CACHE] Using 2 cached summaries, generating 7 new ones
+2025-10-12 09:43:57,259 - news_digest - INFO - [OK] Generated summary with URL: https://slashdot.org/firehose.pl?op=view&amp;id=17...
+2025-10-12 09:43:58,136 - news_digest - INFO - [OK] Generated summary with URL: https://www.americanthinker.com/blog/2025/10/did_h...
+2025-10-12 09:43:59,400 - news_digest - INFO - [OK] Generated summary with URL: https://www.americanthinker.com/articles/2025/10/t...
+2025-10-12 09:44:00,633 - news_digest - INFO - [OK] Generated summary with URL: https://economictimes.indiatimes.com/markets/stock...
+2025-10-12 09:44:01,652 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/11/health/cdc-layo...
+2025-10-12 09:44:03,000 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/10/health/trump-dr...
+2025-10-12 09:44:03,793 - news_digest - INFO - [OK] Generated summary with URL: https://www.nytimes.com/2025/10/11/us/politics/tru...
+2025-10-12 09:44:03,793 - news_digest - INFO - [BATCH] Generated 7 summaries, 0 errors
+2025-10-12 09:44:04,129 - news_digest - INFO - [CACHE] Cached 7 summaries
+2025-10-12 09:44:04,129 - news_digest - INFO - [FILTER] Valid summaries: 2 cached + 7 new = 9 total
+2025-10-12 09:44:04,129 - news_digest - INFO - [OK] Summarizer: Generated 9 summaries (2 cached, 7 new)
+2025-10-12 09:44:04,137 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-12 09:44:04,137 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 9 summaries
+2025-10-12 09:44:04,154 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-12 09:44:04,156 - news_digest - INFO - [TARGET] Priority Analysis: 2 high, 2 medium, 5 low
+2025-10-12 09:44:04,156 - news_digest - INFO - [OK] Orchestrator: Routing 9 summaries to Bias Analyst
+2025-10-12 09:44:04,156 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-12 09:44:04,156 - news_digest - INFO - [METRICS] Using orchestrator priority: 4 articles
+2025-10-12 09:44:04,216 - news_digest - INFO - [CACHE] Using 1 cached analyses, generating 4 new ones
+2025-10-12 09:44:41,198 - news_digest - INFO - [CACHE] Cached 4 bias analyses
+2025-10-12 09:44:41,198 - news_digest - INFO - [OK] Bias Analyst: Generated 5 analyses (1 cached, 4 new)
+2025-10-12 09:44:41,204 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-12 09:44:41,204 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 5 analyses
+2025-10-12 09:44:41,213 - news_digest - INFO - 🔍 Pattern Analyst: Starting pattern analysis
+2025-10-12 09:44:54,289 - news_digest - INFO - ✅ Pattern Analyst: Found 5 patterns across 9 articles
+2025-10-12 09:44:54,295 - news_digest - INFO - 🔍 Orchestrator: Validating pattern analysis results
+2025-10-12 09:44:54,295 - news_digest - INFO - ✅ Orchestrator: Pattern analysis validated - 5 patterns
+2025-10-12 09:44:54,304 - news_digest - INFO - 📚 Context Interpreter: Adding context
+2025-10-12 09:46:01,691 - news_digest - INFO - ✅ Context Interpreter: Added context to 5 articles and 3 patterns
+2025-10-12 09:46:01,702 - news_digest - INFO - 🔍 Orchestrator: Validating context interpretation results
+2025-10-12 09:46:01,703 - news_digest - INFO - ✅ Orchestrator: Context interpretation validated - 8 contexts
+2025-10-12 09:46:01,707 - news_digest - INFO - 🎭 Voice Agent: Applying editorial voice
+2025-10-12 09:47:50,724 - news_digest - INFO - ✅ Voice Agent: Applied 'informed_analyst' voice to all content
+2025-10-12 09:47:50,724 - news_digest - INFO - 🔍 Orchestrator: Validating voice application results
+2025-10-12 09:47:50,724 - news_digest - INFO - ✅ Orchestrator: Voice application validated - 18 items voiced
+2025-10-12 09:47:50,742 - news_digest - INFO - 🔄 Orchestrator: Routing to Enhanced Newsletter Composer
+2025-10-12 09:47:50,742 - news_digest - INFO - ✅ Orchestrator: Successfully routed to newsletter composition
+2025-10-12 09:47:50,753 - news_digest - INFO - 🎨 Enhanced Newsletter Composer: Creating progressive newsletter
+2025-10-12 09:47:50,753 - news_digest - INFO - 🎨 Newsletter Composer: Creating newsletter
+2025-10-12 09:47:50,754 - news_digest - INFO - 📋 Processing 9 valid summaries with URLs out of 9 total
+2025-10-12 09:47:50,754 - news_digest - INFO - 🔍 Created 1 clusters with 6 total articles
+2025-10-12 09:48:05,780 - news_digest - WARNING - Story summary generation failed: 'NoneType' object has no attribute 'get'
+2025-10-12 09:48:25,129 - news_digest - INFO - ✅ Newsletter Composer: Created newsletter for categories ['health']
+2025-10-12 09:48:26,208 - news_digest - INFO - ✅ Enhanced Newsletter Composer: Created progressive newsletter
+2025-10-12 09:48:26,214 - news_digest - INFO - 🎉 Orchestrator: Finalizing workflow
+2025-10-12 09:48:26,218 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251012_094350_newsletter.json
+2025-10-12 09:48:26,219 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-12 09:48:26,219 - news_digest - WARNING - HTML export failed (non-critical): unhashable type: 'dict'
+2025-10-12 09:48:26,223 - news_digest - INFO - 📄 Exported newsletter Markdown: digest_20251012_094350_newsletter.md
+2025-10-12 09:48:26,223 - news_digest - INFO - 🎉 Orchestrator: Workflow completed - Quality: 0.87
+2025-10-12 09:48:26,226 - news_digest - INFO - [PROCESS] Added digest_id to final state: digest_20251012_094350
+2025-10-12 09:48:26,234 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251012_094350_newsletter.json
+2025-10-12 09:48:26,238 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-12 09:48:26,238 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-12 09:48:26,238 - news_digest - INFO - [SUCCESS] Enhanced news digest workflow completed successfully
+2025-10-12 09:48:26,316 - news_digest - INFO - [CACHE] Stored clean digest result: digest_20251012_094350
+2025-10-12 09:48:26,316 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251012_094350_newsletter.json
+2025-10-12 09:48:26,316 - news_digest - ERROR - HTML export failed: unhashable type: 'dict'
+2025-10-12 09:48:26,316 - news_digest - ERROR - Newsletter export failed: unhashable type: 'dict'
+2025-10-12 10:01:22,047 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-12 10:01:22,056 - news_digest - INFO - [OK] Cache manager closed
+2025-10-12 10:01:25,629 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-12 10:01:26,094 - news_digest - INFO - 🕸️ Building Enhanced LangGraph workflow
+2025-10-12 10:01:26,098 - news_digest - INFO - ✅ Enhanced LangGraph workflow built successfully
+2025-10-12 10:01:26,132 - news_digest - INFO - [START] Starting News Digest API
+2025-10-12 10:01:26,132 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-12 10:01:26,134 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-12 10:01:26,136 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-12 10:01:53,380 - news_digest - INFO - Received enhanced digest request for categories: ['technology']
+2025-10-12 10:01:53,380 - news_digest - INFO - 🚀 Starting Enhanced LangGraph workflow...
+2025-10-12 10:01:53,380 - news_digest - INFO - [START] Starting enhanced news digest workflow
+2025-10-12 10:01:53,431 - news_digest - INFO - [TARGET] Orchestrator: Initializing workflow
+2025-10-12 10:01:53,431 - news_digest - INFO - [OK] Orchestrator: Workflow initialized successfully
+2025-10-12 10:01:53,435 - news_digest - INFO - [RETRY] Orchestrator: Routing to News Collector
+2025-10-12 10:01:53,437 - news_digest - INFO - [OK] Orchestrator: Successfully routed to News Collector
+2025-10-12 10:01:53,958 - news_digest - INFO - [FETCH] RSS: Fetched 5 articles from https://feeds.arstechnica.com/arstechnica/index
+2025-10-12 10:01:54,172 - news_digest - INFO - [FETCH] RSS: Fetched 5 articles from https://techcrunch.com/feed/
+2025-10-12 10:01:56,467 - news_digest - INFO - [FETCH] RSS: Fetched 5 articles from https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml
+2025-10-12 10:01:57,075 - news_digest - INFO - [FETCH] NewsAPI: Fetched 9 articles for technology
+2025-10-12 10:01:57,191 - news_digest - INFO - [METRICS] Category prioritization: 12 primary, 0 secondary -> 11 final
+2025-10-12 10:01:57,240 - news_digest - INFO - [CACHE] Cached articles for categories: ['technology']
+2025-10-12 10:01:57,240 - news_digest - INFO - [OK] News Collector: Collected 11 articles (11 primary)
+2025-10-12 10:01:57,246 - news_digest - INFO - [VALIDATE] Orchestrator: Validating collection results
+2025-10-12 10:01:57,246 - news_digest - INFO - [OK] Orchestrator: Collection validated - 11 articles
+2025-10-12 10:01:57,253 - news_digest - INFO - [PROCESS] News Collector: Processing articles
+2025-10-12 10:01:57,262 - news_digest - INFO - [OK] Processed article with URL: https://indianexpress.com/article/education/ai-in-...
+2025-10-12 10:01:57,262 - news_digest - INFO - [OK] Processed article with URL: http://technode.com/2025/10/11/didi-autonomous-dri...
+2025-10-12 10:01:57,262 - news_digest - WARNING - Article complex but keeping: Richard Curran: Get ready for the big bang – it’s no longer a matter of if, but when markets melt
+2025-10-12 10:01:57,266 - news_digest - INFO - [OK] Processed article with URL: https://www.independent.ie/opinion/comment/richard...
+2025-10-12 10:01:57,266 - news_digest - INFO - [OK] Processed article with URL: https://www.thehindubusinessline.com/economy/agri-...
+2025-10-12 10:01:57,266 - news_digest - INFO - [OK] Processed article with URL: https://www.independent.ie/business/technology/adr...
+2025-10-12 10:01:57,266 - news_digest - INFO - [OK] Processed article with URL: https://www.independent.ie/entertainment/books/boo...
+2025-10-12 10:01:57,266 - news_digest - INFO - [OK] Processed article with URL: https://www.independent.ie/news/why-young-people-a...
+2025-10-12 10:01:57,266 - news_digest - INFO - [OK] Processed article with URL: https://www.independent.ie/business/money/how-to-k...
+2025-10-12 10:01:57,266 - news_digest - INFO - [OK] Processed article with URL: https://economictimes.indiatimes.com/markets/stock...
+2025-10-12 10:01:57,266 - news_digest - INFO - [OK] Processed article with URL: https://arstechnica.com/culture/2025/10/why-doesnt...
+2025-10-12 10:01:57,266 - news_digest - INFO - [OK] Processed article with URL: https://arstechnica.com/security/2025/10/apple-ups...
+2025-10-12 10:01:57,266 - news_digest - INFO - [OK] News Collector: Processed 11 articles
+2025-10-12 10:01:57,281 - news_digest - INFO - [RETRY] Orchestrator: Routing to Summarizer
+2025-10-12 10:01:57,281 - news_digest - INFO - [OK] Orchestrator: Routing 11 articles to summarizer
+2025-10-12 10:01:57,281 - news_digest - INFO - [SUMMARY] Summarizer: Starting article summarization
+2025-10-12 10:01:57,323 - news_digest - INFO - [CACHE] Using 2 cached summaries, generating 11 new ones
+2025-10-12 10:01:59,207 - news_digest - INFO - [OK] Generated summary with URL: https://indianexpress.com/article/education/ai-in-...
+2025-10-12 10:02:00,087 - news_digest - INFO - [OK] Generated summary with URL: http://technode.com/2025/10/11/didi-autonomous-dri...
+2025-10-12 10:02:01,032 - news_digest - INFO - [OK] Generated summary with URL: https://www.independent.ie/opinion/comment/richard...
+2025-10-12 10:02:02,374 - news_digest - INFO - [OK] Generated summary with URL: https://www.thehindubusinessline.com/economy/agri-...
+2025-10-12 10:02:03,513 - news_digest - INFO - [OK] Generated summary with URL: https://www.independent.ie/business/technology/adr...
+2025-10-12 10:02:05,241 - news_digest - INFO - [OK] Generated summary with URL: https://www.independent.ie/entertainment/books/boo...
+2025-10-12 10:02:06,479 - news_digest - INFO - [OK] Generated summary with URL: https://www.independent.ie/news/why-young-people-a...
+2025-10-12 10:02:07,294 - news_digest - INFO - [OK] Generated summary with URL: https://www.independent.ie/business/money/how-to-k...
+2025-10-12 10:02:08,731 - news_digest - INFO - [OK] Generated summary with URL: https://economictimes.indiatimes.com/markets/stock...
+2025-10-12 10:02:10,370 - news_digest - INFO - [OK] Generated summary with URL: https://arstechnica.com/culture/2025/10/why-doesnt...
+2025-10-12 10:02:12,462 - news_digest - INFO - [OK] Generated summary with URL: https://arstechnica.com/security/2025/10/apple-ups...
+2025-10-12 10:02:12,462 - news_digest - INFO - [BATCH] Generated 11 summaries, 0 errors
+2025-10-12 10:02:12,916 - news_digest - INFO - [CACHE] Cached 11 summaries
+2025-10-12 10:02:12,916 - news_digest - INFO - [FILTER] Valid summaries: 2 cached + 11 new = 13 total
+2025-10-12 10:02:12,916 - news_digest - INFO - [OK] Summarizer: Generated 13 summaries (2 cached, 11 new)
+2025-10-12 10:02:12,916 - news_digest - INFO - [VALIDATE] Orchestrator: Validating summarization results
+2025-10-12 10:02:12,916 - news_digest - INFO - [OK] Orchestrator: Summarization validated - 13 summaries
+2025-10-12 10:02:12,933 - news_digest - INFO - [RETRY] Orchestrator: Routing to Bias Analyst
+2025-10-12 10:02:12,934 - news_digest - INFO - [TARGET] Priority Analysis: 7 high, 3 medium, 3 low
+2025-10-12 10:02:12,934 - news_digest - INFO - [OK] Orchestrator: Routing 13 summaries to Bias Analyst
+2025-10-12 10:02:12,935 - news_digest - INFO - [BIAS] Bias Analyst: Starting bias analysis
+2025-10-12 10:02:12,935 - news_digest - INFO - [METRICS] Using orchestrator priority: 10 articles
+2025-10-12 10:02:13,053 - news_digest - INFO - [CACHE] Using 0 cached analyses, generating 10 new ones
+2025-10-12 10:04:09,955 - news_digest - INFO - [CACHE] Cached 10 bias analyses
+2025-10-12 10:04:09,955 - news_digest - INFO - [OK] Bias Analyst: Generated 10 analyses (0 cached, 10 new)
+2025-10-12 10:04:09,955 - news_digest - INFO - [VALIDATE] Orchestrator: Validating bias analysis results
+2025-10-12 10:04:09,955 - news_digest - INFO - [OK] Orchestrator: Bias analysis validated - 10 analyses
+2025-10-12 10:04:09,973 - news_digest - INFO - 🔍 Pattern Analyst: Starting pattern analysis
+2025-10-12 10:04:21,693 - news_digest - INFO - ✅ Pattern Analyst: Found 5 patterns across 13 articles
+2025-10-12 10:04:21,696 - news_digest - INFO - 🔍 Orchestrator: Validating pattern analysis results
+2025-10-12 10:04:21,696 - news_digest - INFO - ✅ Orchestrator: Pattern analysis validated - 5 patterns
+2025-10-12 10:04:21,704 - news_digest - INFO - 📚 Context Interpreter: Adding context
+2025-10-12 10:05:23,605 - news_digest - INFO - ✅ Context Interpreter: Added context to 5 articles and 3 patterns
+2025-10-12 10:05:23,610 - news_digest - INFO - 🔍 Orchestrator: Validating context interpretation results
+2025-10-12 10:05:23,610 - news_digest - INFO - ✅ Orchestrator: Context interpretation validated - 8 contexts
+2025-10-12 10:05:23,616 - news_digest - INFO - 🎭 Voice Agent: Applying editorial voice
+2025-10-12 10:07:20,550 - news_digest - INFO - ✅ Voice Agent: Applied 'informed_analyst' voice to all content
+2025-10-12 10:07:20,562 - news_digest - INFO - 🔍 Orchestrator: Validating voice application results
+2025-10-12 10:07:20,564 - news_digest - INFO - ✅ Orchestrator: Voice application validated - 18 items voiced
+2025-10-12 10:07:20,565 - news_digest - INFO - 🔄 Orchestrator: Routing to Enhanced Newsletter Composer
+2025-10-12 10:07:20,572 - news_digest - INFO - ✅ Orchestrator: Successfully routed to newsletter composition
+2025-10-12 10:07:20,578 - news_digest - INFO - 🎨 Enhanced Newsletter Composer: Creating smart-distributed newsletter
+2025-10-12 10:07:20,585 - news_digest - ERROR - Basic newsletter with distribution failed: cannot import name 'NewsletterComposer' from 'app.agents.newsletter_composer' (C:\Users\sharo\Desktop\brp-pls\news-summarizer-multiAgent\app\agents\newsletter_composer.py)
+2025-10-12 10:07:20,586 - news_digest - INFO - 🎨 Newsletter Composer: Creating newsletter
+2025-10-12 10:07:20,586 - news_digest - INFO - 📋 Processing 13 valid summaries with URLs out of 13 total
+2025-10-12 10:07:20,587 - news_digest - INFO - 🔍 Created 1 clusters with 11 total articles
+2025-10-12 10:08:02,577 - news_digest - INFO - ✅ Newsletter Composer: Created newsletter for categories ['technology']
+2025-10-12 10:08:03,703 - news_digest - INFO - ✅ Smart distribution newsletter created
+2025-10-12 10:08:03,712 - news_digest - INFO - 🎉 Orchestrator: Finalizing workflow
+2025-10-12 10:08:03,718 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251012_100153_newsletter.json
+2025-10-12 10:08:03,722 - news_digest - INFO - 📄 Exported newsletter HTML: digest_20251012_100153_newsletter.html
+2025-10-12 10:08:03,724 - news_digest - INFO - 📄 Exported newsletter Markdown: digest_20251012_100153_newsletter.md
+2025-10-12 10:08:03,726 - news_digest - INFO - 🎉 Orchestrator: Workflow completed - Quality: 0.80
+2025-10-12 10:08:03,731 - news_digest - INFO - [PROCESS] Added digest_id to final state: digest_20251012_100153
+2025-10-12 10:08:03,736 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251012_100153_newsletter.json
+2025-10-12 10:08:03,746 - news_digest - INFO - 📄 Exported newsletter HTML: digest_20251012_100153_newsletter.html
+2025-10-12 10:08:03,751 - news_digest - INFO - 📄 Exported newsletter Markdown: digest_20251012_100153_newsletter.md
+2025-10-12 10:08:03,754 - news_digest - INFO - 📄 Newsletter exported to files for digest_20251012_100153
+2025-10-12 10:08:03,754 - news_digest - INFO - [SUCCESS] Enhanced news digest workflow completed successfully
+2025-10-12 10:08:03,820 - news_digest - INFO - [CACHE] Stored clean digest result: digest_20251012_100153
+2025-10-12 10:08:03,820 - news_digest - INFO - 📄 Exported newsletter JSON: digest_20251012_100153_newsletter.json
+2025-10-12 10:08:03,829 - news_digest - INFO - 📄 Exported newsletter HTML: digest_20251012_100153_newsletter.html
+2025-10-12 10:08:03,831 - news_digest - INFO - 📄 Exported newsletter Markdown: digest_20251012_100153_newsletter.md
+2025-10-12 10:08:03,831 - news_digest - INFO - 📄 Newsletter exported to files: digest_20251012_100153
+2025-10-12 14:21:26,662 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-12 14:21:26,694 - news_digest - INFO - [OK] Cache manager closed
+2025-10-12 14:21:49,773 - news_digest - INFO - Logging initialized with level: INFO
+2025-10-12 14:21:52,425 - news_digest - INFO - 🕸️ Building Enhanced LangGraph workflow
+2025-10-12 14:21:52,441 - news_digest - INFO - ✅ Enhanced LangGraph workflow built successfully
+2025-10-12 14:21:52,544 - news_digest - INFO - [START] Starting News Digest API
+2025-10-12 14:21:52,544 - news_digest - INFO - [OK] Configuration validated successfully
+2025-10-12 14:21:52,544 - news_digest - INFO - [OK] Cache manager initialized successfully
+2025-10-12 14:21:52,544 - news_digest - INFO - [OK] Cache initialized successfully
+2025-10-12 14:24:04,779 - news_digest - INFO - 🛑 Shutting down News Digest API
+2025-10-12 14:24:04,780 - news_digest - INFO - [OK] Cache manager closed

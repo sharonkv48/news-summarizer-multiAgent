@@ -4,20 +4,20 @@
   "value": {
     "article_id": "acca2cfd9d5f790b",
     "article_title": "Why doesn\u2019t Cards Against Humanity print its game in the US? It\u2019s complicated.",
-    "summary": "Cards Against Humanity (CAH) released a special edition called \"Cards Against Humanity Explains the Joke\" to avoid import tariffs by categorizing it as \"informational material\" rather than a game. The profits from this project will be donated to the American Library Association. Despite concerns about tariffs, CAH faces challenges in printing the game in the US due to the complexity of modern board games that involve various components like miniatures, custom pieces, and specialized materials. While many US designers prefer local manufacturing, the intricate nature of these games often requires expertise only found in China or central Europe.",
-    "summary_length": 650,
+    "summary": "Cards Against Humanity (CAH) released a new edition called \"Cards Against Humanity Explains the Joke\" to avoid import tariffs by categorizing it as \"informational material\" rather than a game. The profits from this project will be donated to the American Library Association to combat censorship. Despite concerns about tariffs, CAH faces challenges in producing its game in the US due to the complexity of modern board games, which often require various components that only manufacturers in China or central Europe can provide. Many US-based designers prefer local manufacturing but find it impractical for intricate games with diverse components.",
+    "summary_length": 649,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-11T23:29:25.561548",
+    "generated_at": "2025-10-12T14:25:32.609338",
     "source_url": "https://arstechnica.com/culture/2025/10/why-doesnt-cards-against-humanity-print-its-game-in-the-us-its-complicated/",
     "original_source": "Feeds",
     "content_analysis": {
       "original_length": 1550,
-      "compression_ratio": 0.41935483870967744
+      "compression_ratio": 0.41870967741935483
     },
     "content_hash": "08ed0e33e98b047047297874b3fe54dc"
   },
-  "created_at": "2025-10-11T23:29:27.581675",
-  "expires_at": "2025-10-12T23:29:27.581675",
+  "created_at": "2025-10-12T14:25:35.093773",
+  "expires_at": "2025-10-13T14:25:35.093773",
   "ttl_hours": 24
 }

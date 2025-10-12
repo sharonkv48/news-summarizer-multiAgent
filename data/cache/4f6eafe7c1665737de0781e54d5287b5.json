@@ -4,20 +4,20 @@
   "value": {
     "article_id": "acca2cfd9d5f790b",
     "article_title": "Why doesn\u2019t Cards Against Humanity print its game in the US? It\u2019s complicated.",
-    "analysis_text": "1. **Political Leaning Assessment:**\n   - **Assessment:** Center\n   - **Confidence Level:** Medium\n   - **Rationale:** The content primarily focuses on the logistical and economic reasons behind the manufacturing decisions of Cards Against Humanity, without delving into overtly political arguments. The mention of combating censorship through donations to the American Library Association hints at a value often upheld by more liberal perspectives, but this is a minor aspect of the overall content.\n\n2. **Sentiment Analysis:**\n   - **Assessment:** Neutral\n   - **Examples:** The article presents factual information about the game's manufacturing and the reasons behind its categorization for tariff purposes. It does not use emotionally charged language or express overt opinions, maintaining a neutral and informative tone throughout.\n\n3. **Factuality Score and Evidence Quality Assessment:**\n   - **Assessment:** Medium\n   - **Rationale:** The article provides specific reasons for why Cards Against Humanity is not manufactured in the US, citing the complexity of modern board games and the need for specialized components. However, it lacks direct sources or quotes from company representatives that could strengthen the claims. The mention of donating profits to combat censorship is a verifiable fact, assuming the American Library Association's involvement is accurate.\n\n4. **Specific Bias Indicators Found in the Text:**\n   - **Indicators:** None significant\n   - **Explanation:** The article does not exhibit strong bias indicators such as emotional language, one-sided presentation, or selective reporting. It provides a straightforward explanation of the manufacturing choices and their rationale.\n\n5. **Overall Objectivity Assessment:**\n   - **Assessment:** High\n   - **Rationale:** The content maintains an objective stance by focusing on the logistical aspects of game manufacturing and the strategic categorization for tariff avoidance. It avoids taking a subjective or biased approach, instead offering a clear explanation of the situation based on the game's production and market strategy.\n\nIn summary, the article is centered, neutral, and moderately factual, with a high level of objectivity and no significant bias indicators. It provides an informative overview without pushing a particular political or emotional agenda.",
+    "analysis_text": "1. **Political Leaning Assessment**: \n   - **Assessment**: Center\n   - **Confidence Level**: Medium\n   - **Rationale**: The content primarily focuses on the logistical and economic aspects of manufacturing a game, which does not inherently lean towards any specific political ideology. The mention of combating censorship through donations to the American Library Association could suggest a slight liberal perspective, as censorship issues are often more prominently addressed by the left. However, this is a minor aspect of the overall content.\n\n2. **Sentiment Analysis**:\n   - **Assessment**: Neutral\n   - **Examples**: The article discusses the reasons behind the manufacturing decisions of Cards Against Humanity, mentioning both the challenges and the strategic categorization to avoid tariffs. The tone is informative and does not convey strong emotions or opinions, focusing instead on explaining the situation.\n\n3. **Factuality Score and Evidence Quality Assessment**:\n   - **Assessment**: Medium\n   - **Rationale**: The article provides specific reasons for why Cards Against Humanity does not print its game in the US, such as the complexity of the game components and the limitations of US manufacturers. However, it does not cite specific sources for these claims, nor does it provide detailed evidence about the import tariffs and the categorization as \"informational material.\"\n\n4. **Specific Bias Indicators Found in the Text**:\n   - **Indicators**: None\n   - **Explanation**: The article does not use emotional or loaded language, nor does it present information in a one-sided manner. There is no selective reporting or omission of key facts that would suggest a biased perspective. The framing is neutral, aiming to explain rather than persuade.\n\n5. **Overall Objectivity Assessment**:\n   - **Assessment**: High\n   - **Rationale**: The content maintains a factual and explanatory tone throughout, with no apparent bias or manipulation of information. It aims to inform the reader about the manufacturing challenges faced by Cards Against Humanity and the reasons behind their decisions, without pushing a particular agenda or perspective.\n\nIn conclusion, the news content is centered, neutral in sentiment, and moderately factual, with a high level of objectivity and no significant bias indicators.",
     "priority": "medium",
     "model_used": "gpt-4",
-    "analyzed_at": "2025-10-11T23:30:40.167858",
-    "political_leaning": "center",
-    "sentiment": "mixed",
-    "factuality_score": 0.9,
+    "analyzed_at": "2025-10-12T14:29:25.157275",
+    "political_leaning": "left",
+    "sentiment": "negative",
+    "factuality_score": 0.8,
     "bias_confidence": "high",
     "bias_indicators": [],
     "key_findings": [],
     "analysis_quality": "medium",
-    "content_hash": "d43aabeb1d2743c2269e3cc5fc5ceb3e"
+    "content_hash": "528cb0b167793973a1ae06076ad3b09a"
   },
-  "created_at": "2025-10-11T23:31:22.396730",
-  "expires_at": "2025-10-13T23:31:22.396730",
+  "created_at": "2025-10-12T14:29:25.701626",
+  "expires_at": "2025-10-14T14:29:25.701626",
   "ttl_hours": 48
 }

@@ -1,0 +1,23 @@
+{
+  "key": "summary_763e8cbb016911cc",
+  "category": "summaries",
+  "value": {
+    "article_id": "763e8cbb016911cc",
+    "article_title": "Trump Administration Is Bringing Back Scores of C.D.C. Experts Fired in Error",
+    "summary": "The Trump administration is rehiring many experts from the Centers for Disease Control and Prevention (CDC) who were previously fired by mistake. This move aims to correct errors made during a restructuring process. The CDC, based in Atlanta, is bringing back these experts to ensure the agency's effectiveness in addressing public health challenges.",
+    "summary_length": 350,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-12T09:44:01.652554",
+    "source_url": "https://www.nytimes.com/2025/10/11/health/cdc-layoffs-measles.html",
+    "original_source": "Rss",
+    "content_analysis": {
+      "original_length": 71,
+      "compression_ratio": 4.929577464788732
+    },
+    "content_hash": "2983aa491dffa49c90f7d154ebf5e03a"
+  },
+  "created_at": "2025-10-12T09:44:03.974644",
+  "expires_at": "2025-10-13T09:44:03.974644",
+  "ttl_hours": 24
+}

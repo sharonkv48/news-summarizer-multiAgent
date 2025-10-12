@@ -1,0 +1,23 @@
+{
+  "key": "summary_2a30eebcab4fa305",
+  "category": "summaries",
+  "value": {
+    "article_id": "2a30eebcab4fa305",
+    "article_title": "How to keep your home warm and save on bills as winter starts to bite",
+    "summary": "As winter approaches, taking steps like improving insulation and upgrading technology in your home can help reduce heating bills. The recent budget did not offer much relief for struggling households in terms of energy costs. By making these adjustments, homeowners can stay warm while saving money during the colder months.",
+    "summary_length": 324,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-12T14:25:30.157587",
+    "source_url": "https://www.independent.ie/business/money/how-to-keep-your-home-warm-and-save-on-bills-as-winter-starts-to-bite/a280951991.html",
+    "original_source": "Independent.ie",
+    "content_analysis": {
+      "original_length": 212,
+      "compression_ratio": 1.528301886792453
+    },
+    "content_hash": "7bf4ef0458270834209acc49e51adeba"
+  },
+  "created_at": "2025-10-12T14:25:35.035749",
+  "expires_at": "2025-10-13T14:25:35.035749",
+  "ttl_hours": 24
+}

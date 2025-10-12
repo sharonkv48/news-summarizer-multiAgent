@@ -1,0 +1,23 @@
+{
+  "key": "summary_dcc23c867097467d",
+  "category": "summaries",
+  "value": {
+    "article_id": "dcc23c867097467d",
+    "article_title": "Didi Autonomous Driving Raises RMB 2 Billion in Series D Funding",
+    "summary": "Didi Autonomous Driving, a self-driving division of Chinese ride-hailing company Didi, secured RMB 2 billion (US$275 million) in Series D funding on October 11. The investment round will support the development and expansion of Didi's autonomous driving technology.",
+    "summary_length": 265,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-12T14:25:22.785138",
+    "source_url": "http://technode.com/2025/10/11/didi-autonomous-driving-raises-rmb-2-billion-in-series-d-funding/",
+    "original_source": "TechNode",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.244131455399061
+    },
+    "content_hash": "8febc8ac2fa322d6758096ddeb2af507"
+  },
+  "created_at": "2025-10-12T14:25:34.819785",
+  "expires_at": "2025-10-13T14:25:34.819785",
+  "ttl_hours": 24
+}

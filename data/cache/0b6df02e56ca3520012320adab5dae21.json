@@ -1,0 +1,23 @@
+{
+  "key": "summary_eee51a5bef9707c8",
+  "category": "summaries",
+  "value": {
+    "article_id": "eee51a5bef9707c8",
+    "article_title": "Trump remains in 'exceptional health,' doctor says after president's check-up at Walter Reed - ABC News - Breaking News, Latest News and Videos",
+    "summary": "President Trump received a check-up at Walter Reed National Military Medical Center, where his doctor reported that he remains in \"exceptional health.\" The president's health assessment included a physical examination and laboratory tests. The doctor's statement comes amid ongoing speculation about the president's health and fitness for office. The results of the check-up indicate that President Trump is in good health.",
+    "summary_length": 423,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-12T09:43:57.259173",
+    "source_url": "https://slashdot.org/firehose.pl?op=view&amp;id=179751078",
+    "original_source": "Slashdot.org",
+    "content_analysis": {
+      "original_length": 116,
+      "compression_ratio": 3.646551724137931
+    },
+    "content_hash": "4596a2aa3c764e224b0fc36310391a2c"
+  },
+  "created_at": "2025-10-12T09:44:03.793696",
+  "expires_at": "2025-10-13T09:44:03.793696",
+  "ttl_hours": 24
+}

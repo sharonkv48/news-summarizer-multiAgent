@@ -42,46 +42,60 @@ class NewsletterComposerAgent:
         }
     
     async def create_newsletter(self, state: Dict[str, Any]) -> Dict[str, Any]:
-        """Main method to create the final newsletter"""
+        """Create newsletter with deduplicated content"""
         try:
-            logger.info("🎨 Newsletter Composer: Creating newsletter")
+            logger.info("🎨 Newsletter Composer: Creating deduplicated newsletter")
             
             summaries = state.get("summaries", [])
             bias_analyses = state.get("bias_analyses", [])
             user_preferences = state.get("user_preferences", {})
-            categories = state.get("categories", ["general"])  # Get the actual categories
+            categories = state.get("categories", ["general"])
             
-            # Filter valid summaries
-            valid_summaries = [s for s in summaries if s is not None and isinstance(s, dict)]
-            
-            if not valid_summaries:
-                logger.warning("⚠️ No valid summaries available for newsletter creation")
+            if not summaries:
+                logger.warning("⚠️ No summaries available for newsletter creation")
                 state["newsletter_content"] = self._create_empty_newsletter()
                 return state
             
-            # Determine newsletter template
-            template_name = user_preferences.get("newsletter_template", "balanced")
-            template = self.newsletter_templates.get(template_name, self.newsletter_templates["balanced"])
-            
-            # Cluster articles by topic and perspective - PRESERVE URLS
+            # Cluster articles by topic and perspective
             clusters = await self._cluster_articles(summaries, bias_analyses)
             
-            # Generate newsletter sections - PASS CATEGORIES to analysis
-            newsletter_sections = await self._generate_newsletter_sections(clusters, template, user_preferences, categories)
+            # Generate sections with deduplication
+            header_section = await self._generate_header_section(clusters, user_preferences, categories)
+            top_stories_section = await self._generate_top_stories_section(clusters)
+            
+            # Get used article IDs from top stories to avoid repetition
+            used_article_ids = set(top_stories_section.get("used_article_ids", []))
+            
+            quick_briefs_section = await self._generate_quick_briefs_section(clusters, used_article_ids)
+            analysis_section = await self._generate_comprehensive_analysis(clusters, categories)
             
             # Create final newsletter structure
             newsletter_content = {
-                "template": template_name,
-                "title": await self._generate_newsletter_title(clusters, template, categories),
+                "template": "balanced",
+                "title": await self._generate_newsletter_title(clusters, {"name": "News Digest"}, categories),
                 "generated_at": datetime.now().isoformat(),
-                "sections": newsletter_sections,
+                "sections": {
+                    "header": header_section,
+                    "top_stories": top_stories_section,
+                    "quick_briefs": quick_briefs_section,
+                    "analysis_insights": analysis_section
+                },
                 "metadata": {
-                    "total_articles": len(valid_summaries),
+                    "total_articles": len(summaries),
                     "articles_analyzed": len(bias_analyses),
                     "clusters_created": len(clusters),
                     "perspective_balance": self._calculate_perspective_balance(clusters),
-                    "reading_time": self._estimate_reading_time(newsletter_sections),
-                    "categories": categories  # Include categories in metadata
+                    "reading_time": self._estimate_reading_time({
+                        "header": header_section,
+                        "top_stories": top_stories_section,
+                        "quick_briefs": quick_briefs_section,
+                        "analysis_insights": analysis_section
+                    }),
+                    "categories": categories,
+                    "deduplication_applied": True,
+                    "top_stories_count": len(top_stories_section.get("stories", [])),
+                    "quick_briefs_count": len(quick_briefs_section.get("briefs", [])),
+                    "articles_excluded_from_briefs": quick_briefs_section.get("excluded_articles", 0)
                 }
             }
             
@@ -92,14 +106,15 @@ class NewsletterComposerAgent:
             state["newsletter_content"] = newsletter_content
             state["clusters"] = clusters
             state["newsletter_metrics"] = {
-                "template_used": template_name,
+                "template_used": "balanced",
                 "validation_result": validation_result,
-                "sections_generated": len(newsletter_sections),
+                "sections_generated": 4,
                 "total_clusters": len(clusters),
-                "categories_processed": categories
+                "categories_processed": categories,
+                "deduplication_applied": True
             }
             
-            logger.info(f"✅ Newsletter Composer: Created newsletter for categories {categories}")
+            logger.info(f"✅ Newsletter Composer: Created deduplicated newsletter with {len(top_stories_section.get('stories', []))} top stories and {len(quick_briefs_section.get('briefs', []))} briefs")
             return state
             
         except Exception as e:
@@ -738,7 +753,7 @@ Write in an engaging, insightful style that helps readers understand the bigger 
                     elif section_name == "top_stories":
                         sections[section_name] = await self._generate_top_stories_section(clusters)
                     elif section_name == "quick_briefs":
-                        sections[section_name] = await self._generate_quick_briefs_section(clusters)
+                        sections[section_name] = await self._generate_quick_briefs_section(clusters, set())
                     elif section_name == "analysis_insights":
                         # PASS CATEGORIES to analysis generation
                         sections[section_name] = await self._generate_comprehensive_analysis(clusters, categories)
@@ -1084,32 +1099,39 @@ Create a compelling title and 2-3 sentence overview that highlights the key them
             logger.error(f"🚨 Emergency clustering failed: {e}")
             # Ultimate fallback - return empty to trigger newsletter creation with summaries
             return []
-    
+
     async def _generate_top_stories_section(self, clusters: List[Dict]) -> Dict[str, Any]:
-        """Generate top stories section with balanced perspectives"""
+        """Generate top stories section with deduplication"""
         try:
-            # Get top articles from highest priority clusters
+            # Get top articles from highest priority clusters (limit to 3)
             top_articles = []
-            for cluster in clusters[:3]:  # Top 3 clusters
+            for cluster in clusters[:2]:  # Only top 2 clusters
                 cluster_articles = sorted(
                     cluster["articles"],
-                    key=lambda x: len(x["article"]["summary"]),
+                    key=lambda x: len(x["article"]["summary"]),  # Longer summaries = more important
                     reverse=True
                 )[:2]  # Top 2 articles per cluster
                 top_articles.extend(cluster_articles)
             
-            # Generate story summaries with balanced perspectives
+            # Limit to 3 top stories total
+            top_articles = top_articles[:3]
+            
+            # Generate story summaries
             stories = []
-            for article_data in top_articles[:6]:  # Max 6 top stories
+            used_article_ids = set()
+            
+            for article_data in top_articles:
                 story_summary = await self._generate_story_summary(article_data)
                 if story_summary:
                     stories.append(story_summary)
+                    used_article_ids.add(article_data["article"]["article_id"])
             
             return {
                 "title": "Top Stories",
                 "introduction": "Today's most important developments with balanced perspectives.",
                 "stories": stories,
-                "total_stories": len(stories)
+                "total_stories": len(stories),
+                "used_article_ids": list(used_article_ids)  # Track which articles we used
             }
             
         except Exception as e:
@@ -1118,57 +1140,49 @@ Create a compelling title and 2-3 sentence overview that highlights the key them
                 "title": "Top Stories",
                 "introduction": "Key developments from today's news.",
                 "stories": [],
-                "total_stories": 0
+                "total_stories": 0,
+                "used_article_ids": []
             }
 
-    async def _generate_quick_briefs_section(self, clusters: List[Dict]) -> Dict[str, Any]:
-        """Generate quick briefs with comprehensive error handling"""
+    async def _generate_quick_briefs_section(self, clusters: List[Dict], used_article_ids: set) -> Dict[str, Any]:
+        """Generate quick briefs section excluding top stories"""
         try:
-            briefs = []
-            used_article_ids = set()
-            
-            # ✅ FIX: Safe extraction of articles from clusters
-            all_articles_data = []
+            # Get all articles from all clusters
+            all_articles = []
             for cluster in clusters:
-                articles = cluster.get("articles", [])
-                for article_data in articles:
-                    if (article_data and 
-                        isinstance(article_data, dict) and 
-                        article_data.get("article") and
-                        article_data["article"].get("article_id")):
-                        
-                        article_id = article_data["article"]["article_id"]
-                        if article_id not in used_article_ids:
-                            all_articles_data.append(article_data)
-                            used_article_ids.add(article_id)
+                all_articles.extend(cluster["articles"])
             
-            # ✅ FIX: Limit and process articles safely
-            selected_articles = all_articles_data[:8]  # Max 8 briefs
+            # Filter out articles already used in top stories
+            available_articles = [
+                article for article in all_articles 
+                if article["article"]["article_id"] not in used_article_ids
+            ]
             
-            # Generate briefs with error handling
+            # Select diverse articles for briefs (limit to 6)
+            selected_articles = available_articles[:6]
+            
+            briefs = []
             for article_data in selected_articles:
-                try:
-                    brief = await self._generate_quick_brief(article_data)
-                    if brief:
-                        briefs.append(brief)
-                except Exception as e:
-                    logger.warning(f"Failed to generate brief for article: {e}")
-                    continue
+                brief = await self._generate_quick_brief(article_data)
+                if brief:
+                    briefs.append(brief)
             
             return {
                 "title": "Quick Briefs",
-                "introduction": f"Additional updates on {len(briefs)} important stories." if briefs else "No additional briefs available.",
+                "introduction": "Additional important updates from today's news.",
                 "briefs": briefs,
-                "total_briefs": len(briefs)
+                "total_briefs": len(briefs),
+                "excluded_articles": len(used_article_ids)  # How many were excluded from top stories
             }
             
         except Exception as e:
-            logger.error(f"Quick briefs section generation failed: {str(e)}")
+            logger.error(f"Quick briefs generation failed: {str(e)}")
             return {
                 "title": "Quick Briefs", 
-                "introduction": "Brief updates are temporarily unavailable.",
+                "introduction": "Other important updates.",
                 "briefs": [],
-                "total_briefs": 0
+                "total_briefs": 0,
+                "excluded_articles": 0
             }
 
     def _analyze_cluster_perspective(self, cluster_articles: List[Dict]) -> Dict[str, int]:

@@ -1,0 +1,23 @@
+{
+  "key": "summary_a7f59b8624b0fa55",
+  "category": "summaries",
+  "value": {
+    "article_id": "a7f59b8624b0fa55",
+    "article_title": "Why young people are turning against social media: \u2018There are images of an atrocity one moment, an ad for a handbag the next\u2019",
+    "summary": "Young people are increasingly turning away from social media platforms due to the overwhelming presence of sponsored content, influencers, AI-generated content, and misinformation. What was once a space for socializing has now become cluttered with ads and irrelevant information. This shift is leading many users to seek alternative ways to connect with others online.",
+    "summary_length": 369,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-12T14:25:29.246898",
+    "source_url": "https://www.independent.ie/news/why-young-people-are-turning-against-social-media-there-are-images-of-an-atrocity-one-moment-an-ad-for-a-handbag-the-next/a1249212999.html",
+    "original_source": "Independent.ie",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.732394366197183
+    },
+    "content_hash": "4609350602c12ae3b0f7162e9734a9e2"
+  },
+  "created_at": "2025-10-12T14:25:34.991197",
+  "expires_at": "2025-10-13T14:25:34.991197",
+  "ttl_hours": 24
+}
