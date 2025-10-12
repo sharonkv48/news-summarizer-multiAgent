@@ -4,20 +4,20 @@
   "value": {
     "article_id": "7a96eb8a0eb94285",
     "article_title": "Adrian Weckler: Four tips for total beginners to ChatGPT and AI apps",
-    "summary": "The article by Adrian Weckler provides four tips for beginners to effectively use ChatGPT and other AI applications. It emphasizes the importance of crafting precise prompts to maximize the potential of these technologies. The tips aim to help users navigate the world of AI and make the most of the current cutting-edge technology available.",
-    "summary_length": 342,
+    "summary": "The article by Adrian Weckler provides four tips for beginners on how to effectively use ChatGPT and other AI applications. It emphasizes the importance of crafting clear prompts to maximize the potential of these technologies. The article aims to help readers navigate the world of AI and make the most of the latest advancements in technology.",
+    "summary_length": 345,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-12T14:25:26.476876",
+    "generated_at": "2025-10-12T15:27:23.927453",
     "source_url": "https://www.independent.ie/business/technology/adrian-weckler-four-tips-for-total-beginners-to-chatgpt-and-ai-apps/a2009906946.html",
     "original_source": "Independent.ie",
     "content_analysis": {
       "original_length": 210,
-      "compression_ratio": 1.6285714285714286
+      "compression_ratio": 1.6428571428571428
     },
     "content_hash": "e62245532d96e4da5f6a1dd602fc57df"
   },
-  "created_at": "2025-10-12T14:25:34.927056",
-  "expires_at": "2025-10-13T14:25:34.927056",
+  "created_at": "2025-10-12T15:27:32.196481",
+  "expires_at": "2025-10-13T15:27:32.196481",
   "ttl_hours": 24
 }

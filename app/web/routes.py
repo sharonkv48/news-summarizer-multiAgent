@@ -1,7 +1,7 @@
 # FastAPI endpoints
 from typing import List, Optional, Dict, Any
 from datetime import datetime
-from fastapi import APIRouter, HTTPException, Query, WebSocket, WebSocketDisconnect
+from fastapi import APIRouter, HTTPException, Query, WebSocket, WebSocketDisconnect, BackgroundTasks
 from pydantic import BaseModel, Field
 import json
 
@@ -11,6 +11,7 @@ from ..core.state import create_initial_state
 from ..utils.logger import logger
 from ..services.storage import newsletter_exporter
 from ..services.cache import cache_manager
+from ..services.email_sender import email_sender  # ADD THIS
 
 router = APIRouter()
 
@@ -19,6 +20,7 @@ class DigestRequest(BaseModel):
     categories: List[str] = Field(..., description="News categories to include")
     max_articles: int = Field(default=20, ge=1, le=100, description="Maximum articles to process")
     user_preferences: Optional[dict] = Field(default={}, description="User preferences for personalization")
+    email: Optional[str] = Field(None, description="Optional email address to send newsletter")  # NEW
 
 # Add enhanced options to user_preferences examples:
 """
@@ -36,6 +38,7 @@ class DigestResponse(BaseModel):
     message: str
     estimated_time: Optional[float] = None
     websocket_url: Optional[str] = None
+    email_sent: Optional[bool] = None  # NEW
 
 async def _store_digest_result(final_state: Dict[str, Any]):
     """Store digest results with circular reference handling"""
@@ -90,8 +93,11 @@ def _json_serializer(obj):
         return str(obj)
 
 @router.post("/digest", response_model=DigestResponse)
-async def generate_digest(request: DigestRequest):
-    """Generate a news digest with enhanced analytical layers"""
+async def generate_digest(
+    request: DigestRequest,
+    background_tasks: BackgroundTasks  # NEW
+):
+    """Generate a news digest with optional email delivery"""
     try:
         logger.info(f"Received enhanced digest request for categories: {request.categories}")
         
@@ -112,6 +118,17 @@ async def generate_digest(request: DigestRequest):
                 raise HTTPException(
                     status_code=400,
                     detail=f"Invalid voice profile. Valid options: {valid_voices}"
+                )
+        
+        # Validate email if provided
+        email_sent = False
+        if request.email:
+            import re
+            email_pattern = r'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$'
+            if not re.match(email_pattern, request.email):
+                raise HTTPException(
+                    status_code=400,
+                    detail="Invalid email format"
                 )
         
         # [OK] FIX: Create digest_id first
@@ -159,15 +176,27 @@ async def generate_digest(request: DigestRequest):
             except Exception as export_error:
                 logger.error(f"Newsletter export failed: {export_error}")
         
+        # Send email in background if provided
+        if request.email and newsletter_content:
+            background_tasks.add_task(
+                send_newsletter_email_background,
+                digest_id,
+                request.email,
+                newsletter_content
+            )
+            email_sent = True
+            logger.info(f"📧 Email queued for sending to {request.email}")
+        
         # Calculate estimated time (rounded)
         estimated_time = final_state.get("final_output", {}).get("workflow_duration", 0)
         
         return DigestResponse(
             digest_id=final_state.get("digest_id", digest_id),
             status="completed",
-            message="Enhanced digest generation completed successfully",
+            message="Enhanced digest generation completed successfully" + (" + email queued" if email_sent else ""),
             estimated_time=round(estimated_time),
-            websocket_url=f"/api/v1/ws/digest-progress/{digest_id}"
+            websocket_url=f"/api/v1/ws/digest-progress/{digest_id}",
+            email_sent=email_sent  # NEW
         )
         
     except HTTPException:
@@ -175,6 +204,18 @@ async def generate_digest(request: DigestRequest):
     except Exception as e:
         logger.error(f"Error generating enhanced digest: {str(e)}", exc_info=True)
         raise HTTPException(status_code=500, detail=f"Failed to generate digest: {str(e)}")
+
+# NEW: Background email sending function
+async def send_newsletter_email_background(digest_id: str, email: str, newsletter_data: Dict[str, Any]):
+    """Send newsletter email in background"""
+    try:
+        success = await email_sender.send_newsletter_email(digest_id, email, newsletter_data)
+        if success:
+            logger.info(f"✅ Newsletter email delivered to {email}")
+        else:
+            logger.error(f"❌ Failed to deliver email to {email}")
+    except Exception as e:
+        logger.error(f"❌ Background email sending failed for {email}: {str(e)}")
 
 @router.get("/sources")
 async def get_news_sources():

@@ -1,0 +1,23 @@
+{
+  "key": "summary_a7a858a523fe3771",
+  "category": "summaries",
+  "value": {
+    "article_id": "a7a858a523fe3771",
+    "article_title": "Veteran film critic Richard Roeper says Hollywood suffers from lack of originality, fear of offending",
+    "summary": "Veteran film critic Richard Roeper expressed concerns about the lack of originality and fear of offending in today's Hollywood. He highlighted a trend of risk aversion in the film industry during an interview with Fox News Digital. Roeper, known for his decades of reviewing movies, pointed out a decline in creativity and a reluctance to take chances in producing films. This observation sheds light on the current state of Hollywood and its impact on the types of movies being made.",
+    "summary_length": 484,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-12T16:15:09.264146",
+    "source_url": "https://www.foxnews.com/media/veteran-film-critic-richard-roeper-says-hollywood-suffers-from-lack-originality-fear-offending",
+    "original_source": "Fox News",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 2.272300469483568
+    },
+    "content_hash": "ffc68d59c65666ea2390fcb738c45de1"
+  },
+  "created_at": "2025-10-12T16:15:10.214085",
+  "expires_at": "2025-10-13T16:15:10.214085",
+  "ttl_hours": 24
+}

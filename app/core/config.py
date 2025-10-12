@@ -1,8 +1,7 @@
-# Configuration
 import os
 from typing import List
 from pydantic_settings import BaseSettings, SettingsConfigDict
-from pydantic import Field
+from pydantic import Field, EmailStr
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -22,6 +21,14 @@ class Settings(BaseSettings):
 
     # News API Configuration
     NEWS_API_KEY: str = Field(..., env="NEWS_API_KEY")
+
+    # Email Configuration - NEW
+    SMTP_SERVER: str = Field("smtp.gmail.com", env="SMTP_SERVER")
+    SMTP_PORT: int = Field(587, ge=1, le=65535, env="SMTP_PORT")
+    EMAIL_USERNAME: EmailStr = Field(..., env="EMAIL_USERNAME")
+    EMAIL_PASSWORD: str = Field(..., env="EMAIL_PASSWORD")
+    EMAIL_FROM_NAME: str = Field("AI News Digest", env="EMAIL_FROM_NAME")
+    MAX_EMAILS_PER_HOUR: int = Field(1000, ge=1, le=10000, env="MAX_EMAILS_PER_HOUR")
 
     # Application Settings
     MAX_ARTICLES_PER_REQUEST: int = Field(default=50, ge=1, le=100)
@@ -53,6 +60,16 @@ class Settings(BaseSettings):
             self.AZURE_EMBEDDING_DEPLOYMENT
         ]):
             raise ValueError("All Azure model deployment names are required")
+
+    def validate_email_config(self) -> None:
+        """Validate email configuration on startup"""
+        if not self.EMAIL_USERNAME:
+            raise ValueError("EMAIL_USERNAME is required for email functionality")
+        if not self.EMAIL_PASSWORD:
+            raise ValueError("EMAIL_PASSWORD is required for email functionality")
+        # Note: These are warnings, not errors, since email is optional
+        if not self.EMAIL_USERNAME or not self.EMAIL_PASSWORD:
+            print("⚠️  Email configuration incomplete. Email features will be disabled.")
 
 # Global settings instance
 settings = Settings()

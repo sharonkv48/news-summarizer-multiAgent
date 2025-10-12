@@ -23,22 +23,29 @@ from .services.cache import cache_manager
 async def lifespan(app: FastAPI):
     """Application lifespan management"""
     # Startup
-    logger.info("[START] Starting News Digest API")
+    logger.info("🚀 Starting News Digest API")
     
     # Validate critical dependencies
     try:
         settings.validate_azure_config()
-        logger.info("[OK] Configuration validated successfully")
+        logger.info("✅ Azure configuration validated successfully")
     except Exception as e:
-        logger.error(f"[ERROR] Configuration validation failed: {e}")
+        logger.error(f"❌ Azure configuration validation failed: {e}")
         raise
     
-    # [OK] FIX: Ensure cache is initialized before anything else
+    # UPDATED: Validate email configuration (warning only)
+    try:
+        settings.validate_email_config()
+        logger.info("✅ Email configuration validated successfully")
+    except Exception as e:
+        logger.warning(f"⚠️ Email configuration issue: {e}")
+    
+    # Initialize cache
     try:
         await cache_manager.initialize()
-        logger.info("[OK] Cache initialized successfully")
+        logger.info("✅ Cache initialized successfully")
     except Exception as e:
-        logger.error(f"[ERROR] Cache initialization failed: {e}")
+        logger.error(f"❌ Cache initialization failed: {e}")
         # Don't raise here, let the app start but log the error
     
     yield  # Application runs here
@@ -130,6 +137,19 @@ async def health_check():
             health_status["status"] = "degraded"
     except Exception as e:
         health_status["dependencies"]["cache"] = f"unhealthy: {str(e)}"
+        health_status["status"] = "degraded"
+    
+    # UPDATED: Check email configuration status
+    try:
+        email_enabled = settings.is_email_enabled()
+        health_status["dependencies"]["email"] = {
+            "enabled": email_enabled,
+            "status": "healthy" if email_enabled else "disabled (missing configuration)"
+        }
+        if not email_enabled:
+            health_status["status"] = "degraded"
+    except Exception as e:
+        health_status["dependencies"]["email"] = f"unhealthy: {str(e)}"
         health_status["status"] = "degraded"
     
     return health_status

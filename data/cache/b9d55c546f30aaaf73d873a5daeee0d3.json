@@ -4,20 +4,20 @@
   "value": {
     "article_id": "dcc23c867097467d",
     "article_title": "Didi Autonomous Driving Raises RMB 2 Billion in Series D Funding",
-    "analysis_text": "1. **Political Leaning Assessment with Confidence Level**\n   - **Assessment**: Unknown\n   - **Confidence Level**: High\n   - **Rationale**: The content provided focuses solely on a business development related to Didi Autonomous Driving. There are no explicit references or implications regarding political ideologies, policies, or any political figures. The information is strictly corporate and technological in nature.\n\n2. **Sentiment Analysis with Specific Examples**\n   - **Assessment**: Neutral\n   - **Rationale**: The text reports on a financial transaction involving Didi Autonomous Driving and does not contain any language that conveys emotion or a subjective tone. It states the facts about the funding amount and its intended use without expressing optimism, criticism, or any emotional undertones.\n\n3. **Factuality Score and Evidence Quality Assessment**\n   - **Assessment**: Medium\n   - **Rationale**: The news content mentions a specific event (the securing of Series D funding by Didi Autonomous Driving) and provides exact figures (RMB 2 billion, US$275 million). However, it lacks details on the sources of this funding, the stakeholders involved, or any quotes from company representatives. The absence of these details prevents a higher factuality rating.\n\n4. **Specific Bias Indicators Found in the Text**\n   - **Assessment**: None evident\n   - **Rationale**: The text does not exhibit common bias indicators such as emotional or loaded language, one-sided presentation, selective reporting, or rhetorical devices. It straightforwardly presents the information about the funding without any apparent slant or manipulation.\n\n5. **Overall Objectivity Assessment**\n   - **Assessment**: Objective\n   - **Rationale**: The content maintains an objective stance by merely reporting the facts of the funding event. It avoids subjective commentary, speculation, or any form of bias that could skew the perception of the information presented.\n\nIn summary, the news content about Didi Autonomous Driving's Series D funding is politically neutral, factually moderate due to some missing details, and objectively presented without detectable bias.",
+    "analysis_text": "1. **Political Leaning Assessment with Confidence Level**\n   - **Assessment**: Unknown\n   - **Confidence Level**: High\n   - **Rationale**: The content provided focuses solely on a business development related to Didi Autonomous Driving and does not touch upon any political issues, ideologies, or policies. It strictly reports on a financial transaction in the technology sector, which does not inherently align with any specific political leaning.\n\n2. **Sentiment Analysis with Specific Examples**\n   - **Assessment**: Neutral\n   - **Rationale**: The text is factual and informative, detailing a financial event involving Didi Autonomous Driving. It neither praises nor criticizes the company or its technology, nor does it convey any emotional tone. The language used (\"secured RMB 2 billion\", \"investment will support\") is standard for business reporting and does not carry positive or negative connotations.\n\n3. **Factuality Score and Evidence Quality Assessment**\n   - **Assessment**: High\n   - **Rationale**: The news content provides specific and verifiable information about the Series D funding of Didi Autonomous Driving. The amount of funding and its purpose are clearly stated, which are facts that can be easily verified through other financial news sources or company press releases.\n\n4. **Specific Bias Indicators Found in the Text**\n   - **Assessment**: None\n   - **Rationale**: The content does not exhibit common bias indicators such as emotional or loaded language, one-sided presentation, selective reporting, or framing that favors one perspective. It straightforwardly reports the financial development without any apparent slant or manipulation.\n\n5. **Overall Objectivity Assessment**\n   - **Assessment**: Objective\n   - **Rationale**: The news content maintains an objective tone by presenting straightforward, verifiable information without any apparent bias or subjective interpretation. It sticks to the facts of the funding event and its intended use, making it a clear and unbiased report.\n\nIn conclusion, the analyzed content is a straightforward, factual report on a business development, free from political bias, emotional influence, or subjective framing. It serves as an example of objective reporting in business journalism.",
     "priority": "high",
     "model_used": "gpt-4",
-    "analyzed_at": "2025-10-12T14:27:17.367860",
+    "analyzed_at": "2025-10-12T15:29:11.148252",
     "political_leaning": "center",
-    "sentiment": "neutral",
-    "factuality_score": 0.8,
+    "sentiment": "positive",
+    "factuality_score": 0.9,
     "bias_confidence": "high",
     "bias_indicators": [],
     "key_findings": [],
     "analysis_quality": "medium",
-    "content_hash": "370d803203c11453344a0c5960b5c5b3"
+    "content_hash": "d608ef4fa86bea26a66a742fa431eeb2"
   },
-  "created_at": "2025-10-12T14:29:25.399409",
-  "expires_at": "2025-10-14T14:29:25.399409",
+  "created_at": "2025-10-12T15:30:49.370296",
+  "expires_at": "2025-10-14T15:30:49.370296",
   "ttl_hours": 48
 }

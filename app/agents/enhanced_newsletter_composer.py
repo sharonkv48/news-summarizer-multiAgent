@@ -472,6 +472,8 @@ class EnhancedNewsletterComposer:
                         sections[section_name] = await self._generate_deep_context(context)
                     elif section_name == "enhanced_stories":
                         sections[section_name] = await self._generate_enhanced_stories(voiced_content, context)
+                    elif section_name == "quick_briefs":
+                        sections[section_name] = await self._generate_quick_briefs_section(voiced_content)
                     elif section_name == "key_takeaways":
                         sections[section_name] = await self._generate_key_takeaways(patterns, context)
                     elif section_name == "voice_intro":
@@ -506,6 +508,68 @@ class EnhancedNewsletterComposer:
         except Exception as e:
             logger.error(f"Enhanced section generation failed: {str(e)}")
             return self._create_enhanced_fallback_sections(template["sections"])
+    
+    async def _generate_enhanced_stories(self, voiced_content: Dict, context: Dict) -> Dict[str, Any]:
+        """Generate enhanced stories with voice and context"""
+        try:
+            voiced_summaries = voiced_content.get('summaries', [])
+            context_map = {ctx['article_id']: ctx for ctx in context.get('articles', [])}
+            
+            enhanced_stories = []
+            for summary in voiced_summaries[:4]:
+                story_context = context_map.get(summary.get('article_id'))
+                enhanced_stories.append({
+                    "headline": summary.get('article_title', ''),
+                    "summary": summary.get('voiced_summary', summary.get('summary', '')),
+                    "context": story_context.get('context') if story_context else None,
+                    "has_voice": 'voiced_summary' in summary,
+                    "has_context": story_context is not None
+                })
+            
+            return {
+                "title": "Enhanced Stories",
+                "stories": enhanced_stories,
+                "voice_applied": any(s['has_voice'] for s in enhanced_stories),
+                "context_included": any(s['has_context'] for s in enhanced_stories)
+            }
+            
+        except Exception as e:
+            logger.error(f"Enhanced stories generation failed: {str(e)}")
+            return self._create_enhanced_fallback_section("enhanced_stories")
+    
+    async def _generate_quick_briefs_section(self, voiced_content: Dict) -> Dict[str, Any]:
+        """Generate quick briefs section for enhanced newsletter"""
+        try:
+            voiced_summaries = voiced_content.get('summaries', [])
+            
+            # Use summaries that aren't in top stories as briefs
+            briefs = []
+            for summary in voiced_summaries[4:8]:  # Next 4 summaries after top stories
+                if summary and summary.get('article_title'):
+                    brief_text = summary.get('voiced_summary', summary.get('summary', ''))
+                    # Create shorter version for briefs
+                    if len(brief_text) > 150:
+                        brief_text = brief_text[:147] + "..."
+                    
+                    briefs.append({
+                        "headline": summary.get('article_title', ''),
+                        "brief": brief_text,
+                        "source": summary.get('source', 'Various')
+                    })
+            
+            return {
+                "title": "Quick Briefs",
+                "briefs": briefs,
+                "total_briefs": len(briefs)
+            }
+            
+        except Exception as e:
+            logger.error(f"Quick briefs generation failed: {str(e)}")
+            return {
+                "title": "Quick Briefs",
+                "briefs": [],
+                "message": "Quick updates will appear here when available."
+            }
     
     async def _generate_executive_insight(self, patterns: List[Dict], voiced_content: Dict) -> Dict[str, Any]:
         """Generate executive insight section with actual pattern insights"""
@@ -636,53 +700,6 @@ class EnhancedNewsletterComposer:
             return {
                 "title": "Deep Context",
                 "content": "## 📚 Deep Context\n\nContext analysis is temporarily unavailable.",
-                "fallback": True
-            }
-    
-    async def _generate_enhanced_stories(self, voiced_content: Dict, context: Dict) -> Dict[str, Any]:
-        """Generate enhanced stories with voice and context"""
-        try:
-            voiced_summaries = voiced_content.get('summaries', [])
-            context_map = {ctx['article_id']: ctx for ctx in context.get('articles', [])}
-            
-            enhanced_stories = []
-            for summary in voiced_summaries[:4]:
-                story_context = context_map.get(summary.get('article_id'))
-                
-                story_content = f"### {summary.get('article_title', 'Story')}\n\n"
-                story_content += f"{summary.get('voiced_summary', summary.get('summary', 'Summary not available.'))}\n\n"
-                
-                if story_context and story_context.get('context'):
-                    story_content += f"**📖 Context**: {story_context['context']}\n\n"
-                
-                enhanced_stories.append({
-                    "headline": summary.get('article_title', ''),
-                    "content": story_content,
-                    "summary": summary.get('voiced_summary', summary.get('summary', '')),
-                    "context": story_context.get('context') if story_context else None,
-                    "has_voice": 'voiced_summary' in summary,
-                    "has_context": story_context is not None
-                })
-            
-            # Create combined content
-            stories_content = "## 📰 Enhanced Story Coverage\n\n"
-            for story in enhanced_stories:
-                stories_content += story['content']
-            
-            return {
-                "title": "Enhanced Stories",
-                "content": stories_content,
-                "stories": enhanced_stories,
-                "voice_applied": any(s['has_voice'] for s in enhanced_stories),
-                "context_included": any(s['has_context'] for s in enhanced_stories),
-                "total_stories": len(enhanced_stories)
-            }
-                
-        except Exception as e:
-            logger.error(f"Enhanced stories generation failed: {str(e)}")
-            return {
-                "title": "Enhanced Stories",
-                "content": "## 📰 Story Coverage\n\nStory content is temporarily unavailable.",
                 "fallback": True
             }
     

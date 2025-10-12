@@ -4,20 +4,20 @@
   "value": {
     "article_id": "d6cb3b0ba966827f",
     "article_title": "School curriculum to have AI from Class 3 onwards in 2026-27 session: MoE",
-    "summary": "The Ministry of Education plans to incorporate Artificial Intelligence (AI) into the school curriculum for students starting from Class 3 in the academic year 2026-27. A framework is currently being developed for this implementation.",
-    "summary_length": 233,
+    "summary": "The Ministry of Education plans to incorporate Artificial Intelligence (AI) into the school curriculum for students starting from Class 3 in the academic year 2026-27. A framework is currently being developed for this initiative.",
+    "summary_length": 229,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-12T14:25:21.878759",
+    "generated_at": "2025-10-12T15:27:20.035244",
     "source_url": "https://indianexpress.com/article/education/ai-in-school-curriculum-from-class-3-onwards-2026-27-session-moe-10300490/",
     "original_source": "The Indian Express",
     "content_analysis": {
       "original_length": 214,
-      "compression_ratio": 1.088785046728972
+      "compression_ratio": 1.0700934579439252
     },
     "content_hash": "9f049b8fbacf6f1116a85432ac7cf43f"
   },
-  "created_at": "2025-10-12T14:25:34.753328",
-  "expires_at": "2025-10-13T14:25:34.753328",
+  "created_at": "2025-10-12T15:27:32.078580",
+  "expires_at": "2025-10-13T15:27:32.078580",
   "ttl_hours": 24
 }

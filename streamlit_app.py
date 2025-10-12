@@ -410,13 +410,17 @@ class APIClient:
     def __init__(self, base_url):
         self.base_url = base_url
     
-    def generate_digest(self, categories, max_articles, user_preferences):
-        """Generate a new digest"""
+    def generate_digest(self, categories, max_articles, user_preferences, email=None):
+        """Generate a new digest with optional email"""
         payload = {
             "categories": categories,
             "max_articles": max_articles,
             "user_preferences": user_preferences
         }
+        
+        # NEW: Add email to payload if provided
+        if email:
+            payload["email"] = email
         
         try:
             response = requests.post(
@@ -549,12 +553,38 @@ def render_sidebar(api_client):
             label_visibility="collapsed"
         )
         
+        # NEW: Email Delivery Section
         st.markdown("---")
-        if st.button("Generate Newsletter", use_container_width=True):
+        st.markdown("**📧 Email Delivery**")
+        email = st.text_input(
+            "Enter email (optional)",
+            placeholder="your.email@example.com",
+            label_visibility="collapsed"
+        )
+        
+        # Enhanced Options
+        st.markdown("---")
+        st.markdown("**Enhanced Options**")
+        
+        voice_profile = st.selectbox(
+            "Editorial Voice",
+            ["informed_analyst", "witty_observer", "skeptical_investigator", "concise_reporter"],
+            index=0,
+            label_visibility="collapsed"
+        )
+        
+        st.markdown("---")
+        
+        # Generate button
+        if st.button("🚀 Generate Newsletter", use_container_width=True):
             return {
                 "categories": categories,
                 "max_articles": max_articles,
-                "user_preferences": {"newsletter_template": template}
+                "user_preferences": {
+                    "newsletter_template": template,
+                    "voice_profile": voice_profile
+                },
+                "email": email if email else None
             }
     
     return None
@@ -910,12 +940,22 @@ def main():
     if generation_request:
         progress_placeholder = render_progress_indicator()
         
-        result = api_client.generate_digest(**generation_request)
+        # NEW: Extract email from request
+        email = generation_request.pop('email', None)
+        
+        result = api_client.generate_digest(**generation_request, email=email)
         
         progress_placeholder.empty()
         
         if result and 'digest_id' in result:
             digest_id = result['digest_id']
+            
+            # NEW: Show email status
+            if email:
+                if result.get('email_sent'):
+                    st.success(f"📧 Newsletter will be delivered to: {email}")
+                else:
+                    st.warning(f"⚠️ Newsletter generated but email delivery failed for: {email}")
             
             digest_data = api_client.get_digest(digest_id)
             
@@ -967,7 +1007,7 @@ def main():
         <div class='welcome-card'>
             <h2 style='color: #1a1a1a; font-size: 1.875rem; font-weight: 600; margin-bottom: 1rem;'>Welcome to AI News Digest</h2>
             <p style='color: #525252; margin-bottom: 2.5rem; font-size: 1.0625rem; line-height: 1.6;'>
-                Generate balanced, AI-powered news digests with multi-perspective analysis.
+                Generate balanced, AI-powered news digests with multi-perspective analysis and email delivery.
             </p>
             <div class='feature-grid' style='max-width: 900px; margin: 2.5rem auto;'>
                 <div class='feature-item'>
@@ -979,8 +1019,8 @@ def main():
                     <p>AI-powered bias detection and balancing</p>
                 </div>
                 <div class='feature-item'>
-                    <h4>Summarized</h4>
-                    <p>Concise, readable summaries</p>
+                    <h4>Email Delivery</h4>
+                    <p>Receive newsletters directly in your inbox</p>
                 </div>
                 <div class='feature-item'>
                     <h4>Professional</h4>

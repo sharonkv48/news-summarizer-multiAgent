@@ -1,0 +1,23 @@
+{
+  "key": "summary_adc28e28466cb3b1",
+  "category": "summaries",
+  "value": {
+    "article_id": "adc28e28466cb3b1",
+    "article_title": "Qantas Airways Says Hackers Leaked Data on Its Customers",
+    "summary": "Qantas Airways reported a data breach where hackers accessed information on its customers. The breach involved data from its frequent flyer program, affecting around 100,000 people. The exposed information includes names, emails, and some travel details, but not financial data. Qantas is working to secure the affected accounts and has notified impacted customers. The airline is advising customers to be cautious of potential phishing attempts following the breach.",
+    "summary_length": 467,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-12T16:44:59.171745",
+    "source_url": "https://www.nytimes.com/2025/10/12/world/australia/australia-qantas-airlines-cyber-attack.html",
+    "original_source": "Rss",
+    "content_analysis": {
+      "original_length": 52,
+      "compression_ratio": 8.98076923076923
+    },
+    "content_hash": "fcafb00abfb20a277f192ebd210a752b"
+  },
+  "created_at": "2025-10-12T16:45:02.534576",
+  "expires_at": "2025-10-13T16:45:02.534576",
+  "ttl_hours": 24
+}

@@ -4,20 +4,20 @@
   "value": {
     "article_id": "acca2cfd9d5f790b",
     "article_title": "Why doesn\u2019t Cards Against Humanity print its game in the US? It\u2019s complicated.",
-    "summary": "Cards Against Humanity (CAH) released a new edition called \"Cards Against Humanity Explains the Joke\" to avoid import tariffs by categorizing it as \"informational material\" rather than a game. The profits from this project will be donated to the American Library Association to combat censorship. Despite concerns about tariffs, CAH faces challenges in producing its game in the US due to the complexity of modern board games, which often require various components that only manufacturers in China or central Europe can provide. Many US-based designers prefer local manufacturing but find it impractical for intricate games with diverse components.",
-    "summary_length": 649,
+    "summary": "Cards Against Humanity (CAH) released a new version called \"Cards Against Humanity Explains the Joke\" to avoid import tariffs by categorizing it as \"informational material\" rather than a game. The profits from this project will be donated to the American Library Association to combat censorship. Despite concerns about tariffs, CAH faces challenges in printing the game in the US due to the complexity of modern board games that require various components like custom-shaped pieces and miniatures. Many US-based designers prefer local manufacturing but find it impractical as only manufacturers in China or central Europe can handle the intricate production needs of modern board games.",
+    "summary_length": 687,
     "strategy_used": "standard",
     "model_used": "gpt-35-turbo",
-    "generated_at": "2025-10-12T14:25:32.609338",
+    "generated_at": "2025-10-12T15:27:30.268078",
     "source_url": "https://arstechnica.com/culture/2025/10/why-doesnt-cards-against-humanity-print-its-game-in-the-us-its-complicated/",
     "original_source": "Feeds",
     "content_analysis": {
       "original_length": 1550,
-      "compression_ratio": 0.41870967741935483
+      "compression_ratio": 0.4432258064516129
     },
     "content_hash": "08ed0e33e98b047047297874b3fe54dc"
   },
-  "created_at": "2025-10-12T14:25:35.093773",
-  "expires_at": "2025-10-13T14:25:35.093773",
+  "created_at": "2025-10-12T15:27:32.324249",
+  "expires_at": "2025-10-13T15:27:32.324249",
   "ttl_hours": 24
 }

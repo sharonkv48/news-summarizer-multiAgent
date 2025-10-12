@@ -19,3 +19,5 @@ pandas
 plotly
 slowapi
 pydantic-settings
+pydantic[email]
+markdown

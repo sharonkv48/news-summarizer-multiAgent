@@ -1,0 +1,23 @@
+{
+  "key": "summary_3cc19aab25ba3cb4",
+  "category": "summaries",
+  "value": {
+    "article_id": "3cc19aab25ba3cb4",
+    "article_title": "What\u2019s the Deal With All Those FanDuel Ads?",
+    "summary": "Flutter Entertainment, led by Peter Jackson since 2018, has seen significant growth in annual sales due to the expansion of online gambling in the United States. This growth has been reflected in double-digit percentage increases.",
+    "summary_length": 230,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-12T16:45:01.558557",
+    "source_url": "https://www.nytimes.com/2025/10/12/business/fanduel-flutter-sports-betting-gambling.html",
+    "original_source": "Rss",
+    "content_analysis": {
+      "original_length": 179,
+      "compression_ratio": 1.2849162011173185
+    },
+    "content_hash": "2ab2d8657a1efe4569c9923ecc86a61e"
+  },
+  "created_at": "2025-10-12T16:45:02.581782",
+  "expires_at": "2025-10-13T16:45:02.581782",
+  "ttl_hours": 24
+}

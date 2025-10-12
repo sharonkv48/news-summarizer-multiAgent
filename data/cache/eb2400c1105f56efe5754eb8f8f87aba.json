@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_a7f59b8624b0fa55",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "a7f59b8624b0fa55",
+    "article_title": "Why young people are turning against social media: \u2018There are images of an atrocity one moment, an ad for a handbag the next\u2019",
+    "analysis_text": "### Political Leaning Assessment:\n- **Leaning: Unknown**\n- **Confidence Level: High**\n- The content does not explicitly align with any political ideology or agenda. It discusses a social and technological issue without advocating for specific political actions or expressing views that are distinctly liberal, conservative, or otherwise politically motivated.\n\n### Sentiment Analysis:\n- **Sentiment: Negative**\n- **Examples:**\n  - The use of phrases like \"overwhelming presence,\" \"cluttered space,\" and \"bombarded by a mix of disturbing images, advertisements, and unreliable information\" conveys a critical and pessimistic tone towards the state of social media platforms.\n\n### Factuality Score and Evidence Quality Assessment:\n- **Factuality: Medium**\n- **Evidence Quality:**\n  - The article mentions general trends among young people and their attitudes towards social media, which is a recognizable phenomenon. However, it lacks specific statistical data, references to studies, or quotes from experts that could substantiate the claims more robustly.\n\n### Specific Bias Indicators Found in the Text:\n- **Emotional or Loaded Language:**\n  - Words like \"overwhelming,\" \"cluttered,\" and \"bombarded\" are emotionally charged and contribute to a negative portrayal of social media.\n- **One-sided Presentation:**\n  - The content focuses solely on the negative aspects of social media without discussing any potential benefits or positive aspects, which could provide a more balanced view.\n- **Selective Reporting or Omissions:**\n  - The article does not mention any counterarguments or positive testimonials from users who might still find value in social media, leading to a one-sided narrative.\n- **Framing that Favors One Perspective:**\n  - The framing of the article clearly favors the perspective that social media is detrimental to its users, particularly young people, without presenting alternative viewpoints.\n\n### Overall Objectivity Assessment:\n- **Objectivity: Low**\n- The article\u2019s use of emotionally charged language, combined with a lack of balanced viewpoints and absence of detailed evidence, results in a piece that leans more towards an opinionated critique rather than an objective report. This could influence the reader\u2019s perception negatively towards social media based on the selective information presented.",
+    "priority": "medium",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-12T15:30:29.732346",
+    "political_leaning": "center",
+    "sentiment": "positive",
+    "factuality_score": 0.8,
+    "bias_confidence": "high",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "189f29d9cbbe49d7fa15e5e5be561918"
+  },
+  "created_at": "2025-10-12T15:30:49.515315",
+  "expires_at": "2025-10-14T15:30:49.515315",
+  "ttl_hours": 48
+}
