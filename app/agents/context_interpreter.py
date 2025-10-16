@@ -16,7 +16,7 @@ class ContextInterpreterAgent:
     async def add_context(self, state: Dict[str, Any]) -> Dict[str, Any]:
         """Add context to articles and patterns"""
         try:
-            logger.info("📚 Context Interpreter: Adding context")
+            logger.info(" Context Interpreter: Adding context")
             
             summaries = state.get("summaries", [])
             pattern_analyses = state.get("pattern_analyses", [])
@@ -38,7 +38,7 @@ class ContextInterpreterAgent:
                 "patterns": pattern_contexts
             }
             
-            logger.info(f"✅ Context Interpreter: Added context to {len(article_contexts)} articles and {len(pattern_contexts)} patterns")
+            logger.info(f" Context Interpreter: Added context to {len(article_contexts)} articles and {len(pattern_contexts)} patterns")
             return state
             
         except Exception as e:

@@ -1,0 +1,23 @@
+{
+  "key": "summary_00eeef5520ba02cf",
+  "category": "summaries",
+  "value": {
+    "article_id": "00eeef5520ba02cf",
+    "article_title": "Voting Rights Act\u2019s Impact Has Reached Far Outside the South",
+    "summary": "The Voting Rights Act has had a significant impact beyond the Southern states, as seen in Alaska where preclearance through Section 5 was required for voting processes. This highlights the Act's reach and influence in ensuring fair voting practices across the country.",
+    "summary_length": 268,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-15T21:29:32.933068",
+    "source_url": "https://www.nytimes.com/2025/10/15/us/politics/voting-rights-act-south.html",
+    "original_source": "Rss",
+    "content_analysis": {
+      "original_length": 140,
+      "compression_ratio": 1.9142857142857144
+    },
+    "content_hash": "48328c42b02f57f2da59d103d9363252"
+  },
+  "created_at": "2025-10-15T21:29:34.930422",
+  "expires_at": "2025-10-16T21:29:34.930422",
+  "ttl_hours": 24
+}

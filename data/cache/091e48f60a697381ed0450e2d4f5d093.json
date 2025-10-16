@@ -1,0 +1,23 @@
+{
+  "key": "summary_a0e7ea4b8fc78f76",
+  "category": "summaries",
+  "value": {
+    "article_id": "a0e7ea4b8fc78f76",
+    "article_title": "As Trump\u2019s Federal Hiring Freeze Expires, He Puts New Restrictions in Place",
+    "summary": "President Trump allowed the federal hiring freeze to expire, but he has implemented new restrictions on hiring federal employees. The decision was made as part of efforts to reduce the size of the federal workforce. The new restrictions include requirements for agencies to submit plans for workforce reduction and to prioritize merit-based hiring. This move comes after the previous hiring freeze was criticized for causing delays in essential services and hindering government operations.",
+    "summary_length": 490,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-16T09:01:28.452552",
+    "source_url": "https://www.nytimes.com/2025/10/15/us/politics/trump-executive-order-federal-hiring.html",
+    "original_source": "Rss",
+    "content_analysis": {
+      "original_length": 72,
+      "compression_ratio": 6.805555555555555
+    },
+    "content_hash": "0929124fd4145726feaf324ae94b81fd"
+  },
+  "created_at": "2025-10-16T09:01:32.990842",
+  "expires_at": "2025-10-17T09:01:32.990842",
+  "ttl_hours": 24
+}

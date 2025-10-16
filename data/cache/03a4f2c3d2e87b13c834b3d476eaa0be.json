@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_242234fc6d05be9e",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "242234fc6d05be9e",
+    "article_title": "Persistent Systems Ltd (BOM:533179) Q2 2026 Earnings Call Highlights: Strong Revenue Growth and ...",
+    "analysis_text": "### Political Leaning Assessment:\n- **Political Leaning:** Unknown\n- **Confidence Level:** High\n- **Rationale:** The content focuses solely on the financial performance of Persistent Systems Ltd and does not touch upon any political issues, ideologies, or policies. It strictly reports on corporate earnings, which does not inherently align with any specific political leaning.\n\n### Sentiment Analysis:\n- **Sentiment:** Neutral\n- **Specific Examples:** The article states facts about the company's financial performance such as \"revenue of $406.2 million,\" \"4.2% quarter-over-quarter growth,\" and \"17.6% year-over-year growth.\" These statements are factual and lack any emotive language that would suggest a positive or negative sentiment.\n\n### Factuality Assessment:\n- **Factuality Score:** Medium\n- **Evidence Quality Assessment:** The article provides specific financial figures like revenue, growth percentages, and EBIT margin, which supports the factuality of the content. However, the lack of information on profit after tax and earnings per share, which were mentioned as not provided, slightly undermines the completeness of the financial reporting.\n\n### Bias Indicators:\n- **Emotional or Loaded Language:** None detected. The language used is straightforward and focused on financial metrics.\n- **One-sided Presentation:** Not applicable as the content is focused on company-specific financial results without broader implications or comparisons.\n- **Selective Reporting or Omissions:** The text mentions that profit after tax and earnings per share figures were not provided, acknowledging the omission which slightly affects the completeness but not necessarily indicative of bias.\n- **Framing that Favors One Perspective:** Not applicable. The report is centered around financial data without framing any particular perspective.\n- **Rhetorical Devices:** None detected. The content is presented in a factual and straightforward manner.\n\n### Overall Objectivity Assessment:\n- **Objectivity:** High\n- **Rationale:** The news content maintains a high level of objectivity by reporting specific and verifiable financial data without incorporating subjective opinions, emotional language, or biased framing. The acknowledgment of unavailable data (profit after tax and earnings per share) also supports an intent to provide a transparent report, despite the slight impact on completeness.\n\nOverall, the news content analyzed appears to be a straightforward, factual report on the financial performance of Persistent Systems Ltd, with no discernible political bias, a neutral sentiment, and a high degree of objectivity.",
+    "priority": "high",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-16T06:35:41.071426",
+    "political_leaning": "center",
+    "sentiment": "positive",
+    "factuality_score": 0.8,
+    "bias_confidence": "high",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "6bc1c5fa7f6cfcd1375e487bb98630c7"
+  },
+  "created_at": "2025-10-16T06:36:48.994175",
+  "expires_at": "2025-10-18T06:36:48.994175",
+  "ttl_hours": 48
+}

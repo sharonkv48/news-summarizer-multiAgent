@@ -23,12 +23,12 @@ from .services.cache import cache_manager
 async def lifespan(app: FastAPI):
     """Application lifespan management"""
     # Startup
-    logger.info("🚀 Starting News Digest API")
+    logger.info("[STARTINGGG] Starting News Digest API")
     
     # Validate critical dependencies
     try:
         settings.validate_azure_config()
-        logger.info("✅ Azure configuration validated successfully")
+        logger.info(" Azure configuration validated successfully")
     except Exception as e:
         logger.error(f"❌ Azure configuration validation failed: {e}")
         raise
@@ -36,22 +36,22 @@ async def lifespan(app: FastAPI):
     # UPDATED: Validate email configuration (warning only)
     try:
         settings.validate_email_config()
-        logger.info("✅ Email configuration validated successfully")
+        logger.info(" Email configuration validated successfully")
     except Exception as e:
         logger.warning(f"⚠️ Email configuration issue: {e}")
     
     # Initialize cache
     try:
         await cache_manager.initialize()
-        logger.info("✅ Cache initialized successfully")
+        logger.info(" Cache initialized successfully")
     except Exception as e:
-        logger.error(f"❌ Cache initialization failed: {e}")
+        logger.error(f" Cache initialization failed: {e}")
         # Don't raise here, let the app start but log the error
     
     yield  # Application runs here
     
     # Shutdown
-    logger.info("🛑 Shutting down News Digest API")
+    logger.info(" Shutting down News Digest API")
     await cache_manager.close()
 
 # Create FastAPI application

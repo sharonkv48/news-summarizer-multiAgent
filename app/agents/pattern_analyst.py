@@ -16,7 +16,7 @@ class PatternAnalystAgent:
     async def analyze_patterns(self, state: Dict[str, Any]) -> Dict[str, Any]:
         """Analyze patterns across all summaries"""
         try:
-            logger.info("🔍 Pattern Analyst: Starting pattern analysis")
+            logger.info(" Pattern Analyst: Starting pattern analysis")
             
             summaries = state.get("summaries", [])
             bias_analyses = state.get("bias_analyses", [])

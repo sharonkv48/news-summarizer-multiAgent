@@ -38,7 +38,7 @@ class VoiceAgent:
     async def apply_voice(self, state: Dict[str, Any]) -> Dict[str, Any]:
         """Apply editorial voice to all content"""
         try:
-            logger.info("🎭 Voice Agent: Applying editorial voice")
+            logger.info(" Voice Agent: Applying editorial voice")
             
             voice_profile = state.get("user_preferences", {}).get("voice_profile", "informed_analyst")
             summaries = state.get("summaries", [])

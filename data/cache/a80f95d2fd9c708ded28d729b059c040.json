@@ -1,0 +1,23 @@
+{
+  "key": "summary_e3b3edc0fcdbd08e",
+  "category": "summaries",
+  "value": {
+    "article_id": "e3b3edc0fcdbd08e",
+    "article_title": "US Republicans seek to shield oil giants as climate lawsuits advance",
+    "summary": "US Republicans are working to protect oil companies as climate-related lawsuits gain momentum at the state and local levels. During President Trump's second term, there has been a strong focus on supporting the oil industry and hindering the growth of renewable energy sources. This comes amid a surge in legal actions holding fossil fuel companies accountable for climate-related damages.",
+    "summary_length": 389,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-16T06:54:55.762368",
+    "source_url": "https://www.yahoo.com/news/articles/us-republicans-seek-shield-oil-011618564.html",
+    "original_source": "Yahoo Entertainment",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.8177570093457944
+    },
+    "content_hash": "90f1cae543136de72fdbdefa6af6c788"
+  },
+  "created_at": "2025-10-16T06:55:02.817735",
+  "expires_at": "2025-10-17T06:55:02.817177",
+  "ttl_hours": 24
+}

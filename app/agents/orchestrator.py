@@ -347,7 +347,7 @@ class OrchestratorAgent:
             state["current_step"] = "pattern_analysis"
             state["validation_passed"]["pre_pattern_analysis"] = True
             
-            logger.info("✅ Orchestrator: Successfully routed to Pattern Analyst")
+            logger.info(" Orchestrator: Successfully routed to Pattern Analyst")
             return state
             
         except Exception as e:
@@ -359,7 +359,7 @@ class OrchestratorAgent:
     async def validate_pattern_analysis_results(self, state: Dict[str, Any]) -> Dict[str, Any]:
         """Validate pattern analysis results"""
         try:
-            logger.info("🔍 Orchestrator: Validating pattern analysis results")
+            logger.info(" Orchestrator: Validating pattern analysis results")
             
             pattern_analyses = state.get("pattern_analyses", [])
             pattern_errors = state.get("pattern_analysis_errors", [])
@@ -377,7 +377,7 @@ class OrchestratorAgent:
             state["quality_scores"]["pattern_analysis"] = len(pattern_analyses) / max(len(state.get("summaries", [])), 1)
             state["current_step"] = "context_interpretation"
             
-            logger.info(f"✅ Orchestrator: Pattern analysis validated - {len(pattern_analyses)} patterns")
+            logger.info(f" Orchestrator: Pattern analysis validated - {len(pattern_analyses)} patterns")
             return state
             
         except Exception as e:
@@ -417,7 +417,7 @@ class OrchestratorAgent:
             state["current_step"] = "context_interpretation"
             state["validation_passed"]["pre_context_interpretation"] = True
             
-            logger.info("✅ Orchestrator: Successfully routed to Context Interpreter")
+            logger.info(" Orchestrator: Successfully routed to Context Interpreter")
             return state
             
         except Exception as e:
@@ -429,7 +429,7 @@ class OrchestratorAgent:
     async def validate_context_interpretation_results(self, state: Dict[str, Any]) -> Dict[str, Any]:
         """Validate context interpretation results"""
         try:
-            logger.info("🔍 Orchestrator: Validating context interpretation results")
+            logger.info(" Orchestrator: Validating context interpretation results")
             
             context_analyses = state.get("context_analyses", {})
             context_errors = state.get("context_errors", [])
@@ -450,7 +450,7 @@ class OrchestratorAgent:
             state["quality_scores"]["context_interpretation"] = (article_contexts + pattern_contexts) / max(len(state.get("summaries", [])) + len(state.get("pattern_analyses", [])), 1)
             state["current_step"] = "voice_application"
             
-            logger.info(f"✅ Orchestrator: Context interpretation validated - {article_contexts + pattern_contexts} contexts")
+            logger.info(f" Orchestrator: Context interpretation validated - {article_contexts + pattern_contexts} contexts")
             return state
             
         except Exception as e:
@@ -497,7 +497,7 @@ class OrchestratorAgent:
             state["current_step"] = "voice_application"
             state["validation_passed"]["pre_voice_application"] = True
             
-            logger.info(f"✅ Orchestrator: Successfully routed to Voice Agent (profile: {voice_profile})")
+            logger.info(f" Orchestrator: Successfully routed to Voice Agent (profile: {voice_profile})")
             return state
             
         except Exception as e:
@@ -509,7 +509,7 @@ class OrchestratorAgent:
     async def validate_voice_application_results(self, state: Dict[str, Any]) -> Dict[str, Any]:
         """Validate voice application results"""
         try:
-            logger.info("🔍 Orchestrator: Validating voice application results")
+            logger.info(" Orchestrator: Validating voice application results")
             
             voiced_content = state.get("voiced_content", {})
             voice_errors = state.get("voice_errors", [])
@@ -532,7 +532,7 @@ class OrchestratorAgent:
             state["quality_scores"]["voice_application"] = (voiced_summaries + voiced_patterns + voiced_contexts) / max(len(state.get("summaries", [])) + len(state.get("pattern_analyses", [])) + len(state.get("context_analyses", {}).get("articles", [])), 1)
             state["current_step"] = "enhanced_synthesis"
             
-            logger.info(f"✅ Orchestrator: Voice application validated - {voiced_summaries + voiced_patterns + voiced_contexts} items voiced")
+            logger.info(f" Orchestrator: Voice application validated - {voiced_summaries + voiced_patterns + voiced_contexts} items voiced")
             return state
             
         except Exception as e:
@@ -575,7 +575,7 @@ class OrchestratorAgent:
             state["orchestrator_decisions"].append(decision)
             state["validation_passed"]["pre_enhanced_synthesis"] = True
             
-            logger.info("✅ Orchestrator: Successfully routed to newsletter composition")
+            logger.info(" Orchestrator: Successfully routed to newsletter composition")
             return state
             
         except Exception as e:

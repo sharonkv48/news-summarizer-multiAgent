@@ -1,0 +1,23 @@
+{
+  "key": "summary_6b1c22ad3664ba6e",
+  "category": "summaries",
+  "value": {
+    "article_id": "6b1c22ad3664ba6e",
+    "article_title": "Oval Office Becomes a Diorama of Power Dynamics as Trump Goes After Rivals",
+    "summary": "During a news conference, President Trump targeted individuals he wanted prosecuted, with Todd Blanche, Deputy Attorney General, Attorney General Pam Bondi, and F.B.I. Director Kash Patel present. The event showcased power dynamics in the Oval Office.",
+    "summary_length": 251,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-16T09:01:31.429109",
+    "source_url": "https://www.nytimes.com/2025/10/15/us/politics/trump-bondi-patel-blanche-oval-office.html",
+    "original_source": "Rss",
+    "content_analysis": {
+      "original_length": 232,
+      "compression_ratio": 1.081896551724138
+    },
+    "content_hash": "32f1ef497ea489887a28ddcbcc6a1b1a"
+  },
+  "created_at": "2025-10-16T09:01:33.172899",
+  "expires_at": "2025-10-17T09:01:33.172899",
+  "ttl_hours": 24
+}

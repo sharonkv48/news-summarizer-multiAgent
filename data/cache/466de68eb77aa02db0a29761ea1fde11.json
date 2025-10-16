@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_25ddc0214f7b806c",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "25ddc0214f7b806c",
+    "article_title": "Trump Defends $20B Argentina Lifeline Plan | Balance of Power: Late Edition 10/14/2025",
+    "analysis_text": "### Analysis of News Content\n\n#### 1. Political Leaning Assessment:\n- **Leaning:** Unknown\n- **Confidence Level:** High\n- **Rationale:** The content provided does not include any specific policy details, ideological statements, or political rhetoric that could clearly indicate a political leaning. It merely states that former President Trump defended a financial plan, without any context on the nature of the plan or its implications.\n\n#### 2. Sentiment Analysis:\n- **Sentiment:** Neutral\n- **Examples:** The text states that \"Former President Trump has defended his $20 billion lifeline plan for Argentina.\" This is a straightforward presentation of an event (Trump defending a plan) without any evaluative or emotional language.\n\n#### 3. Factuality Score and Evidence Quality Assessment:\n- **Factuality Score:** Low\n- **Evidence Quality:** Low\n- **Rationale:** The content lacks detail and does not provide sources, specifics of the plan, or any quotes or data to substantiate the claim. The mention of the plan and its defense is not backed by any verifiable information or context.\n\n#### 4. Specific Bias Indicators Found in the Text:\n- **Bias Indicators:** None evident\n- **Rationale:** The text is too brief and lacks depth, which prevents any clear bias indicators such as emotional language, one-sided presentation, or selective reporting from being present. It simply reports an occurrence.\n\n#### 5. Overall Objectivity Assessment:\n- **Objectivity:** Medium\n- **Rationale:** While the text does not exhibit bias through emotional language or selective reporting, its lack of detail and context prevents it from being fully objective. Objective reporting would typically include more comprehensive coverage of the event, including different viewpoints or implications of the plan.\n\n### Conclusion:\nThe news content provided is neutral in sentiment and does not display a clear political leaning. However, it scores low on factuality due to the absence of detailed information and sources. The overall objectivity is medium, as the report is straightforward but lacks the depth and context typically expected in balanced reporting.",
+    "priority": "medium",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-16T09:04:14.985362",
+    "political_leaning": "center",
+    "sentiment": "mixed",
+    "factuality_score": 0.8,
+    "bias_confidence": "high",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "50a6a28ff2120c49b5488cc758907bd6"
+  },
+  "created_at": "2025-10-16T09:04:40.758758",
+  "expires_at": "2025-10-18T09:04:40.758758",
+  "ttl_hours": 48
+}

@@ -1,0 +1,23 @@
+{
+  "key": "summary_8de4597bb360e2b6",
+  "category": "summaries",
+  "value": {
+    "article_id": "8de4597bb360e2b6",
+    "article_title": "The case will test what is left of the Voting Rights Act after the Shelby County ruling.",
+    "summary": "The upcoming case will assess the current state of the Voting Rights Act following the Shelby County v. Holder ruling. This ruling, made by the Supreme Court in February 2013, had significant implications for voting rights. The case will serve as a test to determine the extent to which the Voting Rights Act remains effective and enforceable in safeguarding voting rights. Demonstrators gathered outside the Supreme Court before the Shelby County decision, highlighting the importance and impact of this legal issue.",
+    "summary_length": 517,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-15T21:29:34.454314",
+    "source_url": "https://www.nytimes.com/live/2025/10/15/us/supreme-court-voting-rights/the-case-will-test-what-is-left-of-the-voting-rights-act-after-the-shelby-county-ruling",
+    "original_source": "Rss",
+    "content_analysis": {
+      "original_length": 102,
+      "compression_ratio": 5.068627450980392
+    },
+    "content_hash": "b716ca8b62b00243ca5303ebb749fcff"
+  },
+  "created_at": "2025-10-15T21:29:34.976047",
+  "expires_at": "2025-10-16T21:29:34.976047",
+  "ttl_hours": 24
+}

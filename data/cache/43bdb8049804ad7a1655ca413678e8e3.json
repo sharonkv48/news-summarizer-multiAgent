@@ -1,0 +1,23 @@
+{
+  "key": "summary_ba82ed496cc5ab50",
+  "category": "summaries",
+  "value": {
+    "article_id": "ba82ed496cc5ab50",
+    "article_title": "Canon U.S.A., Inc. to Exhibit Diverse Printing Solutions as Title Sponsor of PRINTING United Expo 2025",
+    "summary": "Canon U.S.A., Inc. will be the title sponsor of the PRINTING United Expo in 2025. The company, known for its digital imaging solutions, will exhibit various production and large format printing options at the event. The expo will provide a platform for Canon to showcase its diverse printing solutions to a wide audience. The event will take place in 2025 in Melville, NY.",
+    "summary_length": 372,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-15T23:42:41.990223",
+    "source_url": "https://www.globenewswire.com/news-release/2025/10/14/3166583/0/en/Canon-U-S-A-Inc-to-Exhibit-Diverse-Printing-Solutions-as-Title-Sponsor-of-PRINTING-United-Expo-2025.html",
+    "original_source": "GlobeNewswire",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.7383177570093458
+    },
+    "content_hash": "09b6bf68e100fc5475fd0e78a985bf50"
+  },
+  "created_at": "2025-10-15T23:42:50.794938",
+  "expires_at": "2025-10-16T23:42:50.794938",
+  "ttl_hours": 24
+}

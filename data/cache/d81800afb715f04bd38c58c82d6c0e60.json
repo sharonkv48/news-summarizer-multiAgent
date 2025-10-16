@@ -1,0 +1,23 @@
+{
+  "key": "summary_22e3294df9424879",
+  "category": "summaries",
+  "value": {
+    "article_id": "22e3294df9424879",
+    "article_title": "Trump Administration Decimates Birth Control Office in Layoffs",
+    "summary": "The Trump administration has significantly reduced the staff of the Office of Population Affairs, a division of the Health and Human Services Department. This move has resulted in substantial layoffs within the office responsible for overseeing birth control programs.",
+    "summary_length": 268,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-16T09:01:29.476791",
+    "source_url": "https://www.nytimes.com/2025/10/15/us/politics/trump-birth-control-layoffs.html",
+    "original_source": "Rss",
+    "content_analysis": {
+      "original_length": 90,
+      "compression_ratio": 2.977777777777778
+    },
+    "content_hash": "f39943cb5c260bd7e16622ba4bdfbe48"
+  },
+  "created_at": "2025-10-16T09:01:33.049141",
+  "expires_at": "2025-10-17T09:01:33.049141",
+  "ttl_hours": 24
+}

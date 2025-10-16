@@ -1,0 +1,23 @@
+{
+  "key": "summary_f951ff55f1cd6907",
+  "category": "summaries",
+  "value": {
+    "article_id": "f951ff55f1cd6907",
+    "article_title": "Some U.S. airports refuse to play Noem video on shutdown impact, saying it's political",
+    "summary": "Several U.S. airports are declining to show a video featuring Homeland Security Secretary Kristi Noem, where she attributes the federal government shutdown to Democrats. The airports are citing political reasons for not playing the video. This decision is being made by airports of varying sizes across the nation.",
+    "summary_length": 314,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-16T09:01:22.636436",
+    "source_url": "https://japantoday.com/category/world/some-airports-refuse-to-play-noem-video-on-shutdown-impact-saying-it%27s-political",
+    "original_source": "Japan Today",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.4672897196261683
+    },
+    "content_hash": "99ef058699448353271bc1a02d9f6e36"
+  },
+  "created_at": "2025-10-16T09:01:32.762688",
+  "expires_at": "2025-10-17T09:01:32.762688",
+  "ttl_hours": 24
+}

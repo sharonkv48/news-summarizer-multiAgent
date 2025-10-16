@@ -1,0 +1,23 @@
+{
+  "key": "summary_56329bb9788f6bea",
+  "category": "summaries",
+  "value": {
+    "article_id": "56329bb9788f6bea",
+    "article_title": "\u30c7\u30b8\u30bf\u30eb\u30ec\u30b7\u30d4\u3001\u65e5\u7d4c\u4e3b\u50ac\u300cGenAI/SUM2025 \u30a4\u30f3\u30d1\u30af\u30c8\u30d4\u30c3\u30c1\u300d\u3067\u30ea\u30fc\u30c6\u30c3\u30af\u30b9\u8cde\u3092\u53d7\u8cde",
+    "summary": "At the \"GenAI/SUM2025 Impact Pitch\" event organized by Nikkei, a digital recipe platform received the Leetex Award. The platform's innovative use of technology and AI likely contributed to its recognition. The event aimed to showcase cutting-edge solutions and their potential impact on society. The award-winning digital recipe platform demonstrated its ability to leverage technology effectively, aligning with the event's focus on innovation and AI. This recognition highlights the platform's success in integrating AI into its services, positioning it as a leader in the digital recipe space.",
+    "summary_length": 596,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-16T06:35:01.527226",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000118.000083539.html",
+    "original_source": "Prtimes.jp",
+    "content_analysis": {
+      "original_length": 31,
+      "compression_ratio": 19.225806451612904
+    },
+    "content_hash": "3b1f9ae74e0b592a13a09d07e4a731aa"
+  },
+  "created_at": "2025-10-16T06:35:09.505465",
+  "expires_at": "2025-10-17T06:35:09.505465",
+  "ttl_hours": 24
+}

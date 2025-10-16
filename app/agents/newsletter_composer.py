@@ -44,7 +44,7 @@ class NewsletterComposerAgent:
     async def create_newsletter(self, state: Dict[str, Any]) -> Dict[str, Any]:
         """Create newsletter with deduplicated content"""
         try:
-            logger.info("🎨 Newsletter Composer: Creating deduplicated newsletter")
+            logger.info(" Newsletter Composer: Creating deduplicated newsletter")
             
             summaries = state.get("summaries", [])
             bias_analyses = state.get("bias_analyses", [])
@@ -114,7 +114,7 @@ class NewsletterComposerAgent:
                 "deduplication_applied": True
             }
             
-            logger.info(f"✅ Newsletter Composer: Created deduplicated newsletter with {len(top_stories_section.get('stories', []))} top stories and {len(quick_briefs_section.get('briefs', []))} briefs")
+            logger.info(f" Newsletter Composer: Created deduplicated newsletter with {len(top_stories_section.get('stories', []))} top stories and {len(quick_briefs_section.get('briefs', []))} briefs")
             return state
             
         except Exception as e:
@@ -132,7 +132,7 @@ class NewsletterComposerAgent:
                 if analysis and analysis.get("article_id"):
                     analysis_map[analysis["article_id"]] = analysis
             
-            # ✅ Filter valid summaries that have URLs
+            #  Filter valid summaries that have URLs
             valid_summaries = []
             for s in summaries:
                 if (s is not None and 
@@ -140,7 +140,7 @@ class NewsletterComposerAgent:
                     s.get("article_id") and 
                     s.get("article_title")):
                     
-                    # ✅ Check if summary has URL
+                    #  Check if summary has URL
                     if s.get("source_url"):
                         valid_summaries.append(s)
                     else:
@@ -178,14 +178,14 @@ class NewsletterComposerAgent:
             if not article or not isinstance(article, dict):
                 return None
                 
-            # ✅ GET THE URL
+            #  GET THE URL
             source_url = article.get("source_url", "")  # This comes from summarizer
             article_id = article.get("article_id", "")
             title = article.get("article_title", "")
             summary = article.get("summary", "")
             bias_analysis = article_data.get("bias_analysis", {})
             
-            # ✅ REQUIRE URL FOR STORY GENERATION
+            #  REQUIRE URL FOR STORY GENERATION
             if not source_url:
                 logger.warning(f"Skipping story generation - no URL for article: {title}")
                 return None
@@ -224,7 +224,7 @@ Create an engaging, balanced summary that:
                     "headline": title,
                     "summary": story_content.strip(),
                     "original_source": article.get('original_source', 'Unknown'),
-                    "source_url": source_url,  # ✅ USE THE URL
+                    "source_url": source_url,  #  USE THE URL
                     "bias_indicators": {
                         "leaning": bias_analysis.get('political_leaning', 'unknown'),
                         "sentiment": bias_analysis.get('sentiment', 'neutral'),
@@ -243,7 +243,7 @@ Create an engaging, balanced summary that:
     async def _generate_quick_brief(self, article_data: Dict) -> Optional[Dict[str, Any]]:
         """Generate a quick brief for an article WITH SOURCE LINK"""
         try:
-            # ✅ FIX: Comprehensive validation
+            #  FIX: Comprehensive validation
             if not article_data or not isinstance(article_data, dict):
                 logger.warning("Invalid article_data in quick brief generation")
                 return None
@@ -253,11 +253,11 @@ Create an engaging, balanced summary that:
                 logger.warning("No valid article found in article_data")
                 return None
             
-            # ✅ FIX: Safe field access with defaults
+            #  FIX: Safe field access with defaults
             article_id = article.get("article_id", "unknown")
-            title = article.get("article_title")  # ✅ Don't use default, check if exists
-            summary = article.get("summary")      # ✅ Don't use default, check if exists
-            source_url = article.get("source_url", "")  # ✅ GET SOURCE URL
+            title = article.get("article_title")  #  Don't use default, check if exists
+            summary = article.get("summary")      #  Don't use default, check if exists
+            source_url = article.get("source_url", "")  #  GET SOURCE URL
             
             # ✅ REQUIRE URL FOR QUICK BRIEF
             if not source_url:

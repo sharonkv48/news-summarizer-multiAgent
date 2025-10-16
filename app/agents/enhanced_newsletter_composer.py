@@ -48,7 +48,7 @@ class EnhancedNewsletterComposer:
     async def create_enhanced_newsletter(self, state: Dict[str, Any]) -> Dict[str, Any]:
         """Create newsletter with BOTH basic and enhanced content"""
         try:
-            logger.info("🎨 Enhanced Newsletter Composer: Creating dual-output newsletter")
+            logger.info(" Enhanced Newsletter Composer: Creating dual-output newsletter")
             
             # First, get the basic newsletter (with deduplication)
             from .newsletter_composer import newsletter_composer
@@ -111,7 +111,7 @@ class EnhancedNewsletterComposer:
     async def create_smart_distribution_newsletter(self, state: Dict[str, Any]) -> Dict[str, Any]:
         """Create newsletter with smart content distribution to avoid duplicates"""
         try:
-            logger.info("🎨 Enhanced Newsletter Composer: Creating smart-distributed newsletter")
+            logger.info(" Enhanced Newsletter Composer: Creating smart-distributed newsletter")
             
             # Get all content
             voiced_content = state.get("voiced_content", {})

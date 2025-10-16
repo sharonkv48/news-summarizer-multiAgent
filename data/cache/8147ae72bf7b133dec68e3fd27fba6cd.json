@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_ab7486e6db2189a9",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "ab7486e6db2189a9",
+    "article_title": "See How Elaborate Corn Mazes Are Made",
+    "analysis_text": "1. **Political Leaning Assessment with Confidence Level**\n   - **Assessment**: Unknown\n   - **Confidence Level**: High\n   - **Rationale**: The content focuses on the topic of corn mazes, a subject that does not inherently involve political discourse or leanings. It discusses agricultural entertainment without any reference to political issues, policies, or ideologies.\n\n2. **Sentiment Analysis with Specific Examples**\n   - **Assessment**: Neutral\n   - **Rationale**: The text describes the process of creating corn mazes in a factual manner, highlighting the creativity and innovation involved. There are no overtly positive or negative tones; it simply presents information about how corn mazes are made and their thematic elements.\n\n3. **Factuality Score and Evidence Quality Assessment**\n   - **Assessment**: Medium\n   - **Rationale**: The article mentions that specialized firms are hired by farms to design corn mazes and mentions themes like Sesame Street, which is plausible and aligns with common practices. However, it lacks specific examples of firms, farms, or detailed processes, which would provide verifiable details and enhance the credibility of the claims.\n\n4. **Specific Bias Indicators Found in the Text**\n   - **Assessment**: None detected\n   - **Rationale**: The content does not use emotional or loaded language, nor does it present information in a one-sided manner. There are no indications of selective reporting, and the framing does not favor any particular perspective. The text maintains a neutral and informative tone throughout.\n\n5. **Overall Objectivity Assessment**\n   - **Assessment**: Objective\n   - **Rationale**: The article sticks to describing the process and thematic elements of corn mazes without swaying towards subjective interpretations or biased presentations. It provides a straightforward account of how corn mazes are designed and their purpose, making it an objective piece of content.\n\nIn summary, the news content about corn mazes is politically neutral, maintains a neutral sentiment, has a medium level of factuality due to some lack of detailed evidence, shows no significant bias indicators, and is overall objective in its presentation.",
+    "priority": "medium",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-15T23:44:38.250146",
+    "political_leaning": "center",
+    "sentiment": "positive",
+    "factuality_score": 0.8,
+    "bias_confidence": "high",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "d5debe23f85736a08daca012f62b5ade"
+  },
+  "created_at": "2025-10-15T23:44:38.500812",
+  "expires_at": "2025-10-17T23:44:38.500812",
+  "ttl_hours": 48
+}

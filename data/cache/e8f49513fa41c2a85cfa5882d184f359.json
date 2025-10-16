@@ -1,0 +1,23 @@
+{
+  "key": "bias_analysis_ab2f8b9c7a1fbc75",
+  "category": "bias_analyses",
+  "value": {
+    "article_id": "ab2f8b9c7a1fbc75",
+    "article_title": "Notice: NR25 6TL, Garry Clement-Boggis: environmental permit application advertisement - EPR/GP3421LH/A001",
+    "analysis_text": "### Political Leaning Assessment:\n- **Leaning:** Center\n- **Confidence Level:** High\nThe content of the advertisement is focused on a procedural announcement regarding an environmental permit application. It does not advocate for any specific political ideology or policy but rather informs about a regulatory process. This is typical of government communications which are generally neutral and aimed at compliance and public awareness.\n\n### Sentiment Analysis:\n- **Sentiment:** Neutral\n- **Examples:** The text simply states the purpose of the advertisement, which is to inform the public about an environmental permit application and to invite feedback. There is no use of positive or negative language that would suggest a particular sentiment; it maintains a factual and informative tone.\n\n### Factuality Score and Evidence Quality Assessment:\n- **Factuality:** High\n- **Evidence Quality:** The advertisement provides specific details such as the name of the applicant (Garry Clement-Boggis), the location (NR25 6TL), and the reference number (EPR/GP3421LH/A001). These details support the factuality of the announcement. There is no speculative language or unverifiable claims.\n\n### Specific Bias Indicators Found in the Text:\n- **Bias Indicators:** None\nThe text does not exhibit emotional or loaded language, nor does it present information in a one-sided manner. There are no omissions of key facts that would be necessary for understanding the context of the permit application. The framing is neutral, focusing solely on the procedural aspects of the permit application.\n\n### Overall Objectivity Assessment:\n- **Objectivity:** High\nThe advertisement is straightforward and factual, serving its purpose of notifying the public about a regulatory matter. It does not attempt to manipulate perception or push a particular agenda. The lack of emotional language, balanced presentation, and inclusion of specific details all contribute to its high objectivity.\n\nIn conclusion, the analyzed content is a typical example of a government-issued public notice that adheres to standards of neutrality and objectivity, aimed at ensuring public awareness and participation in environmental regulation processes.",
+    "priority": "medium",
+    "model_used": "gpt-4",
+    "analyzed_at": "2025-10-15T21:34:18.816481",
+    "political_leaning": "center",
+    "sentiment": "positive",
+    "factuality_score": 0.6,
+    "bias_confidence": "high",
+    "bias_indicators": [],
+    "key_findings": [],
+    "analysis_quality": "medium",
+    "content_hash": "f4c55ed6b2542deb7bc866102411c081"
+  },
+  "created_at": "2025-10-15T21:35:08.593356",
+  "expires_at": "2025-10-17T21:35:08.593356",
+  "ttl_hours": 48
+}

@@ -1,0 +1,23 @@
+{
+  "key": "summary_d7e260d09f2c3316",
+  "category": "summaries",
+  "value": {
+    "article_id": "d7e260d09f2c3316",
+    "article_title": "Pocketknife incident at Kansas-Texas Tech game sparks manhunt by authorities",
+    "summary": "During a college football game between Texas Tech and Kansas, an incident involving a pocketknife occurred, prompting a manhunt by authorities. The incident escalated the game beyond the typical sports event.",
+    "summary_length": 208,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-15T23:42:31.326384",
+    "source_url": "https://www.marca.com/en/ncaa/2025/10/14/68ee8f1e46163fb85f8b45e2.html",
+    "original_source": "Marca",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 0.9719626168224299
+    },
+    "content_hash": "5fa4ce038e6915c631d5afdb4332a865"
+  },
+  "created_at": "2025-10-15T23:42:50.620072",
+  "expires_at": "2025-10-16T23:42:50.620072",
+  "ttl_hours": 24
+}

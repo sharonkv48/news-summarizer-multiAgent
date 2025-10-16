@@ -1,0 +1,23 @@
+{
+  "key": "summary_1d0b137a9e402c52",
+  "category": "summaries",
+  "value": {
+    "article_id": "1d0b137a9e402c52",
+    "article_title": "Boomi\u3001Forrester Research, Inc.\u304c\u5b9f\u65bd\u3057\u305f\u6700\u65b0\u306eTotal Economic Impact(TM)\uff08\u7dcf\u7d4c\u6e08\u52b9\u679c\uff09\u8abf\u67fb\u3067\u3001ROI347%\u30fbNPV980\u4e07\u30c9\u30eb\u9054\u6210\u3092\u5831\u544a",
+    "summary": "Boomi, in collaboration with Forrester Research, Inc., reported achieving a 347% ROI and a $9.8 million NPV in its latest Total Economic Impact study. The study focused on the Boomi Enterprise Platform, conducted by Forrester in 2025. The platform demonstrated significant financial benefits, with a high return on investment and net present value.",
+    "summary_length": 348,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-16T06:35:05.119437",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000051.000068656.html",
+    "original_source": "Prtimes.jp",
+    "content_analysis": {
+      "original_length": 212,
+      "compression_ratio": 1.6415094339622642
+    },
+    "content_hash": "2fad039626667af69d1752c8464755a8"
+  },
+  "created_at": "2025-10-16T06:35:09.637063",
+  "expires_at": "2025-10-17T06:35:09.634465",
+  "ttl_hours": 24
+}

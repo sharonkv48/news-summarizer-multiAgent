@@ -1,0 +1,23 @@
+{
+  "key": "summary_9c236eaafd087bd5",
+  "category": "summaries",
+  "value": {
+    "article_id": "9c236eaafd087bd5",
+    "article_title": "The Shutdown Continues: Rate Cut Likely, Employment & Housing Weaken",
+    "summary": "The equity markets experienced a sell-off due to trade tensions with China at the end of the week. China implemented a new export control policy for rare earths, requiring foreign entities to obtain a license for exports. This development occurred amidst ongoing trade disputes between the two countries.",
+    "summary_length": 304,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-15T21:29:22.089277",
+    "source_url": "https://www.forbes.com/sites/greatspeculations/2025/10/14/the-shutdown-continues-rate-cut-likely-employment--housing-weaken/",
+    "original_source": "Forbes",
+    "content_analysis": {
+      "original_length": 214,
+      "compression_ratio": 1.4205607476635513
+    },
+    "content_hash": "2f773f78f05d33a35530cc4e1a8d2563"
+  },
+  "created_at": "2025-10-15T21:29:34.454314",
+  "expires_at": "2025-10-16T21:29:34.454314",
+  "ttl_hours": 24
+}

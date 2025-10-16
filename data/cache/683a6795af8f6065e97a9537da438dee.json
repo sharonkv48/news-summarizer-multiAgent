@@ -1,0 +1,23 @@
+{
+  "key": "summary_390ab90b9ce8d019",
+  "category": "summaries",
+  "value": {
+    "article_id": "390ab90b9ce8d019",
+    "article_title": "INSIGHT LAB\u3001Honda\u306e\u90e8\u9580\u6a2a\u65adDX\u306e\u63a8\u9032\u3092\u652f\u63f4 \u2015 \u4e8b\u4f8b\u3092\u521d\u516c\u958b",
+    "summary": "INSIGHT LAB is supporting Honda in advancing cross-departmental digital transformation (DX) efforts. They have released a case study to showcase this collaboration. The details of the case study were not provided in the article.",
+    "summary_length": 228,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-16T06:34:59.449834",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000076.000033210.html",
+    "original_source": "Prtimes.jp",
+    "content_analysis": {
+      "original_length": 208,
+      "compression_ratio": 1.0961538461538463
+    },
+    "content_hash": "c0dc6d49602fb1e1e3f308fc103031f6"
+  },
+  "created_at": "2025-10-16T06:35:09.464000",
+  "expires_at": "2025-10-17T06:35:09.464000",
+  "ttl_hours": 24
+}

@@ -1,0 +1,23 @@
+{
+  "key": "summary_571ad836786636b3",
+  "category": "summaries",
+  "value": {
+    "article_id": "571ad836786636b3",
+    "article_title": "Ghana to seal zero-tariff trade deal with China by end of October - President Mahama",
+    "summary": "Ghana's President John Dramani Mahama announced that Ghana is on track to complete a zero-tariff trade deal with China by the end of October 2025. This agreement follows China's move in December 2024 to increase market access.",
+    "summary_length": 226,
+    "strategy_used": "standard",
+    "model_used": "gpt-35-turbo",
+    "generated_at": "2025-10-15T21:29:30.529498",
+    "source_url": "https://www.ghanaweb.com/GhanaHomePage/business/Ghana-to-seal-zero-tariff-trade-deal-with-China-by-end-of-October-President-Mahama-2005104",
+    "original_source": "GhanaWeb",
+    "content_analysis": {
+      "original_length": 213,
+      "compression_ratio": 1.0610328638497653
+    },
+    "content_hash": "340f95c9cc53e92b13395af8d846670d"
+  },
+  "created_at": "2025-10-15T21:29:34.844445",
+  "expires_at": "2025-10-16T21:29:34.844445",
+  "ttl_hours": 24
+}

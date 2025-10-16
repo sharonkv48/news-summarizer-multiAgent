@@ -710,12 +710,9 @@ def render_quick_briefs(briefs_data):
                 <p style='margin: 0 0 0.5rem 0; font-weight: 600; color: #1a1a1a; font-size: 1rem;'>
                     {headline}
                 </p>
-                <p style='margin: 0 0 0.5rem 0; color: #525252; line-height: 1.6;'>
+                <p style='margin: 0; color: #525252; line-height: 1.6;'>
                     {brief_text}
                 </p>
-                <div class='source-info'>
-                    {brief.get('source', 'Unknown Source')}
-                </div>
             </div>
             """, unsafe_allow_html=True)
         
