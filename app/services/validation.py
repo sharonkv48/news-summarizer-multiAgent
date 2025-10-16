@@ -1,4 +1,3 @@
-# Output validation
 import logging
 from typing import Dict, List, Any, Tuple
 import re

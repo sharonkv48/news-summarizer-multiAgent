@@ -1,4 +1,3 @@
-# GPT-4
 import logging
 import asyncio
 from typing import Dict, List, Any, Optional, Tuple
@@ -18,7 +17,7 @@ class BiasAnalystAgent:
     def __init__(self):
         self.validation_service = ValidationService()
         self.model_deployment = settings.AZURE_GPT4_DEPLOYMENT
-        self.max_concurrent_requests = 3  # Lower due to GPT-4 cost/limits
+        self.max_concurrent_requests = 3
         self.analysis_categories = {
             "political_leaning": ["left", "center", "right", "unknown", "mixed"],
             "sentiment": ["positive", "negative", "neutral", "mixed"],
@@ -29,53 +28,44 @@ class BiasAnalystAgent:
     async def analyze_bias(self, state: Dict[str, Any]) -> Dict[str, Any]:
         """Main method to analyze bias in articles and summaries"""
         try:
-            logger.info("[BIAS] Bias Analyst: Starting bias analysis")
+            logger.info("Starting bias analysis")
             
             summaries = state.get("summaries", [])
             bias_priority = state.get("bias_analysis_priority", {})
             
-            # [OK] FIX: Filter invalid summaries
             valid_summaries = [s for s in summaries if s is not None and isinstance(s, dict)]
             
             if not valid_summaries:
-                logger.warning("[WARNING] No valid summaries available for bias analysis")
+                logger.warning("No valid summaries available for bias analysis")
                 state["bias_analyses"] = []
                 return state
             
-            # [OK] FIX: Always analyze at least some articles, even with small input
-            min_articles_to_analyze = min(2, len(valid_summaries))  # At least 2 or all if less
+            min_articles_to_analyze = min(2, len(valid_summaries))
             
-            # Prioritize articles for analysis
             articles_to_analyze = self._prioritize_articles_for_analysis(valid_summaries, bias_priority)
             
-            # [OK] FIX: Ensure we analyze at least minimum number of articles
             if len(articles_to_analyze) < min_articles_to_analyze:
-                # Add more articles to reach minimum
                 additional_needed = min_articles_to_analyze - len(articles_to_analyze)
                 analyzed_ids = {a["article_id"] for a in articles_to_analyze}
                 
                 for summary in valid_summaries:
                     if summary["article_id"] not in analyzed_ids and additional_needed > 0:
                         article = summary.copy()
-                        article["analysis_priority"] = "medium"  # Default priority
+                        article["analysis_priority"] = "medium"
                         articles_to_analyze.append(article)
                         additional_needed -= 1
-                
-                logger.info(f"[METRICS] Added {min_articles_to_analyze - len(articles_to_analyze)} additional articles for analysis")
             
             if not articles_to_analyze:
-                logger.info("[METRICS] No articles selected for bias analysis")
+                logger.info("No articles selected for bias analysis")
                 state["bias_analyses"] = []
                 return state
             
-            # Check cache for existing analyses
             cached_analyses = await self._get_cached_analyses(articles_to_analyze)
             articles_to_process = [article for i, article in enumerate(articles_to_analyze) 
                                  if i not in cached_analyses]
             
-            logger.info(f"[CACHE] Using {len(cached_analyses)} cached analyses, generating {len(articles_to_process)} new ones")
+            logger.info(f"Using {len(cached_analyses)} cached analyses, generating {len(articles_to_process)} new ones")
             
-            # Generate analyses for uncached articles
             new_analyses = []
             analysis_errors = []
             
@@ -85,16 +75,12 @@ class BiasAnalystAgent:
                 )
                 analysis_errors.extend(new_errors)
                 
-                # Cache new analyses
                 await self._cache_analyses(articles_to_process, new_analyses)
             
-            # Combine cached and new analyses
             all_analyses = cached_analyses + new_analyses
             
-            # Validate analyses
             validation_result = await self.validation_service.validate_bias_analyses(all_analyses)
             
-            # Update state
             state["bias_analyses"] = all_analyses
             state["bias_analysis_errors"] = analysis_errors
             state["bias_analysis_metrics"] = {
@@ -106,63 +92,56 @@ class BiasAnalystAgent:
                 "validation_result": validation_result
             }
             
-            logger.info(f"[OK] Bias Analyst: Generated {len(all_analyses)} analyses "
-                       f"({len(cached_analyses)} cached, {len(new_analyses)} new)")
+            logger.info(f"Generated {len(all_analyses)} analyses ({len(cached_analyses)} cached, {len(new_analyses)} new)")
             
             return state
             
         except Exception as e:
-            logger.error(f"[ERROR] Bias Analyst: Bias analysis failed: {str(e)}")
+            logger.error(f"Bias analysis failed: {str(e)}")
             state.setdefault("bias_analysis_errors", []).append(f"Bias analysis failed: {str(e)}")
             state["bias_analyses"] = []
             return state
     
     def _prioritize_articles_for_analysis(self, summaries: List[Dict], bias_priority: Dict) -> List[Dict]:
-        """Select which articles to analyze - be more inclusive"""
+        """Select which articles to analyze"""
         try:
-            # [OK] FIX: Filter out invalid summaries first
             valid_summaries = [s for s in summaries if s is not None and isinstance(s, dict)]
             
             if not valid_summaries:
                 logger.warning("No valid summaries available for bias analysis")
                 return []
             
-            # [OK] FIX: If we have orchestrator priority, use it
             if bias_priority and "high_priority" in bias_priority:
                 high_priority_indices = bias_priority.get("high_priority", [])
                 medium_priority_indices = bias_priority.get("medium_priority", [])
                 
                 prioritized_articles = []
                 
-                # Add high priority articles
                 for idx in high_priority_indices:
                     if idx < len(valid_summaries):
                         article = valid_summaries[idx].copy()
                         article["analysis_priority"] = "high"
                         prioritized_articles.append(article)
                 
-                # [OK] FIX: Be more generous with medium priority
-                medium_limit = max(3, len(high_priority_indices))  # At least 3 medium priority
+                medium_limit = max(3, len(high_priority_indices))
                 for idx in medium_priority_indices[:medium_limit]:
                     if idx < len(valid_summaries):
                         article = valid_summaries[idx].copy()
                         article["analysis_priority"] = "medium"
                         prioritized_articles.append(article)
                 
-                logger.info(f"[METRICS] Using orchestrator priority: {len(prioritized_articles)} articles")
+                logger.info(f"Using orchestrator priority: {len(prioritized_articles)} articles")
                 return prioritized_articles
             
             else:
-                # [OK] FIX: Fallback - analyze more articles when no priority is given
                 return self._fallback_prioritization_generous(valid_summaries)
                 
         except Exception as e:
             logger.error(f"Priority analysis failed: {str(e)}")
-            # [OK] FIX: In case of error, analyze first few articles
             return [s.copy() for s in valid_summaries[:3]]
     
     def _fallback_prioritization_generous(self, summaries: List[Dict]) -> List[Dict]:
-        """More generous fallback prioritization"""
+        """Fallback prioritization when no explicit priority is provided"""
         try:
             prioritized = []
             controversial_keywords = [
@@ -171,12 +150,10 @@ class BiasAnalystAgent:
                 "trump", "biden", "republican", "democrat", "congress", "senate"
             ]
             
-            # First pass: look for obviously controversial articles
             high_priority_count = 0
             for summary in summaries:
                 content = f"{summary.get('article_title', '')} {summary.get('summary', '')}".lower()
                 
-                # Score based on controversial keywords
                 keyword_count = sum(1 for keyword in controversial_keywords if keyword in content)
                 
                 if keyword_count >= 2:
@@ -185,39 +162,34 @@ class BiasAnalystAgent:
                     prioritized.append(article)
                     high_priority_count += 1
             
-            # [OK] FIX: If we found high-priority articles, add some medium ones too
             if high_priority_count > 0:
                 medium_added = 0
                 for summary in summaries:
-                    if summary not in [p["article"] for p in prioritized]:  # Not already added
+                    if summary not in [p["article"] for p in prioritized]:
                         content = f"{summary.get('article_title', '')} {summary.get('summary', '')}".lower()
                         keyword_count = sum(1 for keyword in controversial_keywords if keyword in content)
                         
-                        if keyword_count >= 1 and medium_added < 3:  # Add up to 3 medium priority
+                        if keyword_count >= 1 and medium_added < 3:
                             article = summary.copy()
                             article["analysis_priority"] = "medium"
                             prioritized.append(article)
                             medium_added += 1
             
-            # [OK] FIX: If no controversial articles found, analyze a mix
             if not prioritized:
-                # Take a sample of articles for analysis
                 sample_size = min(5, len(summaries))
                 for i, summary in enumerate(summaries[:sample_size]):
                     article = summary.copy()
-                    # Mark first 2 as high, rest as medium
                     article["analysis_priority"] = "high" if i < 2 else "medium"
                     prioritized.append(article)
                 
-                logger.info(f"[METRICS] No controversial articles found, analyzing {len(prioritized)} sample articles")
+                logger.info(f"No controversial articles found, analyzing {len(prioritized)} sample articles")
             else:
-                logger.info(f"[METRICS] Found {len(prioritized)} articles for bias analysis ({high_priority_count} high priority)")
+                logger.info(f"Found {len(prioritized)} articles for bias analysis ({high_priority_count} high priority)")
             
             return prioritized
                 
         except Exception as e:
             logger.warning(f"Fallback prioritization failed: {str(e)}")
-            # Ultimate fallback: analyze first 3 articles
             return [s.copy() for s in summaries[:3]]
     
     async def _generate_analyses_batch(self, articles: List[Dict]) -> Tuple[List[Dict], List[str]]:
@@ -225,18 +197,15 @@ class BiasAnalystAgent:
         analyses = []
         errors = []
         
-        # Process in smaller batches due to GPT-4 constraints
         batch_size = self.max_concurrent_requests
         for i in range(0, len(articles), batch_size):
             batch = articles[i:i + batch_size]
             
-            # Create tasks for concurrent processing
             tasks = []
             for article in batch:
                 task = self._generate_single_analysis(article)
                 tasks.append(task)
             
-            # Process batch concurrently
             try:
                 batch_results = await asyncio.gather(*tasks, return_exceptions=True)
                 
@@ -256,9 +225,8 @@ class BiasAnalystAgent:
                 for j in range(len(batch)):
                     errors.append(f"Article {i + j}: Batch processing error")
             
-            # Rate limiting between batches (GPT-4 is more expensive)
             if i + batch_size < len(articles):
-                await asyncio.sleep(1.0)  # Longer delay for GPT-4
+                await asyncio.sleep(1.0)
         
         return analyses, errors
     
@@ -274,13 +242,11 @@ class BiasAnalystAgent:
                 logger.warning(f"Article {article_id}: Summary too short for bias analysis")
                 return None
             
-            # Prepare analysis prompt
             system_prompt = BIAS_ANALYSIS_PROMPTS["system"]
             user_prompt = BIAS_ANALYSIS_PROMPTS["user"].format(
                 title=title, content=summary
             )
             
-            # Generate analysis using Azure OpenAI GPT-4
             analysis_text = await azure_clients.create_chat_completion(
                 client_type="gpt4",
                 messages=[
@@ -288,8 +254,8 @@ class BiasAnalystAgent:
                     {"role": "user", "content": user_prompt}
                 ],
                 model_deployment=self.model_deployment,
-                max_tokens=800,  # More tokens for detailed analysis
-                temperature=0.1,  # Lower temperature for more consistent analysis
+                max_tokens=800,
+                temperature=0.1,
                 top_p=0.9
             )
             
@@ -297,10 +263,8 @@ class BiasAnalystAgent:
                 logger.warning(f"Article {article_id}: Generated analysis is too short")
                 return None
             
-            # Parse the analysis into structured data
             structured_analysis = self._parse_analysis_response(analysis_text, article_id)
             
-            # Create analysis object
             analysis = {
                 "article_id": article_id,
                 "article_title": title,
@@ -318,11 +282,10 @@ class BiasAnalystAgent:
             raise
     
     def _parse_analysis_response(self, analysis_text: str, article_id: str) -> Dict[str, Any]:
-        """Parse AI response with better consistency and fallbacks"""
+        """Parse AI response into structured data with fallback defaults"""
         try:
-            # Initialize with sensible defaults
             structured_analysis = {
-                "political_leaning": "center",  # Default to center instead of unknown
+                "political_leaning": "center",
                 "sentiment": "neutral",
                 "factuality_score": 0.7,
                 "bias_confidence": "medium",
@@ -333,7 +296,6 @@ class BiasAnalystAgent:
             
             analysis_lower = analysis_text.lower()
             
-            # Enhanced political leaning detection
             leaning_indicators = {
                 "left": [
                     "progressive", "liberal", "left-leaning", "democrat", "progressive", 
@@ -349,26 +311,22 @@ class BiasAnalystAgent:
                 ]
             }
             
-            # Count matches for each leaning
             leaning_scores = {}
             for leaning, indicators in leaning_indicators.items():
                 score = sum(2 if f" {indicator} " in f" {analysis_lower} " else 0 for indicator in indicators)
                 leaning_scores[leaning] = score
             
-            # Determine leaning with confidence
             max_score = max(leaning_scores.values())
-            if max_score >= 2:  # Strong signal
+            if max_score >= 2:
                 structured_analysis["political_leaning"] = max(leaning_scores.items(), key=lambda x: x[1])[0]
                 structured_analysis["bias_confidence"] = "high"
-            elif max_score >= 1:  # Weak signal
+            elif max_score >= 1:
                 structured_analysis["political_leaning"] = max(leaning_scores.items(), key=lambda x: x[1])[0]
                 structured_analysis["bias_confidence"] = "low"
             else:
-                # No clear signal, use content-based fallback
                 structured_analysis["political_leaning"] = self._fallback_leaning_detection(analysis_lower)
                 structured_analysis["bias_confidence"] = "low"
             
-            # Enhanced sentiment detection
             sentiment_words = {
                 "positive": ["positive", "favorable", "supportive", "optimistic", "praising", "success", "achievement"],
                 "negative": ["negative", "critical", "unfavorable", "pessimistic", "condemning", "problem", "issue"],
@@ -380,13 +338,12 @@ class BiasAnalystAgent:
                     structured_analysis["sentiment"] = sentiment
                     break
             
-            # Improved factuality scoring
+            factuality_score = 0.7
             factuality_indicators = {
                 "high": ["well-sourced", "evidence-based", "verified", "factual", "accurate", "supported"],
                 "low": ["unsubstantiated", "speculative", "rumor", "unverified", "claim without evidence"]
             }
             
-            factuality_score = 0.7  # Default
             for level, indicators in factuality_indicators.items():
                 for indicator in indicators:
                     if indicator in analysis_lower:
@@ -401,7 +358,6 @@ class BiasAnalystAgent:
             
         except Exception as e:
             logger.warning(f"Analysis parsing failed for article {article_id}: {str(e)}")
-            # Return conservative defaults
             return {
                 "political_leaning": "center",
                 "sentiment": "neutral", 
@@ -413,17 +369,15 @@ class BiasAnalystAgent:
 
     def _fallback_leaning_detection(self, content: str) -> str:
         """Fallback leaning detection based on content patterns"""
-        # Tech/business content often leans center
         tech_business_terms = ["startup", "valuation", "funding", "tech", "ai", "software", "business"]
         if any(term in content for term in tech_business_terms):
             return "center"
         
-        # Political content might need more nuance, but default to center
         political_terms = ["government", "policy", "election", "congress"]
         if any(term in content for term in political_terms):
-            return "center"  # Conservative default
+            return "center"
         
-        return "center"  # Ultimate fallback
+        return "center"
     
     async def _get_cached_analyses(self, articles: List[Dict]) -> List[Dict]:
         """Get cached bias analyses for articles"""
@@ -436,7 +390,6 @@ class BiasAnalystAgent:
                     cache_key = f"bias_analysis_{article_id}"
                     cached_analysis = await cache_manager.get("bias_analyses", cache_key)
                     if cached_analysis:
-                        # Validate cache is still relevant
                         current_content_hash = self._generate_analysis_hash(
                             article.get("article_title", ""), 
                             article.get("summary", "")
@@ -446,7 +399,6 @@ class BiasAnalystAgent:
                         if cached_content_hash == current_content_hash:
                             cached_analyses.append(cached_analysis)
                         else:
-                            # Content changed, invalidate cache
                             await cache_manager.delete("bias_analyses", cache_key)
             
             return cached_analyses
@@ -458,23 +410,21 @@ class BiasAnalystAgent:
     async def _cache_analyses(self, articles: List[Dict], analyses: List[Dict]):
         """Cache generated bias analyses"""
         try:
-            # Create mapping for easy lookup
             analysis_map = {analysis["article_id"]: analysis for analysis in analyses}
             
             for article in articles:
                 article_id = article.get("article_id")
                 if article_id and article_id in analysis_map:
                     analysis = analysis_map[article_id]
-                    # Add content hash for cache validation
                     analysis["content_hash"] = self._generate_analysis_hash(
                         article.get("article_title", ""),
                         article.get("summary", "")
                     )
                     
                     cache_key = f"bias_analysis_{article_id}"
-                    await cache_manager.set("bias_analyses", cache_key, analysis, ttl_hours=48)  # 48 hours
+                    await cache_manager.set("bias_analyses", cache_key, analysis, ttl_hours=48)
             
-            logger.info(f"[CACHE] Cached {len(analyses)} bias analyses")
+            logger.info(f"Cached {len(analyses)} bias analyses")
             
         except Exception as e:
             logger.warning(f"Bias analysis cache storage failed: {str(e)}")
@@ -486,9 +436,8 @@ class BiasAnalystAgent:
         return hashlib.md5(content.encode()).hexdigest()
     
     async def analyze_article_comprehensive(self, article: Dict) -> Optional[Dict]:
-        """Comprehensive bias analysis for a single article (for detailed review)"""
+        """Comprehensive bias analysis for a single article with detailed assessment"""
         try:
-            # More detailed prompt for comprehensive analysis
             system_prompt = """You are an expert media analyst. Provide a comprehensive bias analysis including:
 1. Political leaning with confidence level
 2. Emotional sentiment and tone
@@ -531,5 +480,4 @@ Analyze for political bias, sentiment, factuality, and objectivity. Provide spec
             logger.error(f"Comprehensive analysis failed: {str(e)}")
             return None
 
-# Global bias analyst instance
 bias_analyst = BiasAnalystAgent()

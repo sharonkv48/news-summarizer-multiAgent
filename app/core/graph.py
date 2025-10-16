@@ -1,11 +1,9 @@
-# LangGraph workflow
 import logging
 from typing import Dict, Any
 from langgraph.graph import StateGraph, END
-from langgraph.graph.message import add_messages  # [OK] ADD THIS LINE
+from langgraph.graph.message import add_messages  
 from datetime import datetime
 
-# Your other imports
 from ..agents.summarizer import summarizer
 from ..agents.bias_analyst import bias_analyst
 from ..agents.newsletter_composer import newsletter_composer
@@ -13,10 +11,10 @@ from .state import NewsState, create_initial_state
 from .config import settings
 from ..agents.orchestrator import orchestrator
 from ..agents.news_collector import news_collector
-from ..agents.pattern_analyst import pattern_analyst  # NEW
-from ..agents.context_interpreter import context_interpreter  # NEW
-from ..agents.voice_agent import voice_agent  # NEW
-from ..agents.enhanced_newsletter_composer import enhanced_newsletter_composer  # NEW
+from ..agents.pattern_analyst import pattern_analyst  
+from ..agents.context_interpreter import context_interpreter  
+from ..agents.voice_agent import voice_agent  
+from ..agents.enhanced_newsletter_composer import enhanced_newsletter_composer  
 from ..utils.logger import logger
 
 
@@ -44,7 +42,7 @@ class NewsDigestGraph:
         workflow.add_node("analyze_bias", self._analyze_bias)
         workflow.add_node("validate_bias_analysis", self._validate_bias_analysis)
         
-        # NEW: Enhanced analysis nodes
+        #  Enhanced analysis nodes
         workflow.add_node("analyze_patterns", self._analyze_patterns)
         workflow.add_node("validate_pattern_analysis", self._validate_pattern_analysis)
         workflow.add_node("add_context", self._add_context)
@@ -213,7 +211,7 @@ class NewsDigestGraph:
                 "errors_encountered": self._count_total_errors(state)
             }
             
-            # ✅ FIX: Handle export with error recovery
+            # Handle export with error recovery
             try:
                 from app.services.storage import newsletter_exporter
                 
@@ -256,7 +254,7 @@ class NewsDigestGraph:
             return state
             
         except Exception as e:
-            logger.error(f"❌ Orchestrator: Workflow finalization failed: {str(e)}")
+            logger.error(f" Orchestrator: Workflow finalization failed: {str(e)}")
             state.setdefault("output_errors", []).append(f"Finalization error: {str(e)}")
             return state
     
@@ -330,10 +328,10 @@ class NewsDigestGraph:
             # Execute graph
             final_state = await self.graph.ainvoke(news_state)
             
-            # [OK] FIX: Convert to simple dict first
+            # Convert to simple dict first
             final_dict = dict(final_state)
             
-            # [OK] FIX: Ensure digest_id is present for export
+            # Ensure digest_id is present for export
             if "digest_id" not in final_dict or not final_dict["digest_id"]:
                 final_dict["digest_id"] = initial_state.get("digest_id", f"digest_{datetime.now().strftime('%Y%m%d_%H%M%S')}")
             

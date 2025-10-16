@@ -249,7 +249,7 @@ class OrchestratorAgent:
             
             summaries = state.get("summaries", [])
             
-            # [OK] FIX: Filter invalid summaries
+            # Filter invalid summaries
             valid_summaries = [s for s in summaries if s is not None and isinstance(s, dict)]
             
             if not valid_summaries:
@@ -257,7 +257,7 @@ class OrchestratorAgent:
                 state["current_step"] = "pattern_analysis"  # Skip to pattern analysis
                 return state
             
-            # [OK] FIX: Use enhanced prioritization logic
+            # Use enhanced prioritization logic
             prioritization_result = await self._prioritize_bias_analysis(valid_summaries)
             
             decision = {
@@ -351,7 +351,7 @@ class OrchestratorAgent:
             return state
             
         except Exception as e:
-            logger.error(f"❌ Orchestrator: Failed to route to pattern analyst: {str(e)}")
+            logger.error(f" Orchestrator: Failed to route to pattern analyst: {str(e)}")
             state.setdefault("pattern_analysis_errors", []).append(f"Orchestrator routing error: {str(e)}")
             state["current_step"] = "context_interpretation"  # Continue to next
             return state
@@ -421,7 +421,7 @@ class OrchestratorAgent:
             return state
             
         except Exception as e:
-            logger.error(f"❌ Orchestrator: Failed to route to context interpreter: {str(e)}")
+            logger.error(f" Orchestrator: Failed to route to context interpreter: {str(e)}")
             state.setdefault("context_errors", []).append(f"Orchestrator routing error: {str(e)}")
             state["current_step"] = "voice_application"  # Continue to next
             return state
@@ -454,7 +454,7 @@ class OrchestratorAgent:
             return state
             
         except Exception as e:
-            logger.error(f"❌ Orchestrator: Context interpretation validation failed: {str(e)}")
+            logger.error(f" Orchestrator: Context interpretation validation failed: {str(e)}")
             state.setdefault("voice_errors", []).append(f"Context interpretation validation error: {str(e)}")
             state["current_step"] = "voice_application"  # Continue anyway
             return state
@@ -501,7 +501,7 @@ class OrchestratorAgent:
             return state
             
         except Exception as e:
-            logger.error(f"❌ Orchestrator: Failed to route to voice agent: {str(e)}")
+            logger.error(f" Orchestrator: Failed to route to voice agent: {str(e)}")
             state.setdefault("voice_errors", []).append(f"Orchestrator routing error: {str(e)}")
             state["current_step"] = "enhanced_synthesis"  # Continue to next
             return state
@@ -536,7 +536,7 @@ class OrchestratorAgent:
             return state
             
         except Exception as e:
-            logger.error(f"❌ Orchestrator: Voice application validation failed: {str(e)}")
+            logger.error(f" Orchestrator: Voice application validation failed: {str(e)}")
             state.setdefault("synthesis_errors", []).append(f"Voice application validation error: {str(e)}")
             state["current_step"] = "enhanced_synthesis"  # Continue anyway
             return state
@@ -672,7 +672,7 @@ class OrchestratorAgent:
                 elif medium_match:
                     medium_priority.append(i)
             
-            # [OK] FIX: Ensure we have at least some articles to analyze
+            # Ensure we have at least some articles to analyze
             if not high_priority and not medium_priority:
                 # No keywords found, use first few articles
                 high_priority = list(range(min(2, len(summaries))))
@@ -702,7 +702,7 @@ class OrchestratorAgent:
             medium_priority = []
             low_priority = []
             
-            # 🚨 EXPANDED KEYWORD SETS FOR ALL CATEGORIES
+            # EXPANDED KEYWORD SETS FOR ALL CATEGORIES
             
             # Political/Government (existing)
             political_keywords = [
@@ -713,7 +713,7 @@ class OrchestratorAgent:
                 "immigration", "climate change", "healthcare", "tax", "budget"
             ]
             
-            # 🆕 BUSINESS BIAS INDICATORS
+            # BUSINESS BIAS INDICATORS
             business_bias_keywords = [
                 "crash", "collapse", "doom", "disaster", "crisis", "panic", 
                 "skyrocket", "surge", "plummet", "plunge", "record high", "record low",
@@ -722,7 +722,7 @@ class OrchestratorAgent:
                 "acquisition", "monopoly", "antitrust", "regulation", "lawsuit"
             ]
             
-            # 🆕 TECHNOLOGY HYPE INDICATORS
+            # TECHNOLOGY HYPE INDICATORS
             tech_hype_keywords = [
                 "revolutionary", "breakthrough", "game-changing", "disruptive",
                 "will replace", "will destroy", "end of", "death of", "threat",
@@ -731,7 +731,7 @@ class OrchestratorAgent:
                 "singularity", "superintelligence", "unprecedented", "transform"
             ]
             
-            # 🆕 SCIENCE SENSATIONALISM
+            # SCIENCE SENSATIONALISM
             science_sensational_keywords = [
                 "breakthrough", "groundbreaking", "astonishing", "shocking",
                 "unprecedented", "miracle", "cure", "secret", "hidden",
@@ -739,14 +739,14 @@ class OrchestratorAgent:
                 "revolutionize", "change everything", "what they don't want you to know"
             ]
             
-            # 🆕 HEALTH/FINANCE FEAR MONGERING
+            # HEALTH/FINANCE FEAR MONGERING
             fear_keywords = [
                 "warning", "danger", "risk", "alarming", "concern", "fear",
                 "threat", "crisis", "emergency", "urgent", "must read", "shocking",
                 "you won't believe", "what they're not telling you", "secret"
             ]
             
-            # 🆕 LOADED/EMOTIONAL LANGUAGE
+            # LOADED/EMOTIONAL LANGUAGE
             emotional_language = [
                 "slams", "blasts", "rages", "explodes", "destroys", "annihilates",
                 "humble", "crush", "dominate", "win", "lose", "beat", "destroy"
@@ -769,17 +769,17 @@ class OrchestratorAgent:
                 if bias_indicator_count >= 2:
                     # HIGH PRIORITY: Multiple bias indicators = needs analysis
                     high_priority.append(i)
-                    logger.debug(f"🔴 High priority: Article {i} has {bias_indicator_count} bias indicators")
+                    logger.debug(f" High priority: Article {i} has {bias_indicator_count} bias indicators")
                     
                 elif bias_indicator_count == 1:
                     # MEDIUM PRIORITY: One bias indicator = worth checking
                     medium_priority.append(i)
-                    logger.debug(f"🟡 Medium priority: Article {i} has 1 bias indicator")
+                    logger.debug(f" Medium priority: Article {i} has 1 bias indicator")
                     
                 else:
                     # LOW PRIORITY: No bias indicators = probably balanced
                     low_priority.append(i)
-                    logger.debug(f"🟢 Low priority: Article {i} has no bias indicators")
+                    logger.debug(f" Low priority: Article {i} has no bias indicators")
             
             logger.info(f"[TARGET] Priority Analysis: {len(high_priority)} high, {len(medium_priority)} medium, {len(low_priority)} low")
             

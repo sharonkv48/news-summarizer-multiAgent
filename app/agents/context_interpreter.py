@@ -16,33 +16,29 @@ class ContextInterpreterAgent:
     async def add_context(self, state: Dict[str, Any]) -> Dict[str, Any]:
         """Add context to articles and patterns"""
         try:
-            logger.info(" Context Interpreter: Adding context")
+            logger.info("Context Interpreter: Adding context")
             
             summaries = state.get("summaries", [])
             pattern_analyses = state.get("pattern_analyses", [])
             
             if not summaries:
-                logger.info("📊 No articles to add context to")
+                logger.info("No articles to add context to")
                 state["context_analyses"] = []
                 return state
             
-            # Add context to individual articles
             article_contexts = await self._add_article_context(summaries)
-            
-            # Add context to patterns
             pattern_contexts = await self._add_pattern_context(pattern_analyses)
             
-            # Update state
             state["context_analyses"] = {
                 "articles": article_contexts,
                 "patterns": pattern_contexts
             }
             
-            logger.info(f" Context Interpreter: Added context to {len(article_contexts)} articles and {len(pattern_contexts)} patterns")
+            logger.info(f"Context Interpreter: Added context to {len(article_contexts)} articles and {len(pattern_contexts)} patterns")
             return state
             
         except Exception as e:
-            logger.error(f"❌ Context Interpreter: Context addition failed: {str(e)}")
+            logger.error(f"Context Interpreter: Context addition failed: {str(e)}")
             state.setdefault("context_errors", []).append(f"Context addition failed: {str(e)}")
             state["context_analyses"] = {"articles": [], "patterns": []}
             return state
@@ -52,7 +48,7 @@ class ContextInterpreterAgent:
         try:
             contexts = []
             
-            for summary in summaries[:5]:  # Limit to 5 articles for context
+            for summary in summaries[:5]:
                 if summary and summary.get("article_title") and summary.get("summary"):
                     context = await self._generate_article_context(summary)
                     if context:
@@ -73,10 +69,10 @@ TITLE: {summary['article_title']}
 CONTENT: {summary['summary']}
 
 Provide:
-1. **Historical Context**: Has this happened before? Any relevant precedents?
-2. **Significance**: Why does this story matter in the bigger picture?
-3. **Broader Implications**: What could this lead to?
-4. **Key Background**: What essential information helps understand this story?
+1. Historical Context: Has this happened before? Any relevant precedents?
+2. Significance: Why does this story matter in the bigger picture?
+3. Broader Implications: What could this lead to?
+4. Key Background: What essential information helps understand this story?
 
 Keep it concise but insightful (2-3 paragraphs max)."""
 
@@ -85,8 +81,7 @@ Keep it concise but insightful (2-3 paragraphs max)."""
                 messages=[
                     {
                         "role": "system",
-                        "content": """You are a knowledgeable context analyst who adds historical and strategic context to news stories.
-                        Focus on what readers need to know to fully understand the significance of each story."""
+                        "content": "You are a knowledgeable context analyst who adds historical and strategic context to news stories. Focus on what readers need to know to fully understand the significance of each story."
                     },
                     {
                         "role": "user",
@@ -117,7 +112,7 @@ Keep it concise but insightful (2-3 paragraphs max)."""
         try:
             contexts = []
             
-            for pattern in pattern_analyses[:3]:  # Limit to 3 patterns
+            for pattern in pattern_analyses[:3]:
                 context = await self._generate_pattern_context(pattern)
                 if context:
                     contexts.append(context)
@@ -138,10 +133,10 @@ TYPE: {pattern['type']}
 SIGNIFICANCE: {pattern['significance']}
 
 Explain:
-1. **Why this pattern matters** in the broader context
-2. **Historical parallels** or precedents
-3. **Potential future developments**
-4. **What readers should watch for next**
+1. Why this pattern matters in the broader context
+2. Historical parallels or precedents
+3. Potential future developments
+4. What readers should watch for next
 
 Provide 1-2 paragraphs of strategic insight."""
 
@@ -199,5 +194,4 @@ Provide 1-2 paragraphs of strategic insight."""
         else:
             return "low"
 
-# Global context interpreter instance
 context_interpreter = ContextInterpreterAgent()

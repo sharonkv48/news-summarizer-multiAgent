@@ -48,7 +48,7 @@ async def _store_digest_result(final_state: Dict[str, Any]):
             logger.warning("No digest_id in final_state, cannot store result")
             return
         
-        # [OK] FIX: Create a clean, serializable copy of the state
+        # Create a clean, serializable copy of the state
         clean_state = _create_serializable_state(final_state)
         
         # Store the clean state
@@ -131,7 +131,7 @@ async def generate_digest(
                     detail="Invalid email format"
                 )
         
-        # [OK] FIX: Create digest_id first
+        # Create digest_id first
         digest_id = f"digest_{datetime.now().strftime('%Y%m%d_%H%M%S')}"
         
         # Use proper state initialization
@@ -144,7 +144,7 @@ async def generate_digest(
             user_preferences=request.user_preferences or {}
         )
         
-        # [OK] FIX: Set digest_id in initial state
+        # Set digest_id in initial state
         initial_state["digest_id"] = digest_id
         
         logger.info("🚀 Starting Enhanced LangGraph workflow...")
@@ -156,7 +156,7 @@ async def generate_digest(
             logger.error(f"❌ Enhanced workflow failed: {str(e)}", exc_info=True)
             raise HTTPException(status_code=500, detail=f"Workflow execution failed: {str(e)}")
         
-        # [OK] FIX: Ensure digest_id is preserved in final_state
+        # Ensure digest_id is preserved in final_state
         if "digest_id" not in final_state:
             final_state["digest_id"] = digest_id
             logger.info(f"[PROCESS] Added missing digest_id to final_state: {digest_id}")
@@ -205,7 +205,7 @@ async def generate_digest(
         logger.error(f"Error generating enhanced digest: {str(e)}", exc_info=True)
         raise HTTPException(status_code=500, detail=f"Failed to generate digest: {str(e)}")
 
-# NEW: Background email sending function
+# Background email sending function
 async def send_newsletter_email_background(digest_id: str, email: str, newsletter_data: Dict[str, Any]):
     """Send newsletter email in background"""
     try:
@@ -250,8 +250,6 @@ async def websocket_digest_progress(websocket: WebSocket, digest_id: str):
             "message": "Connected to progress updates"
         })
         
-        # TODO: Integrate with actual workflow progress
-        # For now, simulate enhanced progress updates
         progress_steps = [
             {"step": "collecting_news", "progress": 15, "message": "Fetching news articles..."},
             {"step": "summarizing", "progress": 30, "message": "Generating summaries..."},
@@ -320,7 +318,7 @@ async def export_digest(
 ):
     """Export digest in various formats"""
     try:
-        # [OK] FIX: Get real newsletter data
+        # Get real newsletter data
         digest_data = await cache_manager.get("digests", digest_id)
         
         if not digest_data:

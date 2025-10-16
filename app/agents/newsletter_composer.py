@@ -243,7 +243,7 @@ Create an engaging, balanced summary that:
     async def _generate_quick_brief(self, article_data: Dict) -> Optional[Dict[str, Any]]:
         """Generate a quick brief for an article WITH SOURCE LINK"""
         try:
-            #  FIX: Comprehensive validation
+            # Comprehensive validation
             if not article_data or not isinstance(article_data, dict):
                 logger.warning("Invalid article_data in quick brief generation")
                 return None
@@ -253,18 +253,18 @@ Create an engaging, balanced summary that:
                 logger.warning("No valid article found in article_data")
                 return None
             
-            #  FIX: Safe field access with defaults
+            #  Safe field access with defaults
             article_id = article.get("article_id", "unknown")
             title = article.get("article_title")  #  Don't use default, check if exists
             summary = article.get("summary")      #  Don't use default, check if exists
             source_url = article.get("source_url", "")  #  GET SOURCE URL
             
-            # ✅ REQUIRE URL FOR QUICK BRIEF
+            # REQUIRE URL FOR QUICK BRIEF
             if not source_url:
                 logger.warning(f"Skipping quick brief - no URL for article: {title}")
                 return None
             
-            # ✅ FIX: Check if required fields actually exist (even if empty)
+            # Check if required fields actually exist (even if empty)
             if title is None:  # Specifically check for None, not truthiness
                 logger.warning(f"Quick brief failed: article_title is None for {article_id}")
                 return None
@@ -273,7 +273,7 @@ Create an engaging, balanced summary that:
                 logger.warning(f"Quick brief failed: summary is None for {article_id}")
                 return None
             
-            # ✅ FIX: Ensure we have meaningful content
+            # Ensure we have meaningful content
             if not str(title).strip() or not str(summary).strip():
                 logger.warning(f"Quick brief failed: empty title or summary for {article_id}")
                 return None
@@ -900,21 +900,18 @@ Create a compelling title and 2-3 sentence overview that highlights the key them
                 weight = definition["weight"]
                 
                 for summary in summaries:
-                    # ✅ CRITICAL FIX: Validate summary is not None
+                    # Validate summary is not None
                     if summary is None or not isinstance(summary, dict):
                         logger.warning(f"[SKIP] Invalid summary object: {summary}")
                         continue
                     
-                    # ✅ FIX: Safe article ID check
                     article_id = summary.get("article_id")
                     if not article_id or article_id in used_articles:
                         continue
                         
-                    # ✅ FIX: Safe content extraction with None checks
                     title = summary.get("article_title")
                     content_text = summary.get("summary")
                     
-                    # ✅ CRITICAL: Handle None values before string operations
                     if title is None:
                         title = ""
                     if content_text is None:
@@ -1042,7 +1039,7 @@ Create a compelling title and 2-3 sentence overview that highlights the key them
     def _emergency_clustering(self, valid_summaries: List[Dict], bias_analyses: List[Dict]) -> List[Dict]:
         """Emergency clustering when everything else fails - FIXED VERSION"""
         try:
-            # ✅ FIX: Safe analysis mapping
+            # Safe analysis mapping
             analysis_map = {}
             if bias_analyses:
                 for analysis in bias_analyses:
@@ -1051,7 +1048,7 @@ Create a compelling title and 2-3 sentence overview that highlights the key them
                         analysis.get("article_id")):
                         analysis_map[analysis["article_id"]] = analysis
             
-            # ✅ FIX: Create articles data safely
+            # Create articles data safely
             articles_data = []
             for summary in valid_summaries:
                 if not summary or not isinstance(summary, dict):
@@ -1072,7 +1069,7 @@ Create a compelling title and 2-3 sentence overview that highlights the key them
                 logger.warning("🚨 Emergency clustering: No valid articles data created")
                 return []
             
-            # ✅ FIX: Safe perspective balance analysis
+            # Safe perspective balance analysis
             perspective_balance = {"left": 0, "center": 0, "right": 0, "unknown": len(articles_data)}
             try:
                 for article_data in articles_data:
@@ -1190,7 +1187,7 @@ Create a compelling title and 2-3 sentence overview that highlights the key them
         perspective_count = {"left": 0, "center": 0, "right": 0, "unknown": 0}
         
         for article_data in cluster_articles:
-            # ✅ CRITICAL FIX: Validate article_data is not None
+            #  Validate article_data is not None
             if article_data is None or not isinstance(article_data, dict):
                 logger.warning(f"[SKIP] Invalid article_data in perspective analysis")
                 perspective_count["unknown"] += 1
@@ -1211,7 +1208,7 @@ Create a compelling title and 2-3 sentence overview that highlights the key them
     
     def _analyze_perspective_balance(self, clusters: List[Dict]) -> Dict[str, Any]:
         """Analyze overall perspective balance across all clusters"""
-        # ✅ FIX: Handle empty clusters
+        # Handle empty clusters
         if not clusters:
             return {
                 "total_articles": 0,
@@ -1229,7 +1226,7 @@ Create a compelling title and 2-3 sentence overview that highlights the key them
                 if perspective in overall_balance:
                     overall_balance[perspective] += count
         
-        # ✅ FIX: Avoid division by zero
+        # Avoid division by zero
         if total_articles > 0:
             percentages = {
                 f"{k}_pct": round((v / total_articles) * 100, 1) 
@@ -1256,7 +1253,7 @@ Create a compelling title and 2-3 sentence overview that highlights the key them
         right = balance.get("right", 0)
         center = balance.get("center", 0)
         
-        # ✅ FIX: Avoid division by zero in left_right_balance
+        # Avoid division by zero in left_right_balance
         max_lr = max(left, right, 1)  # Ensure at least 1 to avoid division by zero
         min_lr = min(left, right)
         left_right_balance = min_lr / max_lr if max_lr > 0 else 0.0
@@ -1296,7 +1293,7 @@ Create a compelling title and 2-3 sentence overview that highlights the key them
                 if perspective in overall:
                     overall[perspective] += count
         
-        # ✅ FIX: Safe division with proper validation
+        # Safe division with proper validation
         return {k: round(v / total_articles * 100, 1) for k, v in overall.items()}
     
     def _estimate_reading_time(self, sections: Dict[str, Any]) -> int:

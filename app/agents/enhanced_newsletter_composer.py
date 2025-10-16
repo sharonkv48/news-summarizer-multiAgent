@@ -412,13 +412,11 @@ class EnhancedNewsletterComposer:
                 for i, pattern in enumerate(patterns[:4], 1):
                     enhanced_content += f"{i}. {pattern.get('description', 'Insight')}\n"
             
-            # ✅ FIX: Return simple structure without nested dicts
             return {
                 "title": "Enhanced Analysis",
                 "content": enhanced_content,
                 "collapsible": True,
                 "summary": f"Deep analysis with {len(patterns)} patterns and {len(article_contexts) + len(pattern_contexts)} contexts"
-                # ✅ REMOVED: complex nested dictionaries that cause export issues
             }
             
         except Exception as e:
@@ -433,7 +431,6 @@ class EnhancedNewsletterComposer:
     def _clean_newsletter_data(self, newsletter_data: Dict[str, Any]) -> Dict[str, Any]:
         """Clean newsletter data to ensure it's exportable"""
         try:
-            # Convert to JSON and back to remove any non-serializable objects
             import json
             
             def clean_dict(obj):
@@ -446,7 +443,6 @@ class EnhancedNewsletterComposer:
                 elif isinstance(obj, (str, int, float, bool)) or obj is None:
                     return obj
                 else:
-                    # Convert other types to string
                     return str(obj)
             
             cleaned = clean_dict(newsletter_data)
