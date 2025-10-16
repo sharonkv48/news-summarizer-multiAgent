@@ -1,4 +1,3 @@
-# Agent prompts
 """Prompt templates for summarization and other AI tasks"""
 
 SUMMARY_PROMPTS = {
@@ -118,7 +117,6 @@ STORY: {story_content}
 Write an engaging, balanced summary that would appeal to a general audience."""
 }
 
-# Update the BIAS_ANALYSIS_PROMPTS section
 BIAS_ANALYSIS_PROMPTS = {
     "system": """You are an expert media analyst specializing in detecting bias, sentiment, and factual reporting in news content.
 
@@ -166,7 +164,6 @@ Focus on the actual text content rather than making assumptions about the source
 }
 
 
-# Update the NEWSLETTER_PROMPTS section
 NEWSLETTER_PROMPTS = {
     "system": """You are an expert newsletter writer creating balanced, engaging news digests.
 
@@ -204,7 +201,6 @@ Aim for 2-3 paragraphs that capture the essence of the story while maintaining b
 }
 
 
-# Add to existing prompts:
 
 PATTERN_ANALYSIS_PROMPTS = {
     "system": """You are an expert news analyst who identifies meaningful patterns and connections across multiple stories.

@@ -1,4 +1,3 @@
-# Caching layer
 import json
 import asyncio
 import aiofiles
@@ -123,11 +122,10 @@ class CacheManager:
         ttl = ttl_hours or settings.CACHE_TTL_HOURS
         expires_at = datetime.now() + timedelta(hours=ttl)
         
-        # [OK] FIX: Create cache data with safe serialization
         cache_data = {
             'key': key,
             'category': category,
-            'value': self._make_serializable(value),  # ← FIX: Make value serializable
+            'value': self._make_serializable(value),  
             'created_at': datetime.now().isoformat(),
             'expires_at': expires_at.isoformat(),
             'ttl_hours': ttl
@@ -136,7 +134,7 @@ class CacheManager:
         lock = self._get_lock(cache_key)
         async with lock:
             try:
-                # [OK] FIX: Use custom JSON encoder
+                # [OK] Use custom JSON encoder
                 json_data = json.dumps(cache_data, indent=2, default=self._json_fallback)
                 async with aiofiles.open(file_path, 'w') as f:
                     await f.write(json_data)

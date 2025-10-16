@@ -1,7 +1,3 @@
-
-
-
-# News API integrations
 import logging
 import aiohttp
 import asyncio
@@ -22,7 +18,7 @@ class NewsAPIService:
         self.api_key = settings.NEWS_API_KEY
         self.session = None
         
-        # [OK] FIX: Map your categories to NewsAPI categories + search queries
+        # Map your categories to NewsAPI categories + search queries
         self.category_mapping = {
             'technology': {'newsapi_category': 'technology', 'query': 'technology OR tech OR software OR AI'},
             'business': {'newsapi_category': 'business', 'query': 'business OR economy OR markets'},
@@ -50,7 +46,7 @@ class NewsAPIService:
             for category in categories:
                 try:
                     articles = await self._fetch_category_articles(category, articles_per_category)
-                    # [OK] Ensure each article has the correct category
+                    # Ensure each article has the correct category
                     for article in articles:
                         article['category'] = category
                     all_articles.extend(articles)
@@ -83,7 +79,7 @@ class NewsAPIService:
             # Calculate date range (last 24 hours)
             from_date = (datetime.now() - timedelta(days=1)).strftime('%Y-%m-%d')
             
-            # [OK] FIX: Use 'everything' endpoint with query instead of 'top-headlines'
+            # Use 'everything' endpoint with query instead of 'top-headlines'
             # This gives better control over topic filtering
             params = {
                 'apiKey': self.api_key,

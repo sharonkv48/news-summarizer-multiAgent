@@ -33,7 +33,7 @@ async def lifespan(app: FastAPI):
         logger.error(f"❌ Azure configuration validation failed: {e}")
         raise
     
-    # UPDATED: Validate email configuration (warning only)
+    #Validate email configuration (warning only)
     try:
         settings.validate_email_config()
         logger.info(" Email configuration validated successfully")
@@ -46,9 +46,8 @@ async def lifespan(app: FastAPI):
         logger.info(" Cache initialized successfully")
     except Exception as e:
         logger.error(f" Cache initialization failed: {e}")
-        # Don't raise here, let the app start but log the error
     
-    yield  # Application runs here
+    yield  
     
     # Shutdown
     logger.info(" Shutting down News Digest API")
@@ -139,7 +138,7 @@ async def health_check():
         health_status["dependencies"]["cache"] = f"unhealthy: {str(e)}"
         health_status["status"] = "degraded"
     
-    # UPDATED: Check email configuration status
+    # Check email configuration status
     try:
         email_enabled = settings.is_email_enabled()
         health_status["dependencies"]["email"] = {
@@ -197,7 +196,6 @@ async def generate_digest(request: dict):
             "digest_id": f"digest_{datetime.now().strftime('%Y%m%d_%H%M%S')}"
         }
         
-        # Run the graph (in background task for production)
         final_state = await news_digest_graph.run(initial_state)
         
         return {
@@ -220,6 +218,6 @@ if __name__ == "__main__":
         "app.main:app",
         host="0.0.0.0",
         port=8000,
-        reload=True,  # Disable in production
+        reload=True,  
         log_level=settings.LOG_LEVEL.lower()
     )

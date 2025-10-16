@@ -22,7 +22,7 @@ class PatternAnalystAgent:
             bias_analyses = state.get("bias_analyses", [])
             
             if len(summaries) < 2:
-                logger.info("📊 Not enough articles for pattern analysis")
+                logger.info(" Not enough articles for pattern analysis")
                 state["pattern_analyses"] = []
                 return state
             
@@ -37,11 +37,11 @@ class PatternAnalystAgent:
                 "pattern_types": list(set(p.get("type") for p in patterns))
             }
             
-            logger.info(f"✅ Pattern Analyst: Found {len(patterns)} patterns across {len(summaries)} articles")
+            logger.info(f" Pattern Analyst: Found {len(patterns)} patterns across {len(summaries)} articles")
             return state
             
         except Exception as e:
-            logger.error(f"❌ Pattern Analyst: Pattern analysis failed: {str(e)}")
+            logger.error(f" Pattern Analyst: Pattern analysis failed: {str(e)}")
             state.setdefault("pattern_analysis_errors", []).append(f"Pattern analysis failed: {str(e)}")
             state["pattern_analyses"] = []
             return state

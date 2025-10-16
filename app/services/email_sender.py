@@ -10,14 +10,13 @@ from datetime import datetime
 import json
 import os
 
-from ..core.config import settings  # UPDATED: Use centralized config
+from ..core.config import settings  
 from ..utils.logger import logger
 
 class EmailSender:
     """Email service for sending newsletters via SMTP"""
     
     def __init__(self):
-        # UPDATED: Get configuration from centralized settings
         self.smtp_server = settings.SMTP_SERVER
         self.smtp_port = settings.SMTP_PORT
         self.email_username = settings.EMAIL_USERNAME
@@ -396,7 +395,7 @@ class EmailSender:
             self.rate_limit_reset = now
         
         # Check if under limit
-        if self.sent_emails >= self.max_emails_per_hour:  # UPDATED: Use config value
+        if self.sent_emails >= self.max_emails_per_hour:  
             logger.warning(f"Rate limit exceeded: {self.sent_emails}/{self.max_emails_per_hour} emails this hour")
             return False
         

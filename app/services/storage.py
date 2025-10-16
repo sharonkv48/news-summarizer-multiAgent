@@ -1,4 +1,3 @@
-# File storage
 import logging
 import json
 import aiofiles
@@ -39,7 +38,7 @@ class NewsletterExporter:
     async def export_newsletter_html(self, newsletter: Dict[str, Any], digest_id: str) -> str:
         """Export newsletter as HTML file with better error handling"""
         try:
-            # ✅ FIX: Clean the newsletter data first
+            # Clean the newsletter data first
             newsletter = self._clean_export_data(newsletter)
             
             html_content = self._generate_html(newsletter)
@@ -59,7 +58,7 @@ class NewsletterExporter:
     async def export_newsletter_markdown(self, newsletter: Dict[str, Any], digest_id: str) -> str:
         """Export newsletter as Markdown file with better error handling"""
         try:
-            # ✅ FIX: Clean the newsletter data first
+            # Clean the newsletter data first
             newsletter = self._clean_export_data(newsletter)
             
             markdown_content = self._generate_markdown(newsletter)

@@ -216,7 +216,7 @@ class SummarizerAgent:
                 logger.warning(f"[FALLBACK] Article {article_id}: Summary too short ({len(summary_text)} chars)")
                 summary_text = self._create_fallback_summary(content)
             
-            # [OK] Create summary object WITH URL
+            # Create summary object WITH URL
             summary = {
                 "article_id": article_id,
                 "article_title": title,
@@ -273,7 +273,7 @@ class SummarizerAgent:
         title = article.get("title", "Untitled Article")
         content = article.get("content", "")
         article_id = article.get("id", f"emergency_{int(datetime.now().timestamp())}")
-        source_url = article.get("url", "")  # [OK] GET SOURCE URL
+        source_url = article.get("url", "")  
         
         # Create a basic summary from available content
         if content and len(content) > 50:

@@ -31,7 +31,7 @@ class NewsCollectorAgent:
             max_articles = state.get("max_articles", 20)
             user_prefs = state.get("user_preferences", {})
             
-            # [OK] IMPROVEMENT: Prioritize primary category
+            #  Prioritize primary category
             primary_category = categories[0] if categories else "technology"
             secondary_categories = categories[1:] if len(categories) > 1 else []
             
@@ -241,7 +241,7 @@ class NewsCollectorAgent:
     async def _process_single_article(self, article: Dict[str, Any]) -> Optional[Dict[str, Any]]:
         """Process a single article - PRESERVE URL AT ALL COSTS"""
         try:
-            # [OK] Get URL FIRST before any validation
+            #  Get URL FIRST before any validation
             original_url = article.get("url", "")
             
             # Required fields validation (but don't require URL)
@@ -249,7 +249,7 @@ class NewsCollectorAgent:
                 logger.warning(f"Skipping article - missing title or content. URL: {original_url}")
                 return None
             
-            # [OK] Create processed article WITH URL
+            #  Create processed article WITH URL
             processed = {
                 "id": self._generate_article_id(article),
                 "title": self._clean_text(article["title"]),
@@ -268,22 +268,19 @@ class NewsCollectorAgent:
             content_analysis = await self._analyze_content(processed["content"])
             processed.update(content_analysis)
             
-            # [OK] Relax quality checks - don't reject based on URL
+            # Relax quality checks - don't reject based on URL
             if processed["content_length"] < 50:  # Reduced from 100
                 logger.warning(f"Article too short but keeping: {processed.get('title', 'No title')}")
-                # Still return it - let summarizer decide
                 return processed
                 
-            if processed["readability_score"] < 0.2:  # Reduced from 0.3
+            if processed["readability_score"] < 0.2:  
                 logger.warning(f"Article complex but keeping: {processed.get('title', 'No title')}")
-                # Still return it - let summarizer decide
             
             logger.info(f"[OK] Processed article with URL: {original_url[:50]}...")
             return processed
             
         except Exception as e:
             logger.error(f"Single article processing failed: {str(e)}")
-            # Even on error, try to return basic article with URL
             try:
                 return {
                     "id": self._generate_article_id(article),
@@ -303,11 +300,9 @@ class NewsCollectorAgent:
             words = content.split()
             sentences = content.split('. ')
             
-            # Basic readability metrics (simplified)
             avg_sentence_length = len(words) / len(sentences) if sentences else 0
             avg_word_length = sum(len(word) for word in words) / len(words) if words else 0
             
-            # Simplified readability score (higher is better)
             readability_score = max(0, min(1, 1 - (avg_sentence_length / 50)))
             
             return {

@@ -1,4 +1,3 @@
-# Azure OpenAI clients
 import os
 import time
 import logging
@@ -113,7 +112,7 @@ class AzureClientManager:
     ) -> Any:
         """Create chat completion with proper error handling"""
         try:
-            # [OK] FIX: Ensure we're properly awaiting the rate-limited request
+            # Ensure we're properly awaiting the rate-limited request
             response = self._rate_limited_request(
                 client_type=client_type,
                 operation="chat_completion",
@@ -122,7 +121,7 @@ class AzureClientManager:
                 **kwargs
             )
             
-            # [OK] FIX: Check if response is valid and extract content properly
+            # Check if response is valid and extract content properly
             if hasattr(response, 'choices') and response.choices:
                 message_content = response.choices[0].message.content
                 if message_content:
